@@ -74,6 +74,12 @@ Library</a>. Developed by Robin Fay, Democracy's Library, with
 <a href="https://claude.com/claude-code">Claude Code</a>.</p>
 <p>Feedback? <a href="mailto:info@archive.org?subject=Democracy%27s%20Library%20Explorer">Email us</a></p>
 <p>{LAST_UPDATED}</p>
+<!-- explorer-checks:note -->
+<p class="explorer-checks-note" style="font-size:clamp(0.8333rem, 0.875em, 1rem);margin:1em 0 0">
+  Meets WCAG 2.2 Level AA accessibility (and WCAG 2.1 AA and 2.0 AA), checked
+  <time datetime="2026-12-24">December 24, 2026</time> by automated tests and manual review.
+</p>
+<!-- /explorer-checks:note -->
 </footer>
 """
 
