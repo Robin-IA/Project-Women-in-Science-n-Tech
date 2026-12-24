@@ -356,16 +356,20 @@ fieldset.legend legend {
   object-position: center 15%;
 }
 
-.portrait-grid figure.crop-face-high img {
+.portrait-grid figure.crop-charpentier img {
+  object-position: center 40%;
+}
+
+.portrait-grid figure.crop-doudna img {
   object-position: center 10%;
 }
 
 .portrait-grid figure.crop-buolamwini img {
-  object-position: center 22%;
+  object-position: center 50%;
 }
 
 .portrait-grid figure.crop-gebru img {
-  object-position: center 26%;
+  object-position: center 45%;
 }
 
 .portrait-grid figcaption {
