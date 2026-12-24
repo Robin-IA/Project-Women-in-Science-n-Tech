@@ -32,7 +32,7 @@ def nav_html(active):
         return f'<a href="{href}"{current}>{label}</a>'
 
     links = [link(href, label, key) for href, label, key in TOPBAR_NAV]
-    return "<nav>\n  " + "\n  ".join(links) + "\n</nav>"
+    return '<nav class="tabs">\n  ' + "\n  ".join(links) + "\n</nav>"
 
 TAG_NAMES = {
     "DL": "Democracy's Library",
@@ -49,14 +49,18 @@ BRAND_ICON = """<svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true" f
 def banner(nav):
     return f"""
 <header class="topbar">
-  <p class="topbar-title">{BRAND_ICON}{TITLE}: {SUBTITLE}</p>
-  {nav}
+  <div class="topbar-row">
+    <p class="topbar-title">{BRAND_ICON}{TITLE}: {SUBTITLE}</p>
+    <p class="topbar-logos">
+      <a class="logo-ia" href="https://archive.org/"><span class="logo-ia-badge"><img src="img/internet-archive.png" alt="Internet Archive" width="32" height="32" /></span></a>
+      <a class="logo-dl" href="https://archive.org/details/democracys-library"><img src="img/democracys-library.png" alt="Democracy's Library" width="32" height="32" /></a>
+    </p>
+  </div>
 </header>
+<div class="tabstrip">
+  {nav}
+</div>
 <div class="hero">
-  <p class="hero-logos">
-    <a class="logo-ia" href="https://archive.org/"><span class="logo-ia-badge"><img src="img/internet-archive.png" alt="Internet Archive" width="40" height="40" /></span></a>
-    <a class="logo-dl" href="https://archive.org/details/democracys-library"><img src="img/democracys-library.png" alt="Democracy's Library" width="40" height="40" /></a>
-  </p>
   <p class="hero-tagline">{ORG_TAGLINE}</p>
 </div>
 """
