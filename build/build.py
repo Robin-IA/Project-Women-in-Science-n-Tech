@@ -243,8 +243,8 @@ PORTRAIT_GRID = [
     ("img/mary-somerville.jpg", "An 1844 portrait of Mary Somerville", "Mary Somerville", ""),
     ("img/rosalind-franklin.jpg", "A photograph of Rosalind Franklin", "Rosalind Franklin", ""),
     ("img/barbara-mcclintock.jpg", "A 1947 photograph of Barbara McClintock in her laboratory", "Barbara McClintock", ""),
-    ("img/charpentier.jpg", "Emmanuelle Charpentier, co-discoverer of CRISPR-Cas9 gene editing", "Emmanuelle Charpentier", "crop-face-high"),
-    ("img/doudna.jpg", "Jennifer Doudna, co-discoverer of CRISPR-Cas9 gene editing", "Jennifer Doudna", "crop-face-high"),
+    ("img/charpentier.jpg", "Emmanuelle Charpentier, co-discoverer of CRISPR-Cas9 gene editing", "Emmanuelle Charpentier", "crop-charpentier"),
+    ("img/doudna.jpg", "Jennifer Doudna, co-discoverer of CRISPR-Cas9 gene editing", "Jennifer Doudna", "crop-doudna"),
     ("img/joy-buolamwini.jpg", "Joy Buolamwini speaking at Wikimania 2018", "Joy Buolamwini", "crop-buolamwini"),
     ("img/timnit-gebru.jpg", "Timnit Gebru speaking at TechCrunch Disrupt San Francisco, 2018", "Timnit Gebru", "crop-gebru"),
 ]
@@ -252,7 +252,7 @@ PORTRAIT_GRID = [
 # One slide per chapter; chapter 3 embeds the portrait grid itself rather
 # than a single image.
 CHAPTER_SLIDE_IMAGES = {
-    1: ("img/barbara-mcclintock.jpg", "A 1947 photograph of Barbara McClintock in her laboratory", "A scientist at her bench, doing the work the history books made marginal"),
+    1: ("img/barbara-mcclintock.jpg", "A 1947 photograph of Barbara McClintock in her laboratory", "A scientist at her bench"),
     2: ("img/edison-1910-creation.jpg", "A tinted frame from Edison Studios' 1910 Frankenstein, showing the creature taking shape in flame and smoke", "The moment of creation, as the first screen Frankenstein imagined it in 1910"),
     4: ("img/joy-buolamwini.jpg", "Joy Buolamwini speaking at Wikimania 2018", "Joy Buolamwini, whose research exposed what unchecked AI gets wrong"),
 }
