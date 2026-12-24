@@ -225,14 +225,15 @@ species would bless me as its creator and source.&rdquo;</p>
 first screen adaptation, and the earliest surviving one. Public domain (never
 copyright-renewed), from
 <a href="https://archive.org/details/frankestein-1910-j.-searle-dawley_202103">the Internet Archive</a>.</em></p>
-<p class="lede">Women in science and technology, read against the two
-centuries of the one question Mary Shelley's <em>Frankenstein</em> keeps
-being used to ask: who answers for an unchecked creation?</p>
+<p class="lede">Women in science and technology: an exploration of two centuries
+of experimentation and discovery, against the one question Mary Shelley's
+<em>Frankenstein</em> asks throughout — who answers for unchecked
+creation?</p>
 <ol class="chapter-list">
 {items}
 </ol>
 <p>The full story outline is still being settled — this site currently
-builds the three chapters that are sourced and written. See
+builds the four chapters that are sourced and written. See
 <a href="sources.html">Sources</a> for every citation and what each tag
 means.</p>
 """
