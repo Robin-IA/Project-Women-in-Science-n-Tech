@@ -351,6 +351,22 @@ fieldset.legend legend {
   object-position: 100% 20%;
 }
 
+.portrait-grid figure.crop-herschel img {
+  object-position: center 8%;
+}
+
+.portrait-grid figure.crop-somerville img {
+  object-position: 32% 15%;
+}
+
+.portrait-grid figure.crop-buolamwini img {
+  object-position: center 12%;
+}
+
+.portrait-grid figure.crop-gebru img {
+  object-position: center 38%;
+}
+
 .portrait-grid figcaption {
   position: absolute;
   left: 0;
@@ -387,13 +403,6 @@ footer {
   font-size: 0.8rem;
   color: #555;
   border-top: 1px solid var(--rule);
-}
-
-footer .logos {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin-bottom: 1rem;
 }
 
 .logo-ia-badge {
