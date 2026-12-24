@@ -32,7 +32,7 @@ def nav_html(active):
         return f'<a href="{href}"{current}>{label}</a>'
 
     links = [link(href, label, key) for href, label, key in TOPBAR_NAV]
-    return "<nav>\n  " + "\n  ".join(links) + "\n</nav>"
+    return '<nav class="tabs">\n  ' + "\n  ".join(links) + "\n</nav>"
 
 TAG_NAMES = {
     "DL": "Democracy's Library",
@@ -50,8 +50,10 @@ def banner(nav):
     return f"""
 <header class="topbar">
   <p class="topbar-title">{BRAND_ICON}{TITLE}: {SUBTITLE}</p>
-  {nav}
 </header>
+<div class="tabstrip">
+  {nav}
+</div>
 <div class="hero">
   <p class="hero-logos">
     <a class="logo-ia" href="https://archive.org/"><span class="logo-ia-badge"><img src="img/internet-archive.png" alt="Internet Archive" width="40" height="40" /></span></a>

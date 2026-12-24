@@ -21,7 +21,7 @@ body {
 .topbar {
   background: var(--accent);
   color: #fff;
-  padding: 1rem 1rem 0;
+  padding: 1rem;
 }
 
 .topbar-title {
@@ -29,10 +29,15 @@ body {
   font-weight: 700;
   font-size: 1rem;
   max-width: var(--max-width);
-  margin: 0 auto 0.85rem;
+  margin: 0 auto;
   display: flex;
   align-items: center;
   gap: 0.5rem;
+}
+
+.tabstrip {
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
 }
 
 .brand-icon {
@@ -66,35 +71,31 @@ body {
   color: #555;
 }
 
-nav {
+.tabs {
   max-width: var(--max-width);
   margin: 0 auto;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.3rem 0.3rem;
 }
 
-nav a {
+.tabs a {
   font-family: -apple-system, system-ui, sans-serif;
-  color: #fff;
+  color: var(--ink);
   text-decoration: none;
   font-weight: 600;
   display: inline-block;
-  padding: 0.55rem 1rem;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  border-bottom: none;
-  border-radius: 6px 6px 0 0;
+  padding: 0.7rem 1rem;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
 }
 
-nav a:hover {
-  background: rgba(255, 255, 255, 0.18);
+.tabs a:hover {
+  color: var(--accent);
 }
 
-nav a[aria-current="page"] {
-  background: var(--paper);
-  color: var(--ink);
-  border-color: var(--accent);
+.tabs a[aria-current="page"] {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
 }
 
 main {
