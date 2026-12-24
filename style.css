@@ -353,23 +353,42 @@ fieldset.legend legend {
 }
 
 .portrait-grid figure.crop-herschel img {
-  object-position: center 15%;
+  object-position: center 20%;
 }
 
-.portrait-grid figure.crop-charpentier img {
-  object-position: center 40%;
+.portrait-grid figure.crop-charpentier,
+.portrait-grid figure.crop-doudna,
+.portrait-grid figure.crop-buolamwini,
+.portrait-grid figure.crop-gebru {
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.portrait-grid figure.crop-doudna img {
-  object-position: center 10%;
-}
-
-.portrait-grid figure.crop-buolamwini img {
-  object-position: center 50%;
-}
-
+.portrait-grid figure.crop-charpentier img,
+.portrait-grid figure.crop-doudna img,
+.portrait-grid figure.crop-buolamwini img,
 .portrait-grid figure.crop-gebru img {
-  object-position: center 45%;
+  width: auto;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.portrait-grid figure.crop-charpentier {
+  background: #171215;
+}
+
+.portrait-grid figure.crop-doudna {
+  background: #acaeb1;
+}
+
+.portrait-grid figure.crop-buolamwini {
+  background: #100f0f;
+}
+
+.portrait-grid figure.crop-gebru {
+  background: #9e9892;
 }
 
 .portrait-grid figcaption {
