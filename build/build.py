@@ -29,8 +29,7 @@ TOPBAR_NAV = [
 def nav_html(active):
     def link(href, label, key):
         current = ' aria-current="page"' if key == active else ""
-        cta = ' class="nav-cta"' if key == "read" else ""
-        return f'<a href="{href}"{cta}{current}>{label}</a>'
+        return f'<a href="{href}"{current}>{label}</a>'
 
     links = [link(href, label, key) for href, label, key in TOPBAR_NAV]
     return "<nav>\n  " + "\n  ".join(links) + "\n</nav>"
@@ -44,10 +43,13 @@ TAG_NAMES = {
     "EXT": "Held elsewhere",
 }
 
+BRAND_ICON = """<svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 L4 14 H11 L10 22 L20 9 H13 L13 2 Z" fill="currentColor"/></svg>"""
+
+
 def banner(nav):
     return f"""
 <header class="topbar">
-  <p class="topbar-title">{TITLE}: {SUBTITLE}</p>
+  <p class="topbar-title">{BRAND_ICON}{TITLE}: {SUBTITLE}</p>
   {nav}
 </header>
 <div class="hero">
