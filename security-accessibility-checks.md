@@ -1,13 +1,13 @@
 # Security and accessibility checks
 
-**Status: passing.** All three checks passed on 2026-12-24 at commit `15d965d698`. Nothing is open. Advisory items below are optional.
+**Status: passing.** All three checks passed on 2026-12-24 at commit `3b5c09d83b`. Nothing is open. Advisory items below are optional.
 
 > The checkout had uncommitted changes when this ran, so it describes a working tree, not a commit.
 
 | | |
 |---|---|
 | Explorer | https://github.com/Robin-IA/explorer-science-and-frankenstein |
-| Commit | `15d965d698` on `explorer-checks` |
+| Commit | `3b5c09d83b` on `explorer-checks` |
 | Date | 2026-12-24 |
 | Pages checked | `./`, `./about.html`, `./sources.html`, `./chapter-1.html`, `./chapter-2.html`, `./chapter-3.html` |
 | Served from | repository root, served locally |
@@ -27,7 +27,7 @@
 
 ## Standards met
 
-Checked December 24, 2026 at commit `15d965d698`, on the pages listed above:
+Checked December 24, 2026 at commit `3b5c09d83b`, on the pages listed above:
 
 - **WCAG 2.2 Level AA**: every Level A and AA success criterion, by automated tests and a manual review of each criterion (checklists under each check below).
 - **WCAG 2.1 Level AA** and **WCAG 2.0 Level AA**, which WCAG 2.2 includes. 4.1.1 Parsing, dropped from 2.2 but still in 2.0 and 2.1, is covered by the code validity check (no HTML parse errors, no duplicate ids).
@@ -127,4 +127,4 @@ No open items.
 
 </details>
 
-<!-- explorer-checks:state {"passing": true, "date": "2026-12-24", "commit": "15d965d6983530ba57bac00e171a6f8c3bbf65bd", "open": [], "titles": {}} -->
+<!-- explorer-checks:state {"passing": true, "date": "2026-12-24", "commit": "3b5c09d83bce4bb598d245c5608df054514409a9", "open": [], "titles": {}} -->
