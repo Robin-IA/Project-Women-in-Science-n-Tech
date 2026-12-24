@@ -17,13 +17,27 @@ OUT = ROOT
 TITLE = "A Torrent of Light"
 SUBTITLE = "Women in Science and the Question Frankenstein Still Asks"
 
-NAV = """
-<nav>
-  <a href="index.html">Home</a>
-  <a href="sources.html">Sources</a>
-  <a href="about.html">About</a>
-</nav>
-"""
+CHAPTER_NAV_TITLES = {
+    1: "Marginal",
+    2: "Principle of Life",
+    3: "Doesn't Age",
+    4: "Unchecked Creation",
+}
+
+
+def nav_html(chapters, active):
+    def link(href, label, key):
+        current = ' aria-current="page"' if key == active else ""
+        return f'<a href="{href}"{current}>{label}</a>'
+
+    links = [link("index.html", "Home", "home")]
+    for ch in chapters:
+        short = CHAPTER_NAV_TITLES.get(ch["num"], ch["title"])
+        links.append(link(f'chapter-{ch["num"]}.html', f'{ch["num"]}: {short}', f'chapter-{ch["num"]}'))
+    links.append(link("sources.html", "Sources", "sources"))
+    links.append(link("about.html", "About", "about"))
+    links.append(link("read.html", "Book Download", "read"))
+    return "<nav>\n  " + "\n  ".join(links) + "\n</nav>"
 
 TAG_NAMES = {
     "DL": "Democracy's Library",
@@ -34,7 +48,8 @@ TAG_NAMES = {
     "EXT": "Held elsewhere",
 }
 
-BANNER = f"""
+def banner(nav):
+    return f"""
 <header>
   <p class="org-links">
     <a href="https://archive.org/">Internet Archive</a> &middot;
@@ -44,7 +59,7 @@ BANNER = f"""
     <h1>{TITLE}</h1>
     <p class="subtitle">{SUBTITLE}</p>
   </div>
-  {NAV}
+  {nav}
 </header>
 """
 
@@ -69,10 +84,9 @@ official publication of any government, university or institution whose
 material it discusses.</p>
 <p>Sourced from the <a href="https://archive.org/">Internet Archive</a>,
 part of <a href="https://archive.org/details/democracys-library">Democracy's
-Library</a>. Developed by Robin Fay, Democracy's Library, with
-<a href="https://claude.com/claude-code">Claude Code</a>.</p>
+Library</a>.</p>
 <p>Feedback? <a href="mailto:info@archive.org?subject=Democracy%27s%20Library%20Explorer">Email us</a></p>
-<p><a href="about.html">About this project</a></p>
+<p><a href="about.html">About</a></p>
 <p>{LAST_UPDATED}</p>
 <!-- explorer-checks:note -->
 <p class="explorer-checks-note" style="font-size:clamp(0.8333rem, 0.875em, 1rem);margin:1em 0 0">
@@ -84,7 +98,7 @@ Library</a>. Developed by Robin Fay, Democracy's Library, with
 """
 
 
-def page(title, body, active=""):
+def page(title, body, nav):
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -95,7 +109,7 @@ def page(title, body, active=""):
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-{BANNER}
+{banner(nav)}
 <main>
 {body}
 </main>
@@ -222,10 +236,9 @@ license and original source are recorded.</p>
 </tbody>
 </table>
 <h2>Consulted, not cited</h2>
-<p>Wikipedia was used for orientation and fact-checking while researching
-this project, as general background rather than as a source for any
-specific claim — see the <a href="about.html">About page</a> for how it
-was used.</p>
+<p>Wikipedia was used for orientation and fact-checking during research, as
+general background rather than as a source for any specific claim — see
+the <a href="about.html">About page</a> for how it was used.</p>
 """
     return body
 
@@ -257,7 +270,8 @@ def main():
             nav_links.append(f'<a href="chapter-{ch["num"]+1}.html">Next &rarr;</a>')
         body = f'<h2>Chapter {ch["num"]}: {ch["title"]}</h2>\n{html}\n<p class="chapter-nav">{" &middot; ".join(nav_links)}</p>'
         out_path = OUT / f"chapter-{ch['num']}.html"
-        out_path.write_text(page(f"Chapter {ch['num']}", body), encoding="utf-8")
+        chapter_nav = nav_html(chapters, f'chapter-{ch["num"]}')
+        out_path.write_text(page(f"Chapter {ch['num']}", body, chapter_nav), encoding="utf-8")
         print(f"wrote {out_path.relative_to(ROOT)}")
 
     # Home page: chapter list
@@ -284,25 +298,86 @@ creation?</p>
 <ol class="chapter-list">
 {items}
 </ol>
-<p>The full story outline is still being settled — this site currently
-builds the four chapters that are sourced and written. See
-<a href="sources.html">Sources</a> for every citation and what each tag
-means.</p>
 """
-    (OUT / "index.html").write_text(page("Home", home_body), encoding="utf-8")
+    (OUT / "index.html").write_text(page("Home", home_body, nav_html(chapters, "home")), encoding="utf-8")
     print("wrote index.html")
 
     # Sources page: legend + every tagged citation
     sources_body = build_sources_page(chapters, md)
-    (OUT / "sources.html").write_text(page("Sources", sources_body), encoding="utf-8")
+    (OUT / "sources.html").write_text(
+        page("Sources", sources_body, nav_html(chapters, "sources")), encoding="utf-8"
+    )
     print("wrote sources.html")
 
     # About page (static for now)
     about_md = (CONTENT / "about.md").read_text(encoding="utf-8")
     md.reset()
     about_html = md.convert(about_md)
-    (OUT / "about.html").write_text(page("About", about_html), encoding="utf-8")
+    (OUT / "about.html").write_text(page("About", about_html, nav_html(chapters, "about")), encoding="utf-8")
     print("wrote about.html")
+
+    # Book download page
+    read_body = """
+<p class="lede">All four chapters as one ebook, with images and citations,
+to download as an EPUB or a PDF.</p>
+<p class="read-actions">
+  <a class="read-btn" href="books/a-torrent-of-light.epub" download>Download the EPUB</a>
+  <a class="read-btn" href="books/a-torrent-of-light.pdf" download>Download the PDF</a>
+</p>
+"""
+    (OUT / "read.html").write_text(page("Book Download", read_body, nav_html(chapters, "read")), encoding="utf-8")
+    print("wrote read.html")
+
+    # Print/ebook edition: every chapter on one page, citations visible only
+    # in its own Sources section at the end, matching the website.
+    print_sections = []
+    for ch in chapters:
+        md.reset()
+        html = md.convert(strip_citations(ch["md"]))
+        html = fix_image_paths(html, depth=0)
+        print_sections.append(
+            f'<section class="print-chapter" id="chapter-{ch["num"]}">\n'
+            f'<h1>Chapter {ch["num"]}: {ch["title"]}</h1>\n{html}\n</section>'
+        )
+    toc_items = "\n".join(
+        f'<li><a href="#chapter-{c["num"]}">Chapter {c["num"]}: {c["title"]}</a></li>' for c in chapters
+    )
+    print_title = f"""
+<section class="print-title">
+<h1>{TITLE}</h1>
+<p class="print-lede">{SUBTITLE}</p>
+<blockquote class="epigraph">
+<p>&ldquo;Life and death appeared to me ideal bounds, which I should first
+break through, and pour a torrent of light into our dark world. A new
+species would bless me as its creator and source.&rdquo;</p>
+<p>&mdash; Victor Frankenstein, Ch. 4, in Mary Shelley's <em>Frankenstein; or, The Modern Prometheus</em></p>
+</blockquote>
+<p>A Democracy's Library story from the Internet Archive.</p>
+<nav class="print-toc"><ol>
+{toc_items}
+<li><a href="#print-sources">Sources</a></li>
+</ol></nav>
+</section>
+"""
+    print_sources = f'<section class="print-chapter" id="print-sources">\n<h1>Sources</h1>\n{sources_body}\n</section>'
+    story_print_html = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{TITLE} — Print Edition</title>
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="print.css" />
+</head>
+<body class="print-book">
+{print_title}
+{"".join(print_sections)}
+{print_sources}
+</body>
+</html>
+"""
+    (OUT / "story-print.html").write_text(story_print_html, encoding="utf-8")
+    print("wrote story-print.html")
 
 
 if __name__ == "__main__":

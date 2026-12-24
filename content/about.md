@@ -44,10 +44,13 @@ them their own.
   `about.html` (`pip install -r requirements.txt`).
 - Images are public-domain or Creative-Commons-licensed photographs and
   portraits from Wikimedia Commons, credited in their own captions.
-- **What is left out, so far:** a timeline, a glossary, search, and ebook
-  downloads — all present in the Savannah River explorer this one is
-  modeled on. A fourth chapter, and further theses and dissertations, are
-  still being worked through.
+- `build/make_epub.py` and `build/make_pdf.py` build the downloadable
+  EPUB and PDF editions on the [Book Download](read.html) page from the
+  same chapters, with every citation moved to a Sources section at the
+  end, matching the site.
+- **What is left out, so far:** a timeline, a glossary and search — all
+  present in the Savannah River explorer this one is modeled on. Further
+  theses and dissertations are still being worked through.
 
 ## Credits
 

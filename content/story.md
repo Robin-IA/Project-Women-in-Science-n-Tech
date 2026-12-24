@@ -171,7 +171,7 @@ lifetime. Between them, they are the 20th century's literal answer to
 Mary Shelley's 19th-century question: not a philosophy of the principle of life,
 but its physical, moving, discoverable mechanics. Neither woman is on
 record invoking *Frankenstein* by name — the discovery stands on its own,
-and this project's only claim is narrower: that the question the novel asks
+and the only claim here is narrower: that the question the novel asks
 and refuses to answer was answered anyway, by two women working in labs as
 reluctant to have them as Chapter 1's learned societies, credited late in
 Franklin's case and only after decades of being dismissed in McClintock's.
@@ -210,11 +210,11 @@ Library
 *Emmanuelle Charpentier and Jennifer Doudna. Bianca Fioretti / Hallbauer & Fioretti (Charpentier portrait); [User:Duncan.Hull](https://commons.wikimedia.org/wiki/User:Duncan.Hull) and The Royal Society (Doudna portrait). CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emmanuelle_Charpentier_and_Jennifer_Doudna.jpg).*
 
 This is the clearest version of Mary Shelley's own question that this
-project has found: not "can this be done," but "should it," asked by one
+story has found: not "can this be done," but "should it," asked by one
 of the people who made it possible, in a room built to decide what the
 public is told about that choice. Doudna is not on record invoking
-*Frankenstein* by name — the hearing stands on its own, and this project's
-only claim is that the question it put to Congress is the same one
+*Frankenstein* by name — the hearing stands on its own, and the only
+claim here is that the question it put to Congress is the same one
 Shelley's novel asked and never answered.
 
 ---
@@ -283,7 +283,7 @@ when she refused, she was fired
 *Timnit Gebru at TechCrunch Disrupt San Francisco, 2018. TechCrunch, CC BY 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Timnit_Gebru_crop.jpg).*
 
 Neither Buolamwini nor Gebru is on record invoking *Frankenstein* by name.
-The parallel is this project's own framing: both found the same shape of
+The parallel is this story's own framing: both found the same shape of
 problem Victor's story warned about two centuries earlier — a creation
 deployed before its maker had reckoned with what it would do — and both
 said so, in testimony and in print, in time for someone to act on it.

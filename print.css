@@ -1,0 +1,65 @@
+/* The whole story on one page, for the downloadable PDF and for printing.
+   Loaded alongside style.css, which still supplies caption, epigraph and
+   tag styling; this file only adds the book layout and page breaks. */
+
+body.print-book {
+  background: #fff;
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.print-title {
+  page-break-after: always;
+  padding-top: 2rem;
+}
+
+.print-title h1 {
+  font-size: 2rem;
+  margin: 0 0 1rem;
+}
+
+.print-toc {
+  margin-top: 2rem;
+}
+
+.print-toc ol {
+  padding-left: 1.5rem;
+}
+
+.print-toc li {
+  margin: 0.3rem 0;
+}
+
+.print-chapter {
+  page-break-before: always;
+}
+
+.print-chapter > h1 {
+  font-size: 1.6rem;
+  margin: 0 0 1rem;
+}
+
+.print-chapter h2 {
+  font-size: 1.2rem;
+  margin: 1.6rem 0 0.4rem;
+  page-break-after: avoid;
+}
+
+.print-book p {
+  orphans: 3;
+  widows: 3;
+}
+
+.print-book img {
+  display: block;
+  max-width: 100%;
+  max-height: 7in;
+  height: auto;
+  margin: 0 auto;
+}
+
+@page {
+  size: Letter;
+  margin: 0.8in 0.75in;
+}
