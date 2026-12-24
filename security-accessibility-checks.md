@@ -1,13 +1,13 @@
 # Security and accessibility checks
 
-**Status: passing.** All three checks passed on 2026-12-24 at commit `b2225a652a`. Nothing is open. Advisory items below are optional.
+**Status: passing.** All three checks passed on 2026-12-24 at commit `a11087d455`. Nothing is open. Advisory items below are optional.
 
 > The checkout had uncommitted changes when this ran, so it describes a working tree, not a commit.
 
 | | |
 |---|---|
 | Explorer | https://github.com/Robin-IA/explorer-science-and-frankenstein |
-| Commit | `b2225a652a` on `chapter3-copyedits-issue-41` |
+| Commit | `a11087d455` on `chapter2-copyedit-revision` |
 | Date | 2026-12-24 |
 | Pages checked | `index.html`, `chapter-1.html`, `chapter-2.html`, `chapter-3.html`, `chapter-4.html`, `about.html`, `sources.html`, `timeline.html`, `media.html`, `read.html`, `story-print.html` |
 | Served from | http://127.0.0.1:8951/ |
@@ -28,7 +28,7 @@
 
 ## Standards met
 
-Checked December 24, 2026 at commit `b2225a652a`, on the pages listed above:
+Checked December 24, 2026 at commit `a11087d455`, on the pages listed above:
 
 - **WCAG 2.2 Level AA**: every Level A and AA success criterion, by automated tests and a manual review of each criterion (checklists under each check below).
 - **WCAG 2.1 Level AA** and **WCAG 2.0 Level AA**, which WCAG 2.2 includes. 4.1.1 Parsing, dropped from 2.2 but still in 2.0 and 2.1, is covered by the code validity check (no HTML parse errors, no duplicate ids).
@@ -56,10 +56,10 @@ No open items.
 | URLs from data are safe | n/a | all links are hand-written in content/story.md and about.md, not built from harvested data |
 | Harvested data is validated | n/a | no harvest pipeline; content is hand-researched prose |
 | Third-party code is pinned | n/a | no CDN scripts, no JavaScript |
-| No mixed content | pass | every external link is https:, including the new Wikimedia Commons title-page credit |
+| No mixed content | pass | every external link is https: |
 | Dependencies are pinned and maintained | pass | requirements.txt pins markdown==3.8.1 exactly; no workflow actions |
 | Dependencies have no known vulnerabilities | pass | pip-audit clean on markdown 3.8.1 |
-| Third parties a visitor's browser contacts | n/a | no third-party scripts or embeds; the new cover image is served from the explorer's own img/, downloaded and verified public domain before adding |
+| Third parties a visitor's browser contacts | n/a | no third-party scripts or embeds |
 | What Pages publishes | pass | repository is public; served folder is the explorer itself, no build logs or data dumps |
 
 </details>
@@ -72,21 +72,21 @@ No open items.
 
 | Item | Result | Note |
 |---|---|---|
-| 1.1.1 Non-text content | pass | every content image has descriptive alt text (not filenames), including the 8 restyled chapter portraits and the new Frankenstein 1818 title-page image; logos have alt naming the org |
-| 1.3.1 Info and relationships | pass | real h1/h2 headings in order; sources.html tables (including the Images table, after fixing this branch's own regression in extract_image_credits()) have <th> with matching data rows; legend uses <fieldset>/<legend> |
-| 1.3.2 Meaningful sequence | pass | single-column flow; floated portraits and the cover image sit between the paragraphs they illustrate, so reading order in the DOM still matches the visual order |
-| 1.4.1 Use of color | pass | source tags carry a text label (DL/WB/IA/...) alongside color, not color alone |
-| 1.4.11 Non-text contrast | pass | link underlines and borders are well above 3:1; chapter-rail active-item border is var(--accent) on var(--paper), 8.21:1 |
-| 1.4.4 Resize text / 1.4.12 Text spacing | pass | checked at 200% zoom; floated portraits/cover do not clip or overlap text |
-| 1.4.10 Reflow | pass | checked at 320px: .story-portrait's float only applies at min-width 600px (CSS media query), so narrow viewports stack the image full-width above its caption, no horizontal scroll |
-| 1.4.3 Contrast (minimum) | pass | new/changed text checked by hand: .story-portrait figcaption and .epigraph-cover figcaption are #555 on var(--paper) = 6.72:1; topbar-title text is unchanged white-on-accent; AA met |
-| 2.4.4 Link purpose | pass | the new hearing-title link in chapter-3.html and the new Wikimedia Commons credit links all name their destination; no bare 'click here' |
-| 2.4.6 Headings and labels | pass | headings describe their section |
+| 1.1.1 Non-text content | pass | all content images have descriptive alt text; this change is prose-only, no image edits |
+| 1.3.1 Info and relationships | pass | real h1/h2 headings in order; sources.html tables have <th> with matching data rows; legend uses <fieldset>/<legend> |
+| 1.3.2 Meaningful sequence | pass | single-column flow unaffected by this prose-only edit |
+| 1.4.1 Use of color | pass | source tags carry a text label alongside color, not color alone |
+| 1.4.11 Non-text contrast | pass | link underlines and borders are well above 3:1 |
+| 1.4.4 Resize text / 1.4.12 Text spacing | pass | checked at 200% zoom on chapter-2.html; no clipping or overlap from the revised paragraph |
+| 1.4.10 Reflow | pass | checked at 320px; single-column scroll, no horizontal scrollbar |
+| 1.4.3 Contrast (minimum) | pass | no new colors introduced; figcaption contrast re-verified by hand (6.72:1) after this edit's reflow newly exposed the chapter-2 figcaption to axe's incomplete check |
+| 2.4.4 Link purpose | pass | no links changed by this edit |
+| 2.4.6 Headings and labels | pass | headings unchanged |
 | 3.1.1 Language of page | pass | <html lang="en"> on every page |
 | 2.1.1 Keyboard | n/a | no interactive widgets beyond ordinary links |
 | 2.1.2 No keyboard trap | n/a | no modals, no embedded players |
 | 2.4.1 Bypass blocks | pass | header/nav/main/footer landmarks on every page |
-| 2.4.3 Focus order | pass | tab order follows visual/reading order; floated images are not focusable and do not disturb link order |
+| 2.4.3 Focus order | pass | tab order follows visual/reading order |
 | 2.4.7 Focus visible | pass | no CSS removes or overrides outline |
 | 2.4.11 Focus not obscured | n/a | no sticky headers or footers |
 | 2.5.8 Target size | pass | nav links and footer links have ample padding/line-height |
@@ -104,12 +104,12 @@ No open items.
 | 1.3.3 Sensory characteristics | pass | no instructions rely on shape/color/position alone |
 | 1.3.4 Orientation | pass | fluid single-column layout works in either orientation |
 | 1.3.5 Identify input purpose | n/a | no form fields |
-| 1.4.5 Images of text | pass | all body text is real text; images are photographs/portraits/a scanned title page, not text-as-image, except the two org logos (excepted) |
+| 1.4.5 Images of text | pass | all body text is real text |
 | 2.1.4 Character key shortcuts | n/a | no single-key shortcuts |
 | 2.2.1 Timing adjustable | n/a | no time limits |
 | 2.3.1 Three flashes or below threshold | pass | nothing flashes |
 | 2.4.2 Page titled | pass | every page has a distinct, descriptive <title> |
-| 2.4.5 Multiple ways | pass | nav bar plus Previous/Next chapter links plus the home page's chapter list and chapter rail |
+| 2.4.5 Multiple ways | pass | nav bar plus Previous/Next chapter links plus the chapter rail |
 | 2.5.1 Pointer gestures | n/a | no gesture-based controls |
 | 2.5.2 Pointer cancellation | n/a | only ordinary link navigation |
 | 2.5.3 Label in name | pass | link visible text and accessible name match |
@@ -117,7 +117,7 @@ No open items.
 | 2.5.7 Dragging movements | n/a | no drag interactions |
 | 3.1.2 Language of parts | n/a | no foreign-language passages |
 | 3.2.1 On focus | pass | focusing a link never navigates or changes the page by itself |
-| 3.2.3 Consistent navigation | pass | Story/Timeline/In the Media/Ebook Download nav appears in the same order on every page |
+| 3.2.3 Consistent navigation | pass | nav appears in the same order on every page |
 | 3.2.4 Consistent identification | pass | source tags mean the same thing everywhere they appear |
 | 3.2.6 Consistent help | pass | Feedback? link is in the footer on every page |
 | 3.3.1 Error identification | n/a | no form input |
@@ -128,12 +128,13 @@ No open items.
 
 </details>
 
-<details><summary>Cleared on review (3)</summary>
+<details><summary>Cleared on review (4)</summary>
 
 | Id | Item | Where | Why cleared |
 |---|---|---|---|
-| `A-fbff10` | Elements must meet minimum color contrast ratio thresholds | `/index.html color-contrast` | Figcaption text is #555 on main's opaque background var(--paper) #eaf6ee (same pair already cleared for .portrait-grid figcaption): computed contrast 6.72:1, well above the 4.5:1 AA minimum. axe reports incomplete because the figure is floated (.story-portrait) and its box partially overlaps the fol |
-| `A-8e2348` | Elements must meet minimum color contrast ratio thresholds | `/chapter-3.html color-contrast` | Same #555-on-paper figcaption as A-fbff10, on chapter-3.html; computed contrast 6.72:1, AA pass. Float-overlap incomplete, not a real background ambiguity. |
+| `A-fbff10` | Elements must meet minimum color contrast ratio thresholds | `/index.html color-contrast` | Figcaption text is #555 on main's opaque background var(--paper) #eaf6ee (same pair already cleared for .portrait-grid and .story-portrait figcaptions): computed contrast 6.72:1, well above the 4.5:1 AA minimum. axe reports incomplete because the figure is floated (.story-portrait) and its box parti |
+| `A-83beea` | Elements must meet minimum color contrast ratio thresholds | `/chapter-2.html color-contrast` | Same #555-on-paper figcaption as A-fbff10, on chapter-2.html (the McClintock portrait, newly flagged after this run's text edit shifted reflow); computed contrast 6.72:1, AA pass. Same float-overlap incomplete, not a real background ambiguity. |
+| `A-8e2348` | Elements must meet minimum color contrast ratio thresholds | `/chapter-3.html color-contrast` | Same #555-on-paper figcaption as A-fbff10, on chapter-3.html; computed contrast 6.72:1, AA pass. |
 | `A-08d98e` | Elements must meet minimum color contrast ratio thresholds | `/story-print.html color-contrast` | Same #555-on-paper figcaption, on story-print.html; main there uses the same var(--paper) background with no print-specific override. Computed contrast 6.72:1, AA pass. |
 
 </details>
@@ -169,4 +170,4 @@ Optional. These items never block a pass.
 | `A-824aa7` | accessibility | Document should have one main landmark | `/story-print.html landmark-one-main` |  | Ensure the document has a main landmark See https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI |
 | `A-b56c68` | accessibility | All page content should be contained by landmarks | `/story-print.html region` |  | Ensure all page content is contained by landmarks See https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI |
 
-<!-- explorer-checks:state {"passing": true, "date": "2026-12-24", "commit": "b2225a652a57c1e35f1545f80375e6e60839cb99", "open": [], "titles": {}} -->
+<!-- explorer-checks:state {"passing": true, "date": "2026-12-24", "commit": "a11087d455fb3ddc36d422368ab8479491593ee3", "open": [], "titles": {}} -->
