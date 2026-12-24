@@ -297,32 +297,42 @@ def build_home_slideshow(chapters):
         f'<figure><img alt="{alt}" src="{src}" /><figcaption>{name}</figcaption></figure>'
         for src, alt, name in PORTRAIT_GRID
     )
+    # A 3x5-ratio rectangle, laid out as 3 rows of 3 cells; 8 photos leave
+    # the ninth cell empty rather than stretching one image to fill it.
+    portrait_figs += '\n<div aria-hidden="true"></div>'
     slides = [
         f"""<div class="slide" id="slide-1" tabindex="-1" role="group" aria-roledescription="slide" aria-label="1 of {total}: the women in this story">
-<p class="slide-heading">The women in this story</p>
+<div class="slide-body"><p class="slide-heading">The women in this story</p></div>
 <div class="portrait-grid">
 {portrait_figs}
 </div>
-{nav(1)}
+<div class="slide-body">{nav(1)}</div>
 </div>""",
         f"""<div class="slide" id="slide-2" tabindex="-1" role="group" aria-roledescription="slide" aria-label="2 of {total}: a vintage chemistry lecture">
-<img alt="A satirical 1802 print of Humphry Davy lecturing at the Royal Institution, with a packed and visibly amused audience" src="img/davy-lecture.jpg" />
+<div class="slide-media"><img alt="A satirical 1802 print of Humphry Davy lecturing at the Royal Institution, with a packed and visibly amused audience" src="img/davy-lecture.jpg" /></div>
+<div class="slide-body">
 <p class="slide-caption">The science Shelley wrote into <em>Frankenstein</em></p>
 {nav(2)}
+</div>
 </div>""",
         f"""<div class="slide" id="slide-3" tabindex="-1" role="group" aria-roledescription="slide" aria-label="3 of {total}: a scientist at her bench">
-<img alt="A 1947 photograph of Barbara McClintock in her laboratory" src="img/barbara-mcclintock.jpg" />
+<div class="slide-media"><img alt="A 1947 photograph of Barbara McClintock in her laboratory" src="img/barbara-mcclintock.jpg" /></div>
+<div class="slide-body">
 <p class="slide-caption">A scientist at her bench</p>
 {nav(3)}
+</div>
 </div>""",
     ]
     for i, ch in enumerate(chapters):
         n = 4 + i
         src, alt = CHAPTER_SLIDE_IMAGES[ch["num"]]
+        media_class = "slide-media media-frontispiece" if ch["num"] == 1 else "slide-media"
         slides.append(f"""<div class="slide" id="slide-{n}" tabindex="-1" role="group" aria-roledescription="slide" aria-label="{n} of {total}: Chapter {ch['num']}">
-<img alt="{alt}" src="{src}" />
+<div class="{media_class}"><img alt="{alt}" src="{src}" /></div>
+<div class="slide-body">
 <p class="slide-caption"><a href="chapter-{ch['num']}.html">Chapter {ch['num']}: {ch['title']}</a></p>
 {nav(n)}
+</div>
 </div>""")
 
     slideshow = f"""
