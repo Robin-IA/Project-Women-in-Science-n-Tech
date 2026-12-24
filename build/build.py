@@ -32,7 +32,6 @@ TAG_NAMES = {
     "OL": "Open Library",
     "ETD": "Theses & Dissertations (Internet Archive)",
     "EXT": "Held elsewhere",
-    "WP": "Wikipedia (background only)",
 }
 
 BANNER = f"""
@@ -73,6 +72,7 @@ part of <a href="https://archive.org/details/democracys-library">Democracy's
 Library</a>. Developed by Robin Fay, Democracy's Library, with
 <a href="https://claude.com/claude-code">Claude Code</a>.</p>
 <p>Feedback? <a href="mailto:info@archive.org?subject=Democracy%27s%20Library%20Explorer">Email us</a></p>
+<p><a href="about.html">About this project</a></p>
 <p>{LAST_UPDATED}</p>
 <!-- explorer-checks:note -->
 <p class="explorer-checks-note" style="font-size:clamp(0.8333rem, 0.875em, 1rem);margin:1em 0 0">
@@ -135,6 +135,23 @@ def extract_citations(chapters):
     return citations
 
 
+IMAGE_CAPTION_RE = re.compile(
+    r"!\[(.*?)\]\(\.\./img/[^)]+\)\n\*(.*?)\*", re.S
+)
+COMMONS_LINK_RE = re.compile(r"\[Wikimedia Commons\]\(([^)]+)\)")
+
+
+def extract_image_credits(chapters):
+    """Pull every image caption crediting Wikimedia Commons out of each chapter."""
+    credits = []
+    for ch in chapters:
+        for alt, caption in IMAGE_CAPTION_RE.findall(ch["md"]):
+            commons_match = COMMONS_LINK_RE.search(caption)
+            if commons_match:
+                credits.append({"chapter": ch["num"], "alt": alt, "url": commons_match.group(1)})
+    return credits
+
+
 def build_sources_page(chapters, md):
     citations = extract_citations(chapters)
     counts = {tag: 0 for tag in TAG_NAMES}
@@ -162,6 +179,13 @@ def build_sources_page(chapters, md):
         for c in citations
     )
 
+    image_credits = extract_image_credits(chapters)
+    image_rows = "\n".join(
+        f'<tr><td>Chapter {c["chapter"]}</td>'
+        f'<td><a href="{c["url"]}">{c["alt"]}</a></td></tr>'
+        for c in image_credits
+    )
+
     body = f"""
 <p class="lede">Every source cited in this explorer, tagged by where it is
 held. See <code>content/roster.md</code> in the repository for the full
@@ -173,6 +197,21 @@ verification notes behind each one.</p>
 {rows}
 </tbody>
 </table>
+<h2>Images, via Wikimedia Commons</h2>
+<p>Portraits and prints used as illustrations, not cited as evidence for any
+claim in the text. Each links to its file page on Commons, where the
+license and original source are recorded.</p>
+<table class="sources-table">
+<thead><tr><th>Chapter</th><th>Image</th></tr></thead>
+<tbody>
+{image_rows}
+</tbody>
+</table>
+<h2>Consulted, not cited</h2>
+<p>Wikipedia was used for orientation and fact-checking while researching
+this project, as general background rather than as a source for any
+specific claim — see the <a href="about.html">About page</a> for how it
+was used.</p>
 """
     return body
 
