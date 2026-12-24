@@ -19,7 +19,7 @@ body {
 }
 
 .topbar {
-  background: var(--ink);
+  background: var(--accent);
   color: #fff;
   padding: 1rem 1rem 0;
 }
