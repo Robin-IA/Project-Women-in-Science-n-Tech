@@ -380,9 +380,9 @@ species would bless me as its creator and source.&rdquo;</p>
 <p>&mdash; Victor Frankenstein, Ch. 4, in Mary Shelley's <em>Frankenstein; or, The Modern Prometheus</em></p>
 </blockquote>
 <p class="lede">Women in science and technology: an exploration of two centuries
-of experimentation and discovery, against the one question Mary Shelley's
-<em>Frankenstein</em> asks throughout — who answers for unchecked
-creation?</p>
+of experimentation and discovery, against one of the questions that Mary
+Shelley's <em>Frankenstein</em> asks throughout — who answers for
+unchecked creation?</p>
 {slideshow}
 <ol class="chapter-list">
 {items}
