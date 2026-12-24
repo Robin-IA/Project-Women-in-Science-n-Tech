@@ -12,7 +12,12 @@
 
 body {
   margin: 0;
-  background: var(--paper);
+  background-color: #091410;
+  background-image:
+    repeating-linear-gradient(90deg, rgba(234, 246, 238, 0.05) 0 1px, transparent 1px 34px),
+    repeating-linear-gradient(0deg, rgba(234, 246, 238, 0.05) 0 1px, transparent 1px 34px),
+    repeating-linear-gradient(55deg, rgba(20, 83, 45, 0.45) 0 2px, transparent 2px 46px),
+    repeating-linear-gradient(-55deg, rgba(20, 83, 45, 0.45) 0 2px, transparent 2px 46px);
   color: var(--ink);
   font-family: Georgia, "Times New Roman", serif;
   line-height: 1.6;
@@ -111,6 +116,7 @@ main {
   max-width: var(--max-width);
   margin: 0 auto;
   padding: 1.5rem 1rem 3rem;
+  background: var(--paper);
 }
 
 h2 {
@@ -436,6 +442,7 @@ footer {
   font-family: -apple-system, system-ui, sans-serif;
   font-size: 0.8rem;
   color: #555;
+  background: var(--paper);
   border-top: 1px solid var(--rule);
 }
 
