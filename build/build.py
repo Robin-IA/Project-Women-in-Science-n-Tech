@@ -35,7 +35,7 @@ def nav_html(active):
     return '<nav class="tabs">\n  ' + "\n  ".join(links) + "\n</nav>"
 
 
-CHAPTER_NUMS = []  # set once in main()
+CHAPTER_INFO = []  # [(num, title), ...], set once in main()
 
 
 def chapter_rail_html(active):
@@ -44,14 +44,17 @@ def chapter_rail_html(active):
         current = ' aria-current="page"' if key == active else ""
         return f'<a href="{href}"{current}>{label}</a>'
 
-    links = [link("index.html", "Story", 0)]
-    links += [
-        link(f"chapter-{n}.html", f"Chapter {n}", n) for n in CHAPTER_NUMS
-    ]
+    story_link = link("index.html", "Story", 0)
+    chapter_items = "\n    ".join(
+        f'<li>{link(f"chapter-{n}.html", f"Chapter {n}: {title}", n)}</li>'
+        for n, title in CHAPTER_INFO
+    )
     return (
-        '<nav class="chapter-rail" aria-label="Chapters">\n  <p>In this story</p>\n  '
-        + "\n  ".join(links)
-        + "\n</nav>"
+        '<nav class="chapter-rail" aria-label="Chapters">\n'
+        "  <p>In this story</p>\n"
+        f"  {story_link}\n"
+        f"  <ul>\n    {chapter_items}\n  </ul>\n"
+        "</nav>"
     )
 
 TAG_NAMES = {
@@ -360,7 +363,7 @@ def build_image_list():
 
 
 def main():
-    global LAST_UPDATED, CHAPTER_NUMS
+    global LAST_UPDATED, CHAPTER_INFO
     now = datetime.now(ZoneInfo("America/Los_Angeles"))
     offset = now.strftime("%z")
     offset = offset[:3] + ":" + offset[3:]
@@ -371,7 +374,7 @@ def main():
 
     story_md = (CONTENT / "story.md").read_text(encoding="utf-8")
     chapters = split_chapters(story_md)
-    CHAPTER_NUMS = [c["num"] for c in chapters]
+    CHAPTER_INFO = [(c["num"], c["title"]) for c in chapters]
 
     md = markdown.Markdown(extensions=["extra"])
 

@@ -224,36 +224,32 @@ Franklin's case and only after decades of being dismissed in McClintock's.
 Mary Shelley's question in *Frankenstein* — *Whence did the principle of
 life proceed?* — is not a 19th-century question that science outgrew. It
 is a question that recurs, asked in new rooms, by new people, about new
-tools, as the Enlightenment's confidence in method keeps pushing forward,
-now into government hearing rooms rather than private laboratories alone.
-This chapter follows it into a congressional hearing room, a century and a
-half later, where the tool in question edits the human genome itself.
+tools from gene editing to AI, as the Enlightenment's confidence in method
+keeps pushing forward, now into government hearing rooms rather than
+private laboratories alone.
 
 ## Jennifer Doudna, testifying on heritable edits
 
 On June 16, 2015, Jennifer Doudna testified before the U.S. House Committee
-on Science, Space, and Technology, at a hearing titled "The Science and
-Ethics of Genetically Engineered Human DNA." She sat alongside Dr. Elizabeth
-McNally, a geneticist at Northwestern, and Dr. Jeffrey Kahn, a bioethicist at
-Johns Hopkins, and argued for public debate before any heritable edit to the
-human genome proceeds. The hearing record itself is held in Democracy's
-Library
-([DL: "The Science and Ethics of Genetically Engineered Human DNA," 2015](https://archive.org/details/gov.gpo.fdsys.CHRG-114hhrg97564)).
-Her own written statement to the committee put the caution plainly: "A
-recent Perspective that I co-authored advocated a halt to any clinical
+on Science, Space, and Technology, at a hearing titled
+["The Science and Ethics of Genetically Engineered Human DNA."](https://archive.org/details/gov.gpo.fdsys.CHRG-114hhrg97564)
+She sat alongside Dr. Elizabeth McNally, a geneticist at Northwestern, and
+Dr. Jeffrey Kahn, a bioethicist at Johns Hopkins, and argued for public
+debate before any heritable edit to the human genome proceeds. Her own
+written statement to the committee put the caution plainly: "A recent
+Perspective that I co-authored advocated a halt to any clinical
 applications of human germ line editing until the safety, efficacy and
 ethical considerations of such use have been assessed."
 
-![Emmanuelle Charpentier and Jennifer Doudna, co-discoverers of CRISPR-Cas9 gene editing](../img/charpentier-doudna.jpg)
-*Emmanuelle Charpentier and Jennifer Doudna. Bianca Fioretti / Hallbauer & Fioretti (Charpentier portrait); [User:Duncan.Hull](https://commons.wikimedia.org/wiki/User:Duncan.Hull) and The Royal Society (Doudna portrait). CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emmanuelle_Charpentier_and_Jennifer_Doudna.jpg).*
+![Jennifer Doudna, co-discoverer of CRISPR-Cas9 gene editing](../img/doudna.jpg)
+*Jennifer Doudna. [User:Duncan.Hull](https://commons.wikimedia.org/wiki/User:Duncan.Hull) and The Royal Society. CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Professor_Jennifer_Doudna_ForMemRS_(cropped).jpg).*
 
 This is the clearest version of Mary Shelley's own question that this
 story has found: not "can this be done," but "should it," asked by one
-of the people who made it possible, in a room built to decide what the
-public is told about that choice. Doudna is not on record invoking
-*Frankenstein* by name — the hearing stands on its own, and the only
-claim here is that the question it put to Congress is the same one
-Shelley's novel asked and never answered.
+of the people who made it possible, discussed in public debate. The
+question it put to Congress is the same one Shelley asked in her own
+words — *"Whence did the principle of life proceed?"* — and never
+answered.
 
 ---
 
