@@ -12,8 +12,15 @@ That is a real gap, not a judgment that none exists; it is tracked as a
 explorer's open item. A source counts as **DL** (Democracy's Library) only
 if its archive.org identifier's metadata collection matches Democracy's
 Library's `search_collection` scope expression. The Chapter 1 sources below
-are not tagged DL. The Chapter 2 congressional hearing is: its collection
+are not tagged DL. The Chapter 3 congressional hearing is: its collection
 includes `USGovernmentDocuments`, which is in that expression directly.
+
+**Chapter 2 added December 23, 2026**, replacing an earlier plan for a
+policy-history middle chapter (NSF-era reports, the 2002 Senate "Women in
+Science and Technology" hearing). Per Robin: the project stays with women
+*doing* the specific science and technology *Frankenstein* represents, not
+generic workforce-representation history. Franklin and McClintock were
+checked live against the same four platforms on December 23, 2026.
 
 ## Chapter 1 roster
 
@@ -46,6 +53,35 @@ Victor's own education. Marcet is the closest living thread to that claim
 
 ## Chapter 2 roster
 
+| Name | QID | Why she is sourceable |
+|---|---|---|
+| Rosalind Franklin | [Q7474](https://www.wikidata.org/wiki/Q7474) | Her own papers are not open on archive.org, but Anne Sayre's 1975 *Rosalind Franklin and DNA* — the biography, written by a personal friend, that first corrected the record Watson's *The Double Helix* had set — is on archive.org, controlled digital lending: [`rosalindfranklin00anne`](https://archive.org/details/rosalindfranklin00anne). A 2011 young-adult biography is also CDL: [`rosalindfranklin0000youn`](https://archive.org/details/rosalindfranklin0000youn) (Yount, *Rosalind Franklin: Photographing Biomolecules*). [OL16426767A](https://openlibrary.org/authors/OL16426767A). |
+| Barbara McClintock | [Q199654](https://www.wikidata.org/wiki/Q199654) | Her own collected papers are on archive.org, controlled digital lending: [`discoverycharact0000mccl`](https://archive.org/details/discoverycharact0000mccl), "The Discovery and Characterization of Transposable Elements: The Collected Papers of Barbara McClintock" (1987) — her own record of the work, not a secondary account of it. |
+
+### Why these two, together
+
+Victor Frankenstein never names his method, only his question: *"Whence
+did the principle of life proceed?"* Franklin's 1952–53 X-ray diffraction
+work gave the physical structure that answers where heredity's information
+sits; McClintock's decades of work on maize, culminating in the 1983 Nobel
+for the discovery of transposable elements ("jumping genes"), showed that
+structure was not even fixed — that the genome itself rearranges. Between
+them they are the 20th century doing, in a laboratory, the literal thing
+the novel only gestures at: finding out what carries and moves the
+"principle of life." This is not a policy or workforce-representation
+chapter; it is women publishing the science itself, the same test Chapter 1
+applies to Marcet, Herschel and Somerville.
+
+### Chapter 2 not yet done
+
+- Franklin's own Photo 51 / 1953 papers were not found openly readable on
+  archive.org this pass — the chapter leans on Sayre's biography rather
+  than a primary document in Franklin's own hand, and should say so.
+- Neither source has been checked against Democracy's Library's own scope
+  expression this pass.
+
+## Chapter 3 roster
+
 Checked live against the same four platforms on December 23, 2026, plus a
 direct Democracy's Library scope search (`advancedsearch.php` restricted
 to DL's `search_collection` expression) for primary sources, which is how
@@ -70,16 +106,17 @@ heritable-genome edit should be allowed." That is Victor's own question,
 asked in a government hearing room, by one of the people who made the
 tool possible — a stronger anchor than the editorial framing alone.
 
-### Chapter 2 not yet done
+### Chapter 3 not yet done
 
 - Charpentier has no DL or archive.org primary source found this pass —
   carried forward, not dropped; a Nobel co-discoverer earns another look.
 - The Senate's 2002 "Women in Science and Technology" hearing
   ([`gov.gpo.fdsys.CHRG-107shrg91728`](https://archive.org/details/gov.gpo.fdsys.CHRG-107shrg91728))
-  surfaced in the same DL search but fits an institutional-access angle
-  closer to Chapter 1's theme than to this chapter's gene-editing/AI-ethics
-  one — left out of this roster pending a decision on whether it is a third
-  chapter or belongs with Chapter 1.
+  surfaced in the same DL search but is policy/workforce history, the
+  framing Robin has ruled out for this project — left out, not carried
+  forward for this explorer. May fit the separate literary-legacy
+  explorer idea tracked in [frankenstein-explorer-dev#10](https://github.com/georgiawebgurl/frankenstein-explorer-dev/issues/10),
+  or elsewhere; not this project's problem to solve.
 
 ## Chapter structure this roster builds toward
 
@@ -100,7 +137,23 @@ tool possible — a stronger anchor than the editorial framing alone.
    had no British higher education until 1848 — state this plainly rather
    than letting the three successes imply otherwise.
 
-**Chapter 2 — The Question Doesn't Age** (fits [issue #2](https://github.com/Robin-IA/Project-Women-in-Science-n-Tech/issues/2)):
+**Chapter 2 — The Principle of Life Itself** (new this pass, replacing an
+earlier policy-history plan per Robin's scope correction):
+
+1. **The question, restated:** Victor's own words — *"Whence did the
+   principle of life proceed?"* — as the chapter's hinge, a question the
+   novel asks and never answers.
+2. **Rosalind Franklin:** the 1952–53 X-ray diffraction work (Photo 51) that
+   gave DNA's structure, and how her contribution was first erased, then
+   restored by Sayre's 1975 biography.
+3. **Barbara McClintock:** decades of work on maize culminating in the 1983
+   Nobel, showing the genome itself was not fixed — "jumping genes."
+4. **Close:** these are not Frankenstein references, they are the literal
+   20th-century answer to Victor's question, found in a laboratory by two
+   women working largely alone — the same "present but marginal" pattern
+   as Chapter 1, in new buildings.
+
+**Chapter 3 — The Question Doesn't Age** (fits [issue #2](https://github.com/Robin-IA/Project-Women-in-Science-n-Tech/issues/2)):
 
 1. **The hearing room:** the 2015 House hearing itself — Doudna, McNally
    and Kahn testifying together on whether heritable human-genome editing
@@ -118,5 +171,6 @@ tool possible — a stronger anchor than the editorial framing alone.
    a paper on language-model risk is arguing that Frankenstein's question
    recurs, not that any of these five said so themselves.
 
-Scaffolded this pass: both chapters' rosters and outlines. No prose
-written yet; no bio pages built for either chapter.
+Scaffolded this pass: all three chapters' rosters and outlines. Prose
+written for Chapters 1 and 3 (built); Chapter 2 prose follows in this
+pass. No bio pages built yet for any chapter.

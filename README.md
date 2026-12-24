@@ -5,27 +5,33 @@ Asks** — women in science and technology, told from sources held in
 Democracy's Library, the Internet Archive and Open Library, with every
 source labeled by where it is held.
 
-**Explorer:** not published yet. Two chapters are written and build; the
-full outline (see [issue #8](https://github.com/Robin-IA/Project-Women-in-Science-n-Tech/issues/8))
-is still being settled.
+**Explorer:** not published yet. Three chapters are written and build; see
+[issue #8](https://github.com/Robin-IA/Project-Women-in-Science-n-Tech/issues/8)
+for the outline this was settled from.
 
 ## What it is
 
 Started as a side door off [`frankenstein-explorer-dev`](https://github.com/georgiawebgurl/frankenstein-explorer-dev),
 whose three chapters (the science Mary Shelley knew; page to screen; Frankenstein
-at 200 and after) turned up two places where women in science are easy to
-name and source, but too large a digression to fold into that project:
+at 200 and after) turned up places where women in science are easy to
+name and source, but too large a digression to fold into that project. Scope
+is deliberately narrow: women **doing** the specific science and technology
+the novel represents — not a policy or workforce-representation history.
 
 1. **Chapter 1, Present but Marginal** — Jane Marcet, Caroline Herschel,
    Mary Somerville: present in Shelley's own era, marginal to it, and
    documented. Built.
-2. **Chapter 2, The Question Doesn't Age** — Jennifer Doudna's own 2015
+2. **Chapter 2, The Principle of Life Itself** — Rosalind Franklin's 1952–53
+   X-ray diffraction work on DNA's structure and Barbara McClintock's 1983
+   Nobel for transposable elements, as the 20th century's literal answer to
+   Victor Frankenstein's own question. Built.
+3. **Chapter 3, The Question Doesn't Age** — Jennifer Doudna's own 2015
    congressional testimony on heritable gene editing, Joy Buolamwini and
    Timnit Gebru on facial recognition and AI bias. Built.
 
-Two more chapters are proposed but not yet decided or built — a 20th-century
-policy-history chapter and a literary-legacy chapter on women reading and
-reclaiming the novel itself. See issue #8.
+A fourth idea — women reading and reclaiming the novel itself — was spun out
+to a separate future explorer; see
+[frankenstein-explorer-dev#10](https://github.com/georgiawebgurl/frankenstein-explorer-dev/issues/10).
 
 **Not US-only.** Unlike `frankenstein-explorer-dev` and
 `federal-pandemic-record-covid19`, this explorer has no reason to confine
@@ -47,7 +53,8 @@ pip install -r requirements.txt
 python build/build.py
 ```
 
-writes `index.html`, `chapter-1.html`, `chapter-2.html` and `about.html` from
+writes `index.html`, `chapter-1.html`, `chapter-2.html`, `chapter-3.html` and
+`about.html` from
 `content/story.md` and `content/about.md`. To preview it locally:
 
 ```bash

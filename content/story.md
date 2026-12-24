@@ -78,7 +78,75 @@ narrow places it was left ajar.
 
 ---
 
-# Chapter 2: The Question Doesn't Age
+# Chapter 2: The Principle of Life Itself
+
+Victor Frankenstein never explains his method. He explains only his
+question: *"Whence did the principle of life proceed?"* The novel asks it
+and refuses to answer it. A little over a century later, two women
+answered it anyway, in laboratories that were as reluctant to have them as
+Davy's Royal Institution had been reluctant to seat women in its front
+rows — not by writing about the question, but by finding out, physically,
+what carries and moves the thing Victor calls "the principle of life."
+
+## Rosalind Franklin, the structure itself
+
+In 1952, working at King's College London, Rosalind Franklin produced
+"Photo 51" — an X-ray diffraction image of DNA so precise it showed the
+molecule's helical structure outright. Her colleague Maurice Wilkins
+showed the image to James Watson without her knowledge or permission; it
+became one of the pieces of evidence Watson and Francis Crick used to
+publish DNA's double-helix structure in 1953, for which Watson, Crick and
+Wilkins shared the 1962 Nobel Prize. Franklin had died of ovarian cancer
+in 1958, four years before it was awarded; Nobels are not given
+posthumously, and her own measurements had done the hardest of the
+underlying work. James Watson's 1968 memoir, *The Double Helix*, cast her
+dismissively; it took Anne Sayre's 1975 biography, written by a friend who
+had known her, to put Franklin's actual contribution back on the record
+([IA: Sayre, *Rosalind Franklin and DNA*, 1975](https://archive.org/details/rosalindfranklin00anne)).
+
+![A photograph of Rosalind Franklin](../img/rosalind-franklin.jpg)
+*Rosalind Franklin, undated photograph. CSHL, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rosalind-franklin-in-paris.jpg).*
+
+This chapter does not claim Franklin invoked Frankenstein, or that she
+would have — only that her own measurements are, factually, an answer to
+the novel's central question, arrived at the hard way and credited late.
+
+## Barbara McClintock, the structure that moves
+
+Barbara McClintock spent decades studying maize genetics at Cold Spring
+Harbor, working largely alone on a question nobody else was asking: could
+genes move? In the 1940s and '50s she found that they could — that some
+genetic elements relocate within the genome and can switch other genes on
+or off as they go, a discovery she called "jumping genes" and the field
+now calls transposable elements. The work was received with skepticism for
+decades; it took until 1983 for McClintock to receive the Nobel Prize in
+Physiology or Medicine, alone, the first woman to win that prize
+unshared. Her own account of the research — not a biographer's account of
+it — survives in her collected papers
+([IA: McClintock, *The Discovery and Characterization of Transposable Elements*, 1987](https://archive.org/details/discoverycharact0000mccl)).
+
+![A 1947 photograph of Barbara McClintock in her laboratory](../img/barbara-mcclintock.jpg)
+*Barbara McClintock in her laboratory, 1947. Smithsonian Institution/Science Service; restored by Adam Cuerden. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg).*
+
+If Franklin found the structure, McClintock found that the structure is
+not fixed — that it rearranges itself, inside a single organism's own
+lifetime. Between them, they are the 20th century's literal answer to
+Victor's 19th-century question: not a philosophy of the principle of life,
+but its physical, moving, discoverable mechanics.
+
+## What this chapter does not claim
+
+Neither woman is on record referencing *Frankenstein*, and this chapter
+does not pretend otherwise. What it claims is narrower and, this project
+would argue, stronger: that the specific scientific question the novel
+poses and leaves open was answered, in fact, by two women working in
+conditions that echo Chapter 1's "present but marginal" pattern more than
+a century later — credited late in Franklin's case, and only after
+decades of being dismissed in McClintock's.
+
+---
+
+# Chapter 3: The Question Doesn't Age
 
 Victor Frankenstein's question — *Whence did the principle of life
 proceed?* — is not a 19th-century question that science outgrew. It is a
