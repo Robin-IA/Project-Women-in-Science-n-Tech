@@ -335,9 +335,11 @@ and female faces than on the white male faces they had mostly been tested
 against — her own research, not a news account of it
 ([ETD: Buolamwini, "Gender Shades: Intersectional Phenotypic and Demographic Evaluation of Face Datasets and Gender Classifiers," MIT, 2017](http://hdl.handle.net/1721.1/114068)).
 She went on to found the Algorithmic Justice League, complete a 2022 MIT PhD
-on the same question, and publish a 2023 memoir, *Unmasking AI*, arguing for
-rethinking how these systems get built in the first place, not only how they
-get corrected afterward.
+on the same question
+([ETD: Buolamwini, "Facing the Coded Gaze with Evocative Audits and Algorithmic Audits," MIT, 2022](https://hdl.handle.net/1721.1/143396)),
+and publish a 2023 memoir, *Unmasking AI*, arguing for rethinking how these
+systems get built in the first place, not only how they get corrected
+afterward.
 
 Testifying on May 22, 2019 before the
 U.S. House Committee on Oversight and Government Reform, on facial
