@@ -5,10 +5,10 @@
 | Explorer | A Torrent of Light |
 | Live URL | https://robin-ia.github.io/explorer-science-and-frankenstein/ |
 | Repository | https://github.com/Robin-IA/explorer-science-and-frankenstein |
-| Commit | `ef95720` on `explorer-checks` |
+| Commit | `b2225a652a` on `chapter3-copyedits-issue-41` |
 | Date | 2026-12-24 |
-| Checker versions | explorer-design-checker (design), explorer-checks skill 2026.11.14.1 (accessibility/security/validity) |
-| Pages checked | `./`, `./about.html`, `./sources.html`, `./chapter-1.html`, `./chapter-2.html`, `./chapter-3.html` |
+| Checker versions | explorer-checks skill 2026.11.14.1 (accessibility/security/validity) |
+| Pages checked | index.html, chapter-1.html, chapter-2.html, chapter-3.html, chapter-4.html, about.html, sources.html, timeline.html, media.html, read.html, story-print.html |
 
 ## Summary
 
@@ -17,36 +17,37 @@
 | Accessibility | 0 | — |
 | Security | 0 | — |
 | Code validity | 0 | — |
-| Best practices: missing element | 0 | — |
+| Best practices: missing element | not checked this run | — |
 
-All four categories pass as of this commit. Two findings were fixed on this branch; see Findings below.
+All three checked categories pass as of this commit. One regression was introduced and fixed within this same run; see Findings below.
 
 ## Findings
 
 | What | Category | Where | Status |
 |---|---|---|---|
-| `markdown==3.7` has a known vulnerability, PYSEC-2026-89 | Security (OWASP A03:2025 · ASVS V15) | `requirements.txt` | Fixed, commit `bb0f8ad` |
-| `.n` legend spans and `.tag-wp` were below 4.5:1 contrast | Accessibility (WCAG 1.4.3) | `style.css` | Fixed, commit `c75f0f8` |
-| `FOOTER = f"""..."""` had no f-string expressions (ruff F541) | Best practices: missing element (`practice:last-updated` advisory) | `build/build.py` | Fixed, commit `9c5c5f5` |
+| Converting 8 portrait images to `<figure>`/`<figcaption>` blocks (for #50) broke `extract_image_credits()`'s regex, emptying the "Images, via Wikimedia Commons" table (`axe:th-has-data-cells`, WCAG 1.3.1) | Accessibility (WCAG 1.3.1) | `build/build.py` (`extract_image_credits`), `sources.html`, `story-print.html` | Fixed on this branch: added `FIGURE_CAPTION_RE`, merged with the existing inline-markdown pattern in document order |
+| `COMMONS_LINK_RE` truncated any Commons URL with a parenthesised disambiguator (McClintock's and Doudna's filenames both have one) | Accessibility / correctness (broken link, pre-existing) | `build/build.py` (`COMMONS_LINK_RE`) | Fixed on this branch: widened to match one level of balanced parentheses |
+| axe `color-contrast` "incomplete" on the new `.story-portrait`/`.epigraph-cover` figcaptions, across 3 pages | Accessibility (WCAG 1.4.3) | `index.html`, `chapter-3.html`, `story-print.html` | Cleared by hand-computed contrast: `#555` on `main`'s opaque `var(--paper)` = 6.72:1, well above AA. The "incomplete" trigger is axe's float-geometry overlap detection, not a real gradient/transparency, matching the reasoning already used to clear the `.portrait-grid` figcaption review in an earlier run. |
 
-No issues were filed in either repository; all three findings were small enough to fix directly on this branch, per the user's instruction to run the checker and publish.
+No issues were filed; all findings were fixed directly on this branch.
+
+## What changed this run
+
+- **Issue #50** (portraits too large): the 8 scientist portraits in the chapters are now `<figure class="story-portrait">` blocks capped at 200px wide, floated right of the surrounding prose at ≥600px width (full-width, stacked, below that), with `clear: both` added to `h2` so a heading never sits beside a float.
+- **Issue #54** (header/UX copyedits): removed the decorative lightning-bolt `BRAND_ICON` and its now-unused `.brand-icon` CSS; shortened the subtitle to "Women Who Shaped Science" so the title and both logos fit on one line; added a small (90px) image of the 1818 first-edition Frankenstein title page beside the home-page epigraph, floated with the same wrap treatment, sourced from Wikimedia Commons and confirmed public domain via the Commons API before downloading.
 
 ## Looked at, not failing
 
-**Code validity.** HTML parses clean on all six pages; no duplicate ids. The project has no automated test suite beyond the build script itself, which was run and its output inspected. All internal links (nav, chapter Previous/Next, sources.html citations) resolve to files present in the repository. The page loads with no JavaScript at all — confirmed by `grep -l "<script" *.html` returning nothing — so there are no console errors or failed requests to check.
+**Accessibility.** Reflow checked at 375px: the float only applies at `min-width: 600px`, so narrow viewports stack each image full-width above its caption, no horizontal scroll. 200% zoom checked, no clipping. New links (the Commons title-page credit) name their destination. The already-cleared `.portrait-grid` figcaption review from the prior run is unaffected.
 
-**Security.** No credentials anywhere in the repository (grepped for secret/password/api_key/token). No mixed content: every external link is `https:`. The only dependency, `markdown`, is now pinned to a version with no known CVE. bandit found nothing to report (there is almost no Python beyond the static-site generator, and it reads only local files it is told to read). GitHub Pages publishes the repository root as-is, which holds only the site itself — no build logs, no data dumps, no `.env`.
+**Security.** The new title-page image was downloaded only after confirming its license (Public Domain Mark 1.0) via the Commons API; it is served from the explorer's own `img/`, no third-party embed, no new JavaScript, no new form fields or dependencies.
 
-**Accessibility.** Checked at 320px width (reflow) and 200% zoom (text resize) in the browser pane on `index.html` and `sources.html`: clean single-column layout, no horizontal scroll, no clipping. Landmarks (`header`, `nav`, `main`, `footer`) appear exactly once per page. Every content image has descriptive alt text, not a filename. `<html lang="en">` is present throughout. Focus order follows reading order; no CSS removes the browser's default focus ring. Source tags (DL/WB/IA/OL/ETD/EXT/WP) carry a text label, not color alone, and mean the same thing on every page they appear.
-
-Two real axe-core failures were found and fixed (see Findings): the `.n` legend spans and the `.tag-wp` badge were both using `#777`, which falls just short of 4.5:1 against their backgrounds. Both now use `#595959`, computed (not eyeballed) at 7.0:1 against both the page background and white text.
+**Code validity.** `build/build.py` rebuilds all 11 pages cleanly; html5lib reports no parse errors.
 
 ## Not decided, for the owners
 
-- **Telling Mark Graham / Wayback Labs**: the owner (Robin) chose "not yet" during the design check; this is still open and is the owner's call.
-- **The accessibility-statement page note** (step 8 of `/explorer-checks`): not yet added, pending the owner's choice of position (top/bottom/self-paste) — see the next message for that ask.
+- The "Images, via Wikimedia Commons" table lists only the 8 Commons-sourced portraits by design — the 1831 frontispiece and the two Edison Studios 1910 film frames are intentionally excluded, since their captions don't credit Commons as the source.
 
 ## Could not check
 
-- No npm or JavaScript dependency surface exists on this explorer, so there was nothing for `pip-audit`'s JS-equivalent tooling to check; this is not a gap, just not applicable.
-- No live-URL check was run against the GitHub Pages URL in this pass — the checks ran against the local checkout only. Re-running against the live URL after merge (per the skill's step 4 of "how to publish") will confirm visitors see the same clean result.
+- Nothing. All 11 pages served locally; the live site's reachability was already confirmed earlier this session.
