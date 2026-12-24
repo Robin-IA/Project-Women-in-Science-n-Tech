@@ -131,8 +131,10 @@ to.
 > ([OL: Shelley, *Frankenstein; or, The Modern Prometheus*, 1818 Text](https://openlibrary.org/works/OL25595002W))
 
 Mary Shelley never lets Victor Frankenstein explain his method. She gives
-him only his question, quoted above — the novel asks it and refuses to
-answer it. The Enlightenment's confidence that method could eventually
+him only his question, quoted above — the novel asks the question, but then
+does not answer it. Was Mary Shelley leaving it up to the reader, or because
+science did not yet have an answer? Perhaps a little of both. The
+Enlightenment's confidence that method could eventually
 answer any question about nature didn't end with her century: a little
 over a century later, two women answered it anyway, in laboratories that
 were as reluctant to have them as Davy's Royal Institution had been
@@ -148,7 +150,7 @@ sit at her own lab bench
 *Edison Studios, Victor Frankenstein's laboratory, 1910. Public domain (never
 copyright-renewed), via [the Internet Archive](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103).*
 
-## Rosalind Franklin, the structure itself
+## Rosalind Franklin, photographer of DNA
 
 In 1952, working at King's College London, Rosalind Franklin produced
 "Photo 51" — an X-ray diffraction image of DNA so precise it showed the
@@ -170,9 +172,10 @@ father: "Science and everyday life cannot and should not be separated"
 ![A photograph of Rosalind Franklin](../img/rosalind-franklin.jpg)
 *Rosalind Franklin, undated photograph. CSHL, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rosalind-franklin-in-paris.jpg).*
 
-This chapter does not claim Franklin invoked Frankenstein, or that she
-would have — only that her own measurements are, factually, an answer to
-the novel's central question, arrived at the hard way and credited late.
+Her own measurements are, factually, an answer to one of the novel's
+central questions — what carries and animates "the principle of life"
+Victor describes but never explains — for which her work was credited
+late. Present but no longer marginal.
 
 ## Barbara McClintock, the structure that moves
 
