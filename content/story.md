@@ -107,12 +107,13 @@ answered it anyway, in laboratories that were as reluctant to have them as
 Davy's Royal Institution had been reluctant to seat women in its front
 rows — not by writing about the question, but by finding out, physically,
 what carries and moves the thing Victor calls "the principle of life."
-The earliest screen Victor sat at a bench much like this one, among
-anatomical specimens, four decades before Franklin would sit at her own
+The earliest screen Victor worked in a laboratory much like this one, among
+anatomical charts, skulls and a full articulated skeleton, four decades
+before Franklin would sit at her own
 ([IA: *Frankenstein*, 1910 film, dir. J. Searle Dawley](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103)).
 
-![A tinted frame from Edison Studios' 1910 Frankenstein, showing Victor working at his laboratory bench surrounded by anatomical specimens](../img/edison-1910-laboratory.jpg)
-*Edison Studios, Victor Frankenstein at his bench, 1910. Public domain (never
+![A frame from Edison Studios' 1910 Frankenstein, showing Victor's laboratory: anatomical charts, skulls and a skeleton model around his writing desk](../img/edison-1910-laboratory.jpg)
+*Edison Studios, Victor Frankenstein's laboratory, 1910. Public domain (never
 copyright-renewed), via [the Internet Archive](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103).*
 
 ## Rosalind Franklin, the structure itself
@@ -186,15 +187,14 @@ Victor Frankenstein's question — *Whence did the principle of life
 proceed?* — is not a 19th-century question that science outgrew. It is a
 question that recurs, asked in new rooms, by new people, about new tools.
 This chapter follows it into a congressional hearing room and a conference
-stage, nearly two centuries later. The novel's answer to what an unchecked
-creation does next was already a familiar image on screen by 1910 — a
-creature its maker cannot control, cannot take back, and does not stay
-to answer for
+stage, nearly two centuries later. The same 1910 film turns, near its close,
+on a mirror: the creature confronting its own reflection — the first scene
+in which the created thing, not its maker, has to look at what was made
 ([IA: *Frankenstein*, 1910 film, dir. J. Searle Dawley](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103)).
 
-![A tinted frame from Edison Studios' 1910 Frankenstein, showing the creature looming over a sleeping figure](../img/edison-1910-attack.jpg)
-*Edison Studios, the creature unattended, 1910. Public domain (never
-copyright-renewed), via [the Internet Archive](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103).*
+![A frame from Edison Studios' 1910 Frankenstein, showing the creature recoiling from its own reflection in a mirror](../img/edison-1910-monster.jpg)
+*Edison Studios, the creature confronts its reflection, 1910. Public domain
+(never copyright-renewed), via [the Internet Archive](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103).*
 
 ## Jennifer Doudna, testifying on heritable edits
 
