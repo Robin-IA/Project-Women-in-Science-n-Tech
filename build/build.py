@@ -152,6 +152,22 @@ def extract_image_credits(chapters):
     return credits
 
 
+EPIGRAPH_CITATION_LINE_RE = re.compile(
+    r"^> \(\[(?:" + "|".join(TAG_NAMES) + r"):?[^\]]*\]\([^)]+\)\)\n?", re.M
+)
+INLINE_CITATION_RE = re.compile(
+    r"\s*\(\[(?:" + "|".join(TAG_NAMES) + r"):?\s*[^\]]*\]\([^)]+\)\)"
+)
+
+
+def strip_citations(md_text):
+    """Remove inline [TAG: ...](url) citations from rendered prose; every
+    citation is still tracked and listed on the Sources page."""
+    text = EPIGRAPH_CITATION_LINE_RE.sub("", md_text)
+    text = INLINE_CITATION_RE.sub("", text)
+    return text
+
+
 def build_sources_page(chapters, md):
     citations = extract_citations(chapters)
     counts = {tag: 0 for tag in TAG_NAMES}
@@ -187,9 +203,7 @@ def build_sources_page(chapters, md):
     )
 
     body = f"""
-<p class="lede">Every source cited in this explorer, tagged by where it is
-held. See <code>content/roster.md</code> in the repository for the full
-verification notes behind each one.</p>
+<p class="lede">Sources:</p>
 {legend}
 <table class="sources-table">
 <thead><tr><th>Chapter</th><th>Held in</th><th>Source</th></tr></thead>
@@ -234,7 +248,7 @@ def main():
     # Chapter pages
     for ch in chapters:
         md.reset()
-        html = md.convert(ch["md"])
+        html = md.convert(strip_citations(ch["md"]))
         html = fix_image_paths(html, depth=0)
         nav_links = []
         if ch["num"] > 1:
@@ -256,8 +270,7 @@ def main():
 <p>&ldquo;Life and death appeared to me ideal bounds, which I should first
 break through, and pour a torrent of light into our dark world. A new
 species would bless me as its creator and source.&rdquo;</p>
-<p>&mdash; Victor Frankenstein, Ch. 4
-(<a href="https://openlibrary.org/works/OL25595002W">OL: Shelley, <em>Frankenstein; or, The Modern Prometheus</em>, 1818 Text</a>)</p>
+<p>&mdash; Victor Frankenstein, Ch. 4, in Mary Shelley's <em>Frankenstein; or, The Modern Prometheus</em></p>
 </blockquote>
 <p><img alt="A tinted frame from Edison Studios' 1910 Frankenstein, showing the creature taking shape in flame and smoke" src="img/edison-1910-creation.jpg" />
 <em>Edison Studios, <cite>Frankenstein</cite>, 1910, dir. J. Searle Dawley — the

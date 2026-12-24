@@ -2,13 +2,22 @@
 
 > "The world was to me a secret which I desired to divine."
 >
-> — Victor Frankenstein, Ch. 2
+> — Victor Frankenstein, Ch. 2, in Mary Shelley's *Frankenstein*
 > ([OL: Shelley, *Frankenstein; or, The Modern Prometheus*, 1818 Text](https://openlibrary.org/works/OL25595002W))
+
+*Frankenstein* was written at the tail end of the Enlightenment, the decades
+in which chemistry, electricity and anatomy convinced educated Europe that
+nature's workings could be discovered by observation and experiment rather
+than taken on faith. Mary Shelley absorbed that confidence directly from the
+science around her and gave it, whole, to a character of her own invention.
+The women in this chapter and the three that follow are not outside that
+Enlightenment current; they are inside it, continuing the same experimental
+tradition the novel grew out of, in the places it let them stand.
 
 In 1818, when Mary Shelley published *Frankenstein*, she wrote a book soaked
 in the real science of her own circle. She read Humphry Davy's *Elements of
-Chemical Philosophy* while writing it, and Victor Frankenstein's mentor
-Waldman is widely read as modeled on Davy himself
+Chemical Philosophy* while writing it, and gave Victor Frankenstein's mentor
+Waldman a character widely read as modeled on Davy himself
 ([IA: Davy, *Elements of Chemical Philosophy*, 1812](https://archive.org/details/elementschemica00davygoog)).
 Davy's public chemistry lectures at the Royal Institution were a sensation —
 packed with hundreds of listeners, many of them women, drawn by a new,
@@ -95,19 +104,21 @@ was left ajar.
 > "Whence, I often asked myself, did the principle of life proceed? It was
 > a bold question, and one which has ever been considered as a mystery."
 >
-> — Victor Frankenstein, Ch. 4
+> — Victor Frankenstein, Ch. 4, in Mary Shelley's *Frankenstein*
 > ([OL: Shelley, *Frankenstein; or, The Modern Prometheus*, 1818 Text](https://openlibrary.org/works/OL25595002W))
 
-Victor Frankenstein never explains his method. He explains only his
-question, quoted above — the novel asks it and refuses to answer it. A
-little over a century later, two women
-answered it anyway, in laboratories that were as reluctant to have them as
-Davy's Royal Institution had been reluctant to seat women in its front
-rows — not by writing about the question, but by finding out, physically,
-what carries and moves the thing Victor calls "the principle of life."
-The earliest screen Victor worked in a laboratory much like this one, among
-anatomical charts, skulls and a full articulated skeleton, four decades
-before Franklin would sit at her own
+Mary Shelley never lets Victor Frankenstein explain his method. She gives
+him only his question, quoted above — the novel asks it and refuses to
+answer it. The Enlightenment's confidence that method could eventually
+answer any question about nature didn't end with her century: a little
+over a century later, two women answered it anyway, in laboratories that
+were as reluctant to have them as Davy's Royal Institution had been
+reluctant to seat women in its front rows — not by writing about the
+question, but by finding out, physically, what carries and moves the thing
+Victor calls "the principle of life." In the earliest screen adaptation,
+Victor works in a laboratory much like this one, among anatomical charts,
+skulls and a full articulated skeleton, four decades before Franklin would
+sit at her own lab bench
 ([IA: *Frankenstein*, 1910 film, dir. J. Searle Dawley](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103)).
 
 ![A frame from Edison Studios' 1910 Frankenstein, showing Victor's laboratory: anatomical charts, skulls and a skeleton model around his writing desk](../img/edison-1910-laboratory.jpg)
@@ -157,7 +168,7 @@ it — survives in her collected papers
 If Franklin found the structure, McClintock found that the structure is
 not fixed — that it rearranges itself, inside a single organism's own
 lifetime. Between them, they are the 20th century's literal answer to
-Victor's 19th-century question: not a philosophy of the principle of life,
+Mary Shelley's 19th-century question: not a philosophy of the principle of life,
 but its physical, moving, discoverable mechanics. Neither woman is on
 record invoking *Frankenstein* by name — the discovery stands on its own,
 and this project's only claim is narrower: that the question the novel asks
@@ -173,12 +184,14 @@ Franklin's case and only after decades of being dismissed in McClintock's.
 > of my toils... that I might infuse a spark of being into the lifeless
 > thing that lay at my feet."
 >
-> — Victor Frankenstein, Ch. 5
+> — Victor Frankenstein, Ch. 5, in Mary Shelley's *Frankenstein*
 > ([OL: Shelley, *Frankenstein; or, The Modern Prometheus*, 1818 Text](https://openlibrary.org/works/OL25595002W))
 
-Victor Frankenstein's question — *Whence did the principle of life
-proceed?* — is not a 19th-century question that science outgrew. It is a
-question that recurs, asked in new rooms, by new people, about new tools.
+Mary Shelley's question in *Frankenstein* — *Whence did the principle of
+life proceed?* — is not a 19th-century question that science outgrew. It
+is a question that recurs, asked in new rooms, by new people, about new
+tools, as the Enlightenment's confidence in method keeps pushing forward,
+now into government hearing rooms rather than private laboratories alone.
 This chapter follows it into a congressional hearing room, a century and a
 half later, where the tool in question edits the human genome itself.
 
@@ -189,22 +202,20 @@ on Science, Space, and Technology, at a hearing titled "The Science and
 Ethics of Genetically Engineered Human DNA." She sat alongside Dr. Elizabeth
 McNally, a geneticist at Northwestern, and Dr. Jeffrey Kahn, a bioethicist at
 Johns Hopkins, and argued for public debate before any heritable edit to the
-human genome proceeds. The hearing record is held in Democracy's Library
-itself
-([DL: "The Science and Ethics of Genetically Engineered Human DNA," 2015](https://archive.org/details/gov.gpo.fdsys.CHRG-114hhrg97564)) —
-not a news account of what Doudna said, but the government's own record of
-her saying it.
+human genome proceeds. The hearing record itself is held in Democracy's
+Library
+([DL: "The Science and Ethics of Genetically Engineered Human DNA," 2015](https://archive.org/details/gov.gpo.fdsys.CHRG-114hhrg97564)).
 
 ![Emmanuelle Charpentier and Jennifer Doudna, co-discoverers of CRISPR-Cas9 gene editing](../img/charpentier-doudna.jpg)
 *Emmanuelle Charpentier and Jennifer Doudna. Bianca Fioretti / Hallbauer & Fioretti (Charpentier portrait); [User:Duncan.Hull](https://commons.wikimedia.org/wiki/User:Duncan.Hull) and The Royal Society (Doudna portrait). CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emmanuelle_Charpentier_and_Jennifer_Doudna.jpg).*
 
-This is the clearest version of Victor's own question that this project has
-found: not "can this be done," but "should it," asked by one of the people
-who made it possible, in a room built to decide what the public is told
-about that choice. Doudna is not on record invoking *Frankenstein* by
-name — the hearing stands on its own, and this project's only claim is
-that the question it put to Congress is the same one Victor asked and
-never answered.
+This is the clearest version of Mary Shelley's own question that this
+project has found: not "can this be done," but "should it," asked by one
+of the people who made it possible, in a room built to decide what the
+public is told about that choice. Doudna is not on record invoking
+*Frankenstein* by name — the hearing stands on its own, and this project's
+only claim is that the question it put to Congress is the same one
+Shelley's novel asked and never answered.
 
 ---
 
@@ -213,15 +224,17 @@ never answered.
 > "Learn from me, if not by my precepts, at least by my example, how
 > dangerous is the acquirement of knowledge."
 >
-> — Victor Frankenstein, Ch. 4
+> — Victor Frankenstein, Ch. 4, in Mary Shelley's *Frankenstein*
 > ([OL: Shelley, *Frankenstein; or, The Modern Prometheus*, 1818 Text](https://openlibrary.org/works/OL25595002W))
 
 If Chapter 3 asked whether a new tool should be built at all, this one asks
 what happens once it already has been, and nobody has agreed on who
-answers for it. Artificial intelligence is the clearest version of that
-question this project has found: not one laboratory's discovery, but
-systems built and deployed faster than anyone has worked out how to govern
-them. The same 1910 film turns, near its close, on a mirror: the creature
+answers for it — the same Enlightenment-era confidence in method, now
+automated and deployed at a scale Shelley could not have imagined.
+Artificial intelligence is the clearest version of that question this
+project has found: not one laboratory's discovery, but systems built and
+deployed faster than anyone has worked out how to govern them. The same
+1910 film turns, near its close, on a mirror: the creature
 confronting its own reflection — the first scene in which the created
 thing, not its maker, has to look at what was made
 ([IA: *Frankenstein*, 1910 film, dir. J. Searle Dawley](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103)).
