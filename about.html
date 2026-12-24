@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>About — A Torrent of Light</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <p class="org-links">
+    <a href="https://archive.org/">Internet Archive</a> &middot;
+    <a href="https://archive.org/details/democracys-library">Democracy's Library</a>
+  </p>
+  <div class="title-block">
+    <h1>A Torrent of Light</h1>
+    <p class="subtitle">Women in Science and the Question Frankenstein Still Asks</p>
+  </div>
+  
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+</nav>
+
+</header>
+
+<main>
+<p><strong>A Torrent of Light</strong> tells the stories of women in science and
+technology, from Mary Shelley's own era through the fields <em>Frankenstein</em>
+is still invoked about today, told from sources held in Democracy's
+Library, the Internet Archive and Open Library, with every source labeled
+by where it is held.</p>
+<h2>Where it comes from</h2>
+<p>This explorer grew out of a question about
+<a href="https://github.com/georgiawebgurl/frankenstein-explorer-dev"><code>frankenstein-explorer-dev</code></a>:
+whether the women present in Mary Shelley's own scientific moment, and the
+women working today in the fields the novel is invoked about, belonged in
+that project's three chapters or earned an explorer of their own. See
+<a href="https://github.com/georgiawebgurl/frankenstein-explorer-dev/issues/9">frankenstein-explorer-dev#9</a>
+for that decision.</p>
+<h2>How it is built</h2>
+<ul>
+<li><code>content/story.md</code> is the source of truth for the chapters; <code>content/roster.md</code>
+  records which women were included, which were dropped, and why.</li>
+<li><code>build/build.py</code> reads <code>content/</code> and writes <code>index.html</code>, <code>chapter-N.html</code>
+  and <code>about.html</code>. It needs Python 3 and the <code>markdown</code> package
+  (<code>pip install -r requirements.txt</code>).</li>
+<li>Images are public-domain or Creative-Commons-licensed photographs and
+  portraits from Wikimedia Commons, credited in their own captions.</li>
+<li>Not yet built: a timeline, a glossary, a sources page, search, and ebook
+  downloads — all present in the
+  <a href="https://github.com/Robin-IA/savannah-river-plant-explorer-dev">Savannah River explorer</a>
+  this one is modeled on.</li>
+</ul>
+<h2>Credits</h2>
+<p>Developed by Robin Fay, Democracy's Library, Internet Archive, with
+<a href="https://claude.com/claude-code">Claude Code</a>.</p>
+<p>Feedback? Email info@archive.org with the subject <em>Democracy's Library
+Explorer</em>.</p>
+</main>
+<footer>
+<p>A Democracy's Library story from the Internet Archive. Developed by Robin Fay, Democracy's Library, with <a href="https://claude.com/claude-code">Claude Code</a>.</p>
+</footer>
+</body>
+</html>

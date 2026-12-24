@@ -1,5 +1,11 @@
 # Project-Women-in-Science-n-Tech
 
+**Title: A Torrent of Light: Women in Science and the Question Frankenstein
+Still Asks.** The repository folder/slug stays `Project-Women-in-Science-n-Tech`
+— renaming it would redirect every link already made to it, for no real
+gain; the published title lives in `README.md`'s H1 and in `build/build.py`'s
+`TITLE`/`SUBTITLE` constants, not in the repo name.
+
 An explorer on women in science and technology, split off from
 `frankenstein-explorer-dev` on 2026-12-23 ([issue #9](https://github.com/georgiawebgurl/frankenstein-explorer-dev/issues/9)
 there) because the material was too large a digression for that project's
@@ -7,6 +13,11 @@ three Frankenstein chapters but earned its own.
 
 ## Open, not decided
 
+- **Full outline.** Two chapters are built (Present but Marginal; The
+  Question Doesn't Age). Two more are proposed in
+  [issue #8](https://github.com/Robin-IA/Project-Women-in-Science-n-Tech/issues/8)
+  — a 20th-century policy-history chapter and a literary-legacy chapter —
+  and not yet decided on.
 - **Scope.** Not US-only (see the user's own working notes on
   `collection-analysis`: government documents, and by extension this kind
   of explorer, are not a US-default case). Whether this explorer covers

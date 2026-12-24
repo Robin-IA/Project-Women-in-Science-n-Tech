@@ -1,0 +1,123 @@
+:root {
+  --ink: #1a1a1a;
+  --paper: #fdfcf9;
+  --accent: #6b2d5c;
+  --rule: #d8d2c4;
+  --max-width: 760px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+}
+
+header {
+  border-bottom: 3px solid var(--accent);
+  padding: 1.5rem 1rem 1rem;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.org-links {
+  font-family: -apple-system, system-ui, sans-serif;
+  font-size: 0.85rem;
+  margin: 0 0 0.75rem;
+}
+
+.org-links a {
+  color: var(--ink);
+}
+
+.title-block h1 {
+  font-size: 2rem;
+  margin: 0 0 0.25rem;
+}
+
+.subtitle {
+  font-family: -apple-system, system-ui, sans-serif;
+  font-style: italic;
+  color: #444;
+  margin: 0 0 1rem;
+}
+
+nav a {
+  font-family: -apple-system, system-ui, sans-serif;
+  margin-right: 1.25rem;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+h2 {
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 0.4rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1.5rem 0 0.25rem;
+}
+
+img + em {
+  display: block;
+  font-family: -apple-system, system-ui, sans-serif;
+  font-size: 0.8rem;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.lede {
+  font-size: 1.1rem;
+}
+
+.chapter-list {
+  padding-left: 1.5rem;
+}
+
+.chapter-list li {
+  margin-bottom: 0.5rem;
+}
+
+.chapter-nav {
+  font-family: -apple-system, system-ui, sans-serif;
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+}
+
+.chapter-nav a {
+  color: var(--accent);
+}
+
+a {
+  color: var(--accent);
+}
+
+footer {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1rem;
+  font-family: -apple-system, system-ui, sans-serif;
+  font-size: 0.8rem;
+  color: #555;
+  border-top: 1px solid var(--rule);
+}
