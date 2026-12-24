@@ -265,17 +265,27 @@ Shelley's novel asked and never answered.
 > — Victor Frankenstein, Ch. 4, in Mary Shelley's *Frankenstein*
 > ([OL: Shelley, *Frankenstein; or, The Modern Prometheus*, 1818 Text](https://openlibrary.org/works/OL25595002W))
 
-If Chapter 3 asked whether a new tool should be built at all, this one asks
-what happens once it already has been, and nobody has agreed on who
-answers for it — the same Enlightenment-era confidence in method, now
-automated and deployed at a scale Shelley could not have imagined.
-Artificial intelligence is the clearest version of that question this
-project has found: not one laboratory's discovery, but systems built and
-deployed faster than anyone has worked out how to govern them. The same
-1910 film turns, near its close, on a mirror: the creature
-confronting its own reflection — the first scene in which the created
-thing, not its maker, has to look at what was made
+We've touched on whether a new tool should be built at all, but what
+happens once it is already deployed, and no one agrees on who answers for
+it? The same Enlightenment-era confidence in method is what we are living
+with in the age of automation, AI and quantum computing — deployed at a
+scale Shelley could not have imagined, though the questions asked in
+*Frankenstein* continue to be relevant.
+
+Artificial intelligence is an example of a technology that has been
+deployed with varying degrees of oversight and accountability: not one
+laboratory's discovery, but systems built and deployed faster than anyone
+has worked out how to govern them. The same 1910 film turns, near its
+close, on a mirror: the creature confronting its own reflection — the
+first scene in which the created thing, not its maker, has to look at what
+was made
 ([IA: *Frankenstein*, 1910 film, dir. J. Searle Dawley](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103)).
+The novel gives the creature its own words for that moment, seeing itself
+for the first time in a woodland pool: "I was filled with the bitterest
+sensations of despondence and mortification"
+([OL: Shelley, *Frankenstein; or, The Modern Prometheus*, 1818 Text, Ch. 12](https://openlibrary.org/works/OL25595002W)).
+What a sufficiently advanced AI system might make of its own reflection,
+in the near future, is a question this project only asks, not answers.
 
 ![A frame from Edison Studios' 1910 Frankenstein, showing the creature recoiling from its own reflection in a mirror](../img/edison-1910-monster.jpg)
 *Edison Studios, the creature confronts its reflection, 1910. Public domain
@@ -293,7 +303,7 @@ on the same question, and publish a 2023 memoir, *Unmasking AI*, arguing for
 rethinking how these systems get built in the first place, not only how they
 get corrected afterward.
 
-She said as much directly to Congress. Testifying on May 22, 2019 before the
+Testifying on May 22, 2019 before the
 U.S. House Committee on Oversight and Government Reform, on facial
 recognition's impact on civil rights and liberties, she put the unchecked
 part of the question in her own words: "We cannot afford to allow law
@@ -307,7 +317,7 @@ summary of it
 ![Joy Buolamwini speaking at Wikimania 2018](../img/joy-buolamwini.jpg)
 *Joy Buolamwini at Wikimania 2018. Niccolò Caranti, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joy_Buolamwini_-_Wikimania_2018_01.jpg).*
 
-## Timnit Gebru, fired over the warning
+## Timnit Gebru, On Risk in Technology
 
 Timnit Gebru co-led Google's Ethical AI team and co-authored "On the Dangers
 of Stochastic Parrots," a 2021 paper warning that large language models can
@@ -323,8 +333,18 @@ available for mitigating those risks?"
 ![Timnit Gebru speaking at TechCrunch Disrupt San Francisco, 2018](../img/timnit-gebru.jpg)
 *Timnit Gebru at TechCrunch Disrupt San Francisco, 2018. TechCrunch, CC BY 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Timnit_Gebru_crop.jpg).*
 
-Neither Buolamwini nor Gebru is on record invoking *Frankenstein* by name.
-The parallel is this story's own framing: both found the same shape of
-problem Victor's story warned about two centuries earlier — a creation
-deployed before its maker had reckoned with what it would do — and both
-said so, in testimony and in print, in time for someone to act on it.
+Buolamwini and Gebru both found the same type of problem Victor's story
+warned about two centuries earlier — a creation deployed before its maker
+had reckoned with what it would do — and both said so, in testimony and in
+print, in time for someone to act on it.
+
+Where this leaves AI is unsettled: the technology keeps outrunning the
+governance built to answer for it, and that gap is the whole of this
+chapter's argument, not a side note to it. Buolamwini and Gebru are only
+two names among many — the engineers, researchers and whistleblowers,
+named and unnamed, who have done the same work of testing a system against
+what it actually does rather than what it was supposed to do. None of
+them, so far as the record shows, set out to answer *Frankenstein*. But
+each one did the thing the novel's scientists never did: stayed with what
+they had built long enough to see what it cost, and said so before it was
+too late for anyone to listen.
