@@ -211,6 +211,99 @@ fieldset.legend legend {
   color: #595959;
 }
 
+.legend-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+}
+
+.slideshow {
+  margin: 1.5rem 0;
+}
+
+.slideshow-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slideshow-track {
+    scroll-behavior: auto;
+  }
+}
+
+.slide {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.slide img {
+  margin: 0 0 0.75rem;
+  max-height: 280px;
+  width: auto;
+  max-width: 100%;
+}
+
+.slide-heading {
+  font-family: -apple-system, system-ui, sans-serif;
+  font-weight: 700;
+  margin: 0 0 0.75rem;
+}
+
+.slide-caption {
+  font-family: -apple-system, system-ui, sans-serif;
+  margin: 0 0 0.5rem;
+}
+
+.slide-caption a {
+  font-weight: 700;
+}
+
+.slide-nav {
+  font-family: -apple-system, system-ui, sans-serif;
+  font-size: 0.85rem;
+  margin: 0.75rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.slide-position {
+  color: #555;
+}
+
+.portrait-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(72px, 1fr));
+  gap: 0.75rem;
+}
+
+.portrait-grid figure {
+  margin: 0;
+  text-align: center;
+}
+
+.portrait-grid img {
+  margin: 0 auto 0.3rem;
+  max-height: 110px;
+  width: auto;
+}
+
+.portrait-grid figcaption {
+  font-family: -apple-system, system-ui, sans-serif;
+  font-size: 0.8rem;
+}
+
 .sources-table {
   width: 100%;
   border-collapse: collapse;
