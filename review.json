@@ -1,0 +1,326 @@
+{
+  "reviewer": "Claude (claude-sonnet-5-6) via the explorer-checks skill",
+  "resolutions": {},
+  "findings": [],
+  "manual": {
+    "security": [
+      {
+        "item": "No secrets",
+        "result": "pass",
+        "note": "no credentials; grep for secret/password/api_key/token found none; no .env or config files"
+      },
+      {
+        "item": "Untrusted data is escaped",
+        "result": "n/a",
+        "note": "static site, no JavaScript at all; no runtime sinks"
+      },
+      {
+        "item": "URLs from data are safe",
+        "result": "n/a",
+        "note": "all links are hand-written in content/story.md and about.md, not built from harvested data"
+      },
+      {
+        "item": "Harvested data is validated",
+        "result": "n/a",
+        "note": "no harvest pipeline; content is hand-researched prose"
+      },
+      {
+        "item": "Third-party code is pinned",
+        "result": "n/a",
+        "note": "no CDN scripts, no JavaScript"
+      },
+      {
+        "item": "No mixed content",
+        "result": "pass",
+        "note": "every external link is https:"
+      },
+      {
+        "item": "Dependencies are pinned and maintained",
+        "result": "pass",
+        "note": "requirements.txt pins markdown==3.8.1 exactly; no workflow actions"
+      },
+      {
+        "item": "Dependencies have no known vulnerabilities",
+        "result": "pass",
+        "note": "pip-audit flagged markdown 3.7 (PYSEC-2026-89, S-dd1880); fixed by upgrading to 3.8.1, rebuilt and verified output"
+      },
+      {
+        "item": "Third parties a visitor's browser contacts",
+        "result": "n/a",
+        "note": "no third-party scripts or embeds; images are served from the explorer's own img/"
+      },
+      {
+        "item": "What Pages publishes",
+        "result": "pass",
+        "note": "repository is public; served folder is the explorer itself, no build logs or data dumps"
+      }
+    ],
+    "accessibility": [
+      {
+        "item": "1.1.1 Non-text content",
+        "result": "pass",
+        "note": "every content image has descriptive alt text (not filenames); logos have alt naming the org"
+      },
+      {
+        "item": "1.3.1 Info and relationships",
+        "result": "pass",
+        "note": "real h1/h2 headings in order; sources.html table has <th>; legend uses <fieldset>/<legend>"
+      },
+      {
+        "item": "1.3.2 Meaningful sequence",
+        "result": "pass",
+        "note": "single-column flow, no reordering layout"
+      },
+      {
+        "item": "1.4.1 Use of color",
+        "result": "pass",
+        "note": "source tags carry a text label (DL/WB/IA/...) alongside color, not color alone"
+      },
+      {
+        "item": "1.4.11 Non-text contrast",
+        "result": "pass",
+        "note": "link underlines and borders are well above 3:1; no custom focus ring to check beyond the browser default"
+      },
+      {
+        "item": "1.4.4 Resize text / 1.4.12 Text spacing",
+        "result": "pass",
+        "note": "checked at 200% zoom in the browser pane; no clipping or overlap"
+      },
+      {
+        "item": "1.4.10 Reflow",
+        "result": "pass",
+        "note": "checked at 320px width on index.html and sources.html; single-column scroll, no horizontal scrollbar, table wraps cleanly"
+      },
+      {
+        "item": "1.4.3 Contrast (minimum)",
+        "result": "pass",
+        "note": "axe found two failures, both fixed: the .n count spans in the sources.html legend were 4.36:1 against #fdfcf9 (A-a9a20c), darkened #777 to #595959 (7.0:1); .tag-wp white-on-#777 was 4.47:1, darkened background to #595959 (7.0:1 white on it). Re-ran axe clean."
+      },
+      {
+        "item": "2.4.4 Link purpose",
+        "result": "pass",
+        "note": "every link's text names its destination (source titles, 'Previous'/'Next', 'Email us'); no bare 'click here'"
+      },
+      {
+        "item": "2.4.6 Headings and labels",
+        "result": "pass",
+        "note": "headings describe their section; fieldset legend reads 'Held in'"
+      },
+      {
+        "item": "3.1.1 Language of page",
+        "result": "pass",
+        "note": "<html lang=\"en\"> on every page; content is English throughout"
+      },
+      {
+        "item": "2.1.1 Keyboard",
+        "result": "n/a",
+        "note": "no interactive widgets beyond ordinary links"
+      },
+      {
+        "item": "2.1.2 No keyboard trap",
+        "result": "n/a",
+        "note": "no modals, no embedded players"
+      },
+      {
+        "item": "2.4.1 Bypass blocks",
+        "result": "pass",
+        "note": "header/nav/main/footer landmarks on every page let a screen reader jump directly to main"
+      },
+      {
+        "item": "2.4.3 Focus order",
+        "result": "pass",
+        "note": "tab order follows visual/reading order: nav, then content, then footer"
+      },
+      {
+        "item": "2.4.7 Focus visible",
+        "result": "pass",
+        "note": "no CSS removes or overrides outline; browser default focus ring shows on every link"
+      },
+      {
+        "item": "2.4.11 Focus not obscured",
+        "result": "n/a",
+        "note": "no sticky headers or footers"
+      },
+      {
+        "item": "2.5.8 Target size",
+        "result": "pass",
+        "note": "nav links and footer links have ample padding/line-height; no small icon buttons"
+      },
+      {
+        "item": "1.4.13 Content on hover or focus",
+        "result": "n/a",
+        "note": "no tooltips or hover popups"
+      },
+      {
+        "item": "2.2.2 Pause, stop, hide",
+        "result": "n/a",
+        "note": "nothing moves or auto-updates"
+      },
+      {
+        "item": "3.2.2 On input",
+        "result": "n/a",
+        "note": "no form controls"
+      },
+      {
+        "item": "3.3.2 Labels or instructions",
+        "result": "n/a",
+        "note": "no form fields"
+      },
+      {
+        "item": "4.1.2 Name, role, value",
+        "result": "n/a",
+        "note": "no custom widgets"
+      },
+      {
+        "item": "4.1.3 Status messages",
+        "result": "n/a",
+        "note": "no live-updating content"
+      },
+      {
+        "item": "1.2.2 Captions",
+        "result": "n/a",
+        "note": "no video on the page (C-SPAN/MIT items are cited, not embedded)"
+      },
+      {
+        "item": "1.2.1 Transcript",
+        "result": "n/a",
+        "note": "no audio on the page"
+      },
+      {
+        "item": "1.2.3 / 1.2.5 Audio description",
+        "result": "n/a",
+        "note": "no video"
+      },
+      {
+        "item": "1.2.4 Captions (live)",
+        "result": "n/a",
+        "note": "no live media"
+      },
+      {
+        "item": "1.4.2 Audio control",
+        "result": "n/a",
+        "note": "no audio"
+      },
+      {
+        "item": "1.3.3 Sensory characteristics",
+        "result": "pass",
+        "note": "no instructions rely on shape/color/position alone"
+      },
+      {
+        "item": "1.3.4 Orientation",
+        "result": "pass",
+        "note": "fluid single-column layout works in either orientation"
+      },
+      {
+        "item": "1.3.5 Identify input purpose",
+        "result": "n/a",
+        "note": "no form fields asking for visitor details"
+      },
+      {
+        "item": "1.4.5 Images of text",
+        "result": "pass",
+        "note": "all body text is real text; images are photographs/portraits, not text-as-image, except the two org logos (excepted)"
+      },
+      {
+        "item": "2.1.4 Character key shortcuts",
+        "result": "n/a",
+        "note": "no single-key shortcuts"
+      },
+      {
+        "item": "2.2.1 Timing adjustable",
+        "result": "n/a",
+        "note": "no time limits"
+      },
+      {
+        "item": "2.3.1 Three flashes or below threshold",
+        "result": "pass",
+        "note": "nothing flashes"
+      },
+      {
+        "item": "2.4.2 Page titled",
+        "result": "pass",
+        "note": "every page has a distinct, descriptive <title>"
+      },
+      {
+        "item": "2.4.5 Multiple ways",
+        "result": "pass",
+        "note": "nav bar plus Previous/Next chapter links plus the home page's chapter list"
+      },
+      {
+        "item": "2.5.1 Pointer gestures",
+        "result": "n/a",
+        "note": "no gesture-based controls"
+      },
+      {
+        "item": "2.5.2 Pointer cancellation",
+        "result": "n/a",
+        "note": "only ordinary link navigation"
+      },
+      {
+        "item": "2.5.3 Label in name",
+        "result": "pass",
+        "note": "link visible text and accessible name match (plain text links, no icon-only controls)"
+      },
+      {
+        "item": "2.5.4 Motion actuation",
+        "result": "n/a",
+        "note": "nothing responds to device motion"
+      },
+      {
+        "item": "2.5.7 Dragging movements",
+        "result": "n/a",
+        "note": "no drag interactions"
+      },
+      {
+        "item": "3.1.2 Language of parts",
+        "result": "n/a",
+        "note": "no foreign-language passages; quoted Frankenstein text is English"
+      },
+      {
+        "item": "3.2.1 On focus",
+        "result": "pass",
+        "note": "focusing a link never navigates or changes the page by itself"
+      },
+      {
+        "item": "3.2.3 Consistent navigation",
+        "result": "pass",
+        "note": "Home/Sources/About nav appears in the same order on every page"
+      },
+      {
+        "item": "3.2.4 Consistent identification",
+        "result": "pass",
+        "note": "source tags (DL/WB/IA/OL/ETD/EXT/WP) mean the same thing everywhere they appear"
+      },
+      {
+        "item": "3.2.6 Consistent help",
+        "result": "pass",
+        "note": "Feedback? link is in the footer on every page"
+      },
+      {
+        "item": "3.3.1 Error identification",
+        "result": "n/a",
+        "note": "no form input to err on"
+      },
+      {
+        "item": "3.3.3 Error suggestion",
+        "result": "n/a",
+        "note": "no form input"
+      },
+      {
+        "item": "3.3.4 Error prevention",
+        "result": "n/a",
+        "note": "read-only explorer, nothing is submitted"
+      },
+      {
+        "item": "3.3.7 Redundant entry",
+        "result": "n/a",
+        "note": "no multi-step process"
+      },
+      {
+        "item": "3.3.8 Accessible authentication",
+        "result": "n/a",
+        "note": "no sign-in"
+      }
+    ]
+  }
+}

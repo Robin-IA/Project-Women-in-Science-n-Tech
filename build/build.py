@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Build index.html and chapter-N.html from content/story.md."""
 import re
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 try:
     import markdown
@@ -48,12 +50,47 @@ BANNER = f"""
 """
 
 
+DESCRIPTION = (
+    "Women in science and technology, from Mary Shelley's own era through "
+    "the fields Frankenstein is still invoked about today, told from "
+    "sources held in Democracy's Library, the Internet Archive and Open "
+    "Library."
+)
+
+LAST_UPDATED = ""  # set once per build, in main()
+
+FOOTER = """
+<footer>
+<p class="logos">
+  <a class="logo-ia" href="https://archive.org/"><span class="logo-ia-badge"><img src="img/internet-archive.png" alt="Internet Archive" width="40" height="40" /></span></a>
+  <a class="logo-dl" href="https://archive.org/details/democracys-library"><img src="img/democracys-library.png" alt="Democracy's Library" width="56" height="56" /></a>
+</p>
+<p>An experiment of Democracy's Library at the Internet Archive — not an
+official publication of any government, university or institution whose
+material it discusses.</p>
+<p>Sourced from the <a href="https://archive.org/">Internet Archive</a>,
+part of <a href="https://archive.org/details/democracys-library">Democracy's
+Library</a>. Developed by Robin Fay, Democracy's Library, with
+<a href="https://claude.com/claude-code">Claude Code</a>.</p>
+<p>Feedback? <a href="mailto:info@archive.org?subject=Democracy%27s%20Library%20Explorer">Email us</a></p>
+<p>{LAST_UPDATED}</p>
+<!-- explorer-checks:note -->
+<p class="explorer-checks-note" style="font-size:clamp(0.8333rem, 0.875em, 1rem);margin:1em 0 0">
+  Meets WCAG 2.2 Level AA accessibility (and WCAG 2.1 AA and 2.0 AA), checked
+  <time datetime="2026-12-24">December 24, 2026</time> by automated tests and manual review.
+</p>
+<!-- /explorer-checks:note -->
+</footer>
+"""
+
+
 def page(title, body, active=""):
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="{DESCRIPTION}" />
 <title>{title} — {TITLE}</title>
 <link rel="stylesheet" href="style.css" />
 </head>
@@ -62,9 +99,7 @@ def page(title, body, active=""):
 <main>
 {body}
 </main>
-<footer>
-<p>A Democracy's Library story from the Internet Archive. Developed by Robin Fay, Democracy's Library, with <a href="https://claude.com/claude-code">Claude Code</a>.</p>
-</footer>
+{FOOTER.replace("{LAST_UPDATED}", LAST_UPDATED)}
 </body>
 </html>
 """
@@ -143,6 +178,15 @@ verification notes behind each one.</p>
 
 
 def main():
+    global LAST_UPDATED
+    now = datetime.now(ZoneInfo("America/Los_Angeles"))
+    offset = now.strftime("%z")
+    offset = offset[:3] + ":" + offset[3:]
+    LAST_UPDATED = (
+        f'Last updated <time datetime="{now.strftime("%Y-%m-%dT%H:%M")}{offset}">'
+        f'{now.strftime("%B %-d, %Y, %-I:%M %p %Z")}</time>'
+    )
+
     story_md = (CONTENT / "story.md").read_text(encoding="utf-8")
     chapters = split_chapters(story_md)
 
@@ -176,16 +220,21 @@ species would bless me as its creator and source.&rdquo;</p>
 <p>&mdash; Victor Frankenstein, Ch. 4
 (<a href="https://openlibrary.org/works/OL25595002W">OL: Shelley, <em>Frankenstein; or, The Modern Prometheus</em>, 1818 Text</a>)</p>
 </blockquote>
+<p><img alt="A tinted frame from Edison Studios' 1910 Frankenstein, showing the creature taking shape in flame and smoke" src="img/edison-1910-creation.jpg" />
+<em>Edison Studios, <cite>Frankenstein</cite>, 1910, dir. J. Searle Dawley — the
+first screen adaptation, and the earliest surviving one. Public domain (never
+copyright-renewed), from
+<a href="https://archive.org/details/frankestein-1910-j.-searle-dawley_202103">the Internet Archive</a>.</em></p>
 <p class="lede">Women in science and technology, read against the two
 centuries of the one question Mary Shelley's <em>Frankenstein</em> keeps
 being used to ask: who answers for an unchecked creation?</p>
 <ol class="chapter-list">
 {items}
 </ol>
-<p><a href="https://github.com/Robin-IA/Project-Women-in-Science-n-Tech/issues/8">The full story outline</a>
-is still being settled — this site currently builds the three chapters that
-are sourced and written. See <a href="sources.html">Sources</a> for every
-citation and what each tag means.</p>
+<p>The full story outline is still being settled — this site currently
+builds the three chapters that are sourced and written. See
+<a href="sources.html">Sources</a> for every citation and what each tag
+means.</p>
 """
     (OUT / "index.html").write_text(page("Home", home_body), encoding="utf-8")
     print("wrote index.html")
