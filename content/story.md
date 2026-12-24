@@ -41,11 +41,9 @@ science in Shelley's years regardless.
 
 Jane Marcet's *Conversations on Chemistry* went through sixteen British
 editions and at least as many American ones, written for exactly the
-audience Davy's lectures had created. There is no evidence Mary Shelley read
-it — the documented link runs through Davy, not between the two women
-directly — but Marcet's own book draws on the same lectures Shelley drew on
-for Waldman, and a passage in it about imitating nature through chemistry
-reads uncannily close to the novel's own premise
+audience Davy's lectures had created. Marcet's own book draws on the same
+lectures Shelley drew on for Waldman, and a passage in it about imitating
+nature through chemistry reads uncannily close to the novel's own premise
 ([EXT: Chemistry World](https://chemistryworld.com/opinion/the-marvellous-mrs-marcet/3008457.article)).
 Her own dialogue puts the premise directly: a rare case, her teaching
 character Mrs. B. tells her pupils, "of chemistry being able to imitate the
@@ -238,12 +236,12 @@ If Franklin found the structure, McClintock found that the structure is
 not fixed — that it rearranges itself, inside a single organism's own
 lifetime. Between them, they are the 20th century's literal answer to
 Mary Shelley's 19th-century question: not a philosophy of the principle of life,
-but its physical, moving, discoverable mechanics. Neither woman is on
-record invoking *Frankenstein* by name — the discovery stands on its own,
-and the only claim here is narrower: that the question the novel asks
-and refuses to answer was answered anyway, by two women working in labs as
-reluctant to have them as Chapter 1's learned societies, credited late in
-Franklin's case and only after decades of being dismissed in McClintock's.
+but its physical, moving, discoverable mechanics. As the novel asks
+questions but does not answer them, the discoveries here also reveal both
+truths and questions, by two scientists working in labs as reluctant to
+have them as earlier scientific communities did. By omission and by late
+crediting of work, it was only later that their role in critical
+scientific research was brought forward.
 
 ---
 
@@ -323,7 +321,7 @@ for the first time in a woodland pool: "I was filled with the bitterest
 sensations of despondence and mortification"
 ([OL: Shelley, *Frankenstein; or, The Modern Prometheus*, 1818 Text, Ch. 12](https://openlibrary.org/works/OL25595002W)).
 What a sufficiently advanced AI system might make of its own reflection,
-in the near future, is a question this project only asks, not answers.
+in the near future, remains to be seen.
 
 ![A frame from Edison Studios' 1910 Frankenstein, showing the creature recoiling from its own reflection in a mirror](../img/edison-1910-monster.jpg)
 *Edison Studios, the creature confronts its reflection, 1910. Public domain
@@ -395,8 +393,7 @@ governance built to answer for it, and that gap is the whole of this
 chapter's argument, not a side note to it. Buolamwini and Gebru are only
 two names among many — the engineers, researchers and whistleblowers,
 named and unnamed, who have done the same work of testing a system against
-what it actually does rather than what it was supposed to do. None of
-them, so far as the record shows, set out to answer *Frankenstein*. But
-each one did the thing the novel's scientists never did: stayed with what
-they had built long enough to see what it cost, and said so before it was
-too late for anyone to listen.
+what it actually does rather than what it was supposed to do. Each one did
+the thing the novel's scientists never did: stayed with what they had
+built long enough to see what it cost, and said so before it was too late
+for anyone to listen.
