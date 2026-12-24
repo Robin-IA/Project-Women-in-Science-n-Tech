@@ -146,7 +146,7 @@ blockquote.epigraph {
 .tag-ol { background: #8a5a00; }
 .tag-etd { background: #0a5c66; }
 .tag-ext { background: #555; }
-.tag-wp { background: #777; }
+.tag-wp { background: #595959; }
 
 fieldset.legend {
   border: 1px solid var(--rule);
@@ -174,7 +174,7 @@ fieldset.legend legend {
 }
 
 .legend-list .n {
-  color: #777;
+  color: #595959;
 }
 
 .sources-table {
