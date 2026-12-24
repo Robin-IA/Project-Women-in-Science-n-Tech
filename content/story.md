@@ -52,6 +52,10 @@ directly — but Marcet's own book draws on the same lectures Shelley drew on
 for Waldman, and a passage in it about imitating nature through chemistry
 reads uncannily close to the novel's own premise
 ([EXT: Chemistry World](https://chemistryworld.com/opinion/the-marvellous-mrs-marcet/3008457.article)).
+Her own dialogue puts the premise directly: a rare case, her teaching
+character Mrs. B. tells her pupils, "of chemistry being able to imitate the
+proximate principles of organised bodies"
+([IA: Marcet, *Conversations on Chemistry*, vol. 1](https://archive.org/details/conversationson01marcgoog)).
 Her best-known reader, Michael Faraday, called her book the thing that first
 drew him to chemistry.
 
@@ -71,8 +75,11 @@ primary source in her own hand, predating the novel by three decades but
 squarely inside the same scientific culture Shelley wrote into Frankenstein's
 world
 ([IA: Herschel, "An account of a new comet," 1787](https://archive.org/details/bim_eighteenth-century_an-account-of-a-new-come_herschel-caroline-lucre_1787)).
-She went on to discover eight comets in total and to catalog nebulae and star
-clusters across a long working life.
+In her own words, writing to the Society in her brother's absence: "I found
+an object very much resembling in colour and brightness the 27th nebula of
+the Connoissance des Temps... I suspected it to be a comet." She went on to
+discover eight comets in total and to catalog nebulae and star clusters
+across a long working life.
 
 ![An 1829 oil portrait of Caroline Herschel](../img/caroline-herschel.jpg)
 *Melchior Gommar Tieleman, oil portrait of Caroline Herschel, 1829. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1829_Melchior_Gommar_Tieleman,_%C3%96lgem%C3%A4lde_Caroline_Herschel_Hannover.tif).*
@@ -86,6 +93,12 @@ Herschel's astronomy. It came eight years after *Frankenstein*, at almost
 exactly the moment this chapter's "present but marginal" pattern begins to
 shift
 ([IA: Somerville, *Personal Recollections*, 1874](https://archive.org/details/personalrecollec00someiala)).
+She reached that point the hard way: taught herself geometry from a
+confiscated textbook, reading by candlelight until, as she recalled it,
+"an order was given to take away my candle as soon as I was in bed. I
+had, however, already gone through the first six books of Euclid, and now
+I was thrown on my memory" — and kept going anyway, working out
+propositions in her head in the dark.
 
 ![An 1844 portrait of Mary Somerville](../img/mary-somerville.jpg)
 *James Rannie Swinton, portrait of Mary Somerville, 1844. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mary_Somerville_1844_portrait.jpg).*
@@ -140,6 +153,9 @@ underlying work. James Watson's 1968 memoir, *The Double Helix*, cast her
 dismissively; it took Anne Sayre's 1975 biography, written by a friend who
 had known her, to put Franklin's actual contribution back on the record
 ([IA: Sayre, *Rosalind Franklin and DNA*, 1975](https://archive.org/details/rosalindfranklin00anne)).
+Franklin's own sense of her work, in her own words from a 1940 letter to her
+father: "Science and everyday life cannot and should not be separated"
+([EXT: National Library of Medicine, "Profiles in Science: The Rosalind Franklin Papers"](https://profiles.nlm.nih.gov/spotlight/kr/feature/biographical)).
 
 ![A photograph of Rosalind Franklin](../img/rosalind-franklin.jpg)
 *Rosalind Franklin, undated photograph. CSHL, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rosalind-franklin-in-paris.jpg).*
@@ -161,6 +177,11 @@ Physiology or Medicine, alone, the first woman to win that prize
 unshared. Her own account of the research — not a biographer's account of
 it — survives in her collected papers
 ([IA: McClintock, *The Discovery and Characterization of Transposable Elements*, 1987](https://archive.org/details/discoverycharact0000mccl)).
+Her own 1983 Nobel lecture ends on the limits of even her own discovery:
+"We know about the components of genomes that could be made available for
+such restructuring. We know nothing, however, about how the cell senses
+danger and instigates responses to it that often are truly remarkable"
+([EXT: McClintock, "The Significance of Responses of the Genome to Challenge," Nobel lecture, 1983](https://www.nobelprize.org/prizes/medicine/1983/mcclintock/lecture/)).
 
 ![A 1947 photograph of Barbara McClintock in her laboratory](../img/barbara-mcclintock.jpg)
 *Barbara McClintock in her laboratory, 1947. Smithsonian Institution/Science Service; restored by Adam Cuerden. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg).*
@@ -205,6 +226,10 @@ Johns Hopkins, and argued for public debate before any heritable edit to the
 human genome proceeds. The hearing record itself is held in Democracy's
 Library
 ([DL: "The Science and Ethics of Genetically Engineered Human DNA," 2015](https://archive.org/details/gov.gpo.fdsys.CHRG-114hhrg97564)).
+Her own written statement to the committee put the caution plainly: "A
+recent Perspective that I co-authored advocated a halt to any clinical
+applications of human germ line editing until the safety, efficacy and
+ethical considerations of such use have been assessed."
 
 ![Emmanuelle Charpentier and Jennifer Doudna, co-discoverers of CRISPR-Cas9 gene editing](../img/charpentier-doudna.jpg)
 *Emmanuelle Charpentier and Jennifer Doudna. Bianca Fioretti / Hallbauer & Fioretti (Charpentier portrait); [User:Duncan.Hull](https://commons.wikimedia.org/wiki/User:Duncan.Hull) and The Royal Society (Doudna portrait). CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emmanuelle_Charpentier_and_Jennifer_Doudna.jpg).*
@@ -278,6 +303,9 @@ or correct — that scaling the tool up had outrun anyone's ability to audit
 what it had learned. Google asked her and her co-authors to retract it;
 when she refused, she was fired
 ([IA: Bender, Gebru, et al., "On the Dangers of Stochastic Parrots"](https://archive.org/details/stochastic-parrots-3442188.3445922)).
+The paper poses its own warning as a question: "How big is too big? What
+are the possible risks associated with this technology and what paths are
+available for mitigating those risks?"
 
 ![Timnit Gebru speaking at TechCrunch Disrupt San Francisco, 2018](../img/timnit-gebru.jpg)
 *Timnit Gebru at TechCrunch Disrupt San Francisco, 2018. TechCrunch, CC BY 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Timnit_Gebru_crop.jpg).*
