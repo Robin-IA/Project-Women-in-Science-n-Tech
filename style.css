@@ -18,36 +18,47 @@ body {
   line-height: 1.6;
 }
 
-header {
-  border-bottom: 3px solid var(--accent);
-  padding: 1.5rem 1rem 1rem;
+.topbar {
+  background: var(--ink);
+  color: #fff;
+  padding: 1rem 1rem 0.75rem;
+}
+
+.topbar-title {
+  font-family: -apple-system, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
   max-width: var(--max-width);
-  margin: 0 auto;
+  margin: 0 auto 0.75rem;
 }
 
-.org-links {
+.hero {
+  background: var(--paper);
+  padding: 1.25rem 1rem 0;
+  border-bottom: 3px solid var(--accent);
+}
+
+.hero-logos {
+  max-width: var(--max-width);
+  margin: 0 auto 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.hero-tagline {
+  max-width: var(--max-width);
+  margin: 0 auto 1rem;
   font-family: -apple-system, system-ui, sans-serif;
-  font-size: 0.85rem;
-  margin: 0 0 0.75rem;
-}
-
-.org-links a {
-  color: var(--ink);
-}
-
-.title-block h1 {
-  font-size: 2rem;
-  margin: 0 0 0.25rem;
-}
-
-.subtitle {
-  font-family: -apple-system, system-ui, sans-serif;
-  font-style: italic;
-  color: #444;
-  margin: 0 0 1rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #555;
 }
 
 nav {
+  max-width: var(--max-width);
+  margin: 0 auto;
   display: flex;
   flex-wrap: wrap;
   row-gap: 0.4rem;
@@ -56,7 +67,7 @@ nav {
 nav a {
   font-family: -apple-system, system-ui, sans-serif;
   margin-right: 1.1rem;
-  color: var(--accent);
+  color: #fff;
   text-decoration: none;
   font-weight: 600;
 }
@@ -69,6 +80,12 @@ nav a[aria-current="page"] {
   text-decoration: underline;
   text-decoration-thickness: 2px;
   text-underline-offset: 3px;
+}
+
+nav a.nav-cta {
+  border: 1px solid #fff;
+  border-radius: 4px;
+  padding: 0.15rem 0.6rem;
 }
 
 main {
@@ -258,8 +275,11 @@ fieldset.legend legend {
   display: block;
 }
 
-.slide-media.media-frontispiece img {
-  object-position: center 38%;
+.slide-caption-media {
+  font-family: -apple-system, system-ui, sans-serif;
+  font-size: 0.85rem;
+  color: #555;
+  margin: 0.4rem 1rem 0;
 }
 
 .slide-body {
@@ -321,6 +341,14 @@ fieldset.legend legend {
   object-position: center 18%;
   margin: 0;
   display: block;
+}
+
+.portrait-grid figure.crop-left img {
+  object-position: 0% 20%;
+}
+
+.portrait-grid figure.crop-right img {
+  object-position: 100% 20%;
 }
 
 .portrait-grid figcaption {
