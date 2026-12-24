@@ -243,6 +243,110 @@ the <a href="about.html">About page</a> for how it was used.</p>
     return body
 
 
+PORTRAIT_GRID = [
+    ("img/jane-marcet.jpg", "An 1832 printing of Jane Marcet's engraved portrait", "Jane Marcet"),
+    ("img/caroline-herschel.jpg", "An 1829 oil portrait of Caroline Herschel", "Caroline Herschel"),
+    ("img/mary-somerville.jpg", "An 1844 portrait of Mary Somerville", "Mary Somerville"),
+    ("img/rosalind-franklin.jpg", "A photograph of Rosalind Franklin", "Rosalind Franklin"),
+    ("img/barbara-mcclintock.jpg", "A 1947 photograph of Barbara McClintock in her laboratory", "Barbara McClintock"),
+    ("img/charpentier-doudna.jpg", "Emmanuelle Charpentier and Jennifer Doudna, co-discoverers of CRISPR-Cas9 gene editing", "Jennifer Doudna"),
+    ("img/joy-buolamwini.jpg", "Joy Buolamwini speaking at Wikimania 2018", "Joy Buolamwini"),
+    ("img/timnit-gebru.jpg", "Timnit Gebru speaking at TechCrunch Disrupt San Francisco, 2018", "Timnit Gebru"),
+]
+
+CHAPTER_SLIDE_IMAGES = {
+    1: ("img/frontispiece-1831.jpg", "Theodor von Holst's 1831 frontispiece to Frankenstein, showing the creature's awakening watched by Victor fleeing through a doorway"),
+    2: ("img/edison-1910-laboratory.jpg", "A frame from Edison Studios' 1910 Frankenstein, showing Victor's laboratory: anatomical charts, skulls and a skeleton model around his writing desk"),
+    3: ("img/charpentier-doudna.jpg", "Emmanuelle Charpentier and Jennifer Doudna, co-discoverers of CRISPR-Cas9 gene editing"),
+    4: ("img/edison-1910-monster.jpg", "A frame from Edison Studios' 1910 Frankenstein, showing the creature recoiling from its own reflection in a mirror"),
+}
+
+SLIDESHOW_CREDITS = [
+    ("Jane Marcet", "Edgar Fahs Smith Collection, University of Pennsylvania, public domain", "https://commons.wikimedia.org/wiki/File:Marcet_Jane.jpg"),
+    ("Caroline Herschel", "public domain", "https://commons.wikimedia.org/wiki/File:1829_Melchior_Gommar_Tieleman,_%C3%96lgem%C3%A4lde_Caroline_Herschel_Hannover.tif"),
+    ("Mary Somerville", "public domain", "https://commons.wikimedia.org/wiki/File:Mary_Somerville_1844_portrait.jpg"),
+    ("Rosalind Franklin", "CSHL, CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Rosalind-franklin-in-paris.jpg"),
+    ("Barbara McClintock", "Smithsonian Institution/Science Service, restored by Adam Cuerden, public domain", "https://commons.wikimedia.org/wiki/File:Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg"),
+    ("Charpentier &amp; Doudna", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Emmanuelle_Charpentier_and_Jennifer_Doudna.jpg"),
+    ("Joy Buolamwini", "Niccol\u00f2 Caranti, CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Joy_Buolamwini_-_Wikimania_2018_01.jpg"),
+    ("Timnit Gebru", "TechCrunch, CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Timnit_Gebru_crop.jpg"),
+    ("Davy lecture", "James Gillray, 1802, public domain", "https://commons.wikimedia.org/wiki/File:Royal_Institution_-_Humphry_Davy.jpg"),
+    ("Frontispiece, 1831", "Public Domain Mark, digitized from Emory University's copy", "https://archive.org/details/shelleyfrankenstein3ed"),
+    ("Edison laboratory, 1910", "public domain (never copyright-renewed)", "https://archive.org/details/frankestein-1910-j.-searle-dawley_202103"),
+    ("Edison mirror scene, 1910", "public domain (never copyright-renewed)", "https://archive.org/details/frankestein-1910-j.-searle-dawley_202103"),
+]
+
+
+def build_home_slideshow(chapters):
+    """A no-JS, CSS-scroll-snap carousel: a grid of the featured women, one
+    vintage-lab slide, one working-scientist slide, then one slide per
+    chapter. Every slide stays reachable and operable by keyboard/Tab alone,
+    nothing auto-advances, and each slide announces its own position."""
+    total = 3 + len(chapters)
+
+    def nav(n):
+        prev_n = total if n == 1 else n - 1
+        next_n = 1 if n == total else n + 1
+        return (
+            f'<p class="slide-nav"><span class="slide-position">{n} of {total}</span>'
+            f' &middot; <a href="#slide-{prev_n}">&larr; Previous slide</a>'
+            f' &middot; <a href="#slide-{next_n}">Next slide &rarr;</a></p>'
+        )
+
+    portrait_figs = "\n".join(
+        f'<figure><img alt="{alt}" src="{src}" /><figcaption>{name}</figcaption></figure>'
+        for src, alt, name in PORTRAIT_GRID
+    )
+    slides = [
+        f"""<div class="slide" id="slide-1" tabindex="-1" role="group" aria-roledescription="slide" aria-label="1 of {total}: the women in this story">
+<p class="slide-heading">The women in this story</p>
+<div class="portrait-grid">
+{portrait_figs}
+</div>
+{nav(1)}
+</div>""",
+        f"""<div class="slide" id="slide-2" tabindex="-1" role="group" aria-roledescription="slide" aria-label="2 of {total}: a vintage chemistry lecture">
+<img alt="A satirical 1802 print of Humphry Davy lecturing at the Royal Institution, with a packed and visibly amused audience" src="img/davy-lecture.jpg" />
+<p class="slide-caption">The science Shelley wrote into <em>Frankenstein</em></p>
+{nav(2)}
+</div>""",
+        f"""<div class="slide" id="slide-3" tabindex="-1" role="group" aria-roledescription="slide" aria-label="3 of {total}: a scientist at her bench">
+<img alt="A 1947 photograph of Barbara McClintock in her laboratory" src="img/barbara-mcclintock.jpg" />
+<p class="slide-caption">A scientist at her bench</p>
+{nav(3)}
+</div>""",
+    ]
+    for i, ch in enumerate(chapters):
+        n = 4 + i
+        src, alt = CHAPTER_SLIDE_IMAGES[ch["num"]]
+        slides.append(f"""<div class="slide" id="slide-{n}" tabindex="-1" role="group" aria-roledescription="slide" aria-label="{n} of {total}: Chapter {ch['num']}">
+<img alt="{alt}" src="{src}" />
+<p class="slide-caption"><a href="chapter-{ch['num']}.html">Chapter {ch['num']}: {ch['title']}</a></p>
+{nav(n)}
+</div>""")
+
+    slideshow = f"""
+<section class="slideshow" aria-label="Featured scientists and chapters, in pictures" aria-roledescription="carousel">
+<div class="slideshow-track">
+{chr(10).join(slides)}
+</div>
+</section>
+"""
+
+    legend_items = "\n".join(
+        f'<li>{name}: <a href="{url}">{credit}</a></li>' for name, credit, url in SLIDESHOW_CREDITS
+    )
+    legend = f"""
+<fieldset class="legend">
+<legend>Images in this slideshow</legend>
+<ul class="legend-list legend-row">
+{legend_items}
+</ul>
+</fieldset>
+"""
+    return slideshow, legend
+
+
 def main():
     global LAST_UPDATED
     now = datetime.now(ZoneInfo("America/Los_Angeles"))
@@ -279,6 +383,7 @@ def main():
         f'<li><a href="chapter-{c["num"]}.html">Chapter {c["num"]}: {c["title"]}</a></li>'
         for c in chapters
     )
+    slideshow, slideshow_legend = build_home_slideshow(chapters)
     home_body = f"""
 <blockquote class="epigraph">
 <p>&ldquo;Life and death appeared to me ideal bounds, which I should first
@@ -295,9 +400,11 @@ copyright-renewed), from
 of experimentation and discovery, against the one question Mary Shelley's
 <em>Frankenstein</em> asks throughout — who answers for unchecked
 creation?</p>
+{slideshow}
 <ol class="chapter-list">
 {items}
 </ol>
+{slideshow_legend}
 """
     (OUT / "index.html").write_text(page("Home", home_body, nav_html(chapters, "home")), encoding="utf-8")
     print("wrote index.html")
