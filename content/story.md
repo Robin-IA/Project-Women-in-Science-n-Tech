@@ -15,6 +15,15 @@ packed with hundreds of listeners, many of them women, drawn by a new,
 much-expanded public audience for chemistry that the era's electrochemical
 discoveries had helped create
 ([EXT: Fairclough, "Frankenstein and Chemistry"](https://eprints.whiterose.ac.uk/136465/1/Frankenstein_and_Chemistry_accepted_draft.pdf)).
+The novel had no illustrations in 1818; its first ones appeared in the 1831
+third edition, with a frontispiece by Theodor von Holst — the first image
+anyone drew of the creature
+([IA: Shelley, *Frankenstein*, 3rd edition, 1831, frontispiece](https://archive.org/details/shelleyfrankenstein3ed)).
+
+![Theodor von Holst's 1831 frontispiece to Frankenstein, showing the creature's awakening watched by Victor fleeing through a doorway](../img/frontispiece-1831.jpg)
+*T. Holst, del.; W. Chevalier, sculp. Frontispiece, Colburn and Bentley's
+1831 edition. Public Domain Mark, digitized from Emory University's copy,
+from [the Internet Archive](https://archive.org/details/shelleyfrankenstein3ed).*
 
 ![A satirical 1802 print of Humphry Davy lecturing at the Royal Institution, with a packed and visibly amused audience](../img/davy-lecture.jpg)
 *James Gillray, "Scientific Researches! New Discoveries in Pneumatics," 1802. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Royal_Institution_-_Humphry_Davy.jpg).*
@@ -98,6 +107,13 @@ answered it anyway, in laboratories that were as reluctant to have them as
 Davy's Royal Institution had been reluctant to seat women in its front
 rows — not by writing about the question, but by finding out, physically,
 what carries and moves the thing Victor calls "the principle of life."
+The earliest screen Victor sat at a bench much like this one, among
+anatomical specimens, four decades before Franklin would sit at her own
+([IA: *Frankenstein*, 1910 film, dir. J. Searle Dawley](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103)).
+
+![A tinted frame from Edison Studios' 1910 Frankenstein, showing Victor working at his laboratory bench surrounded by anatomical specimens](../img/edison-1910-laboratory.jpg)
+*Edison Studios, Victor Frankenstein at his bench, 1910. Public domain (never
+copyright-renewed), via [the Internet Archive](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103).*
 
 ## Rosalind Franklin, the structure itself
 
@@ -170,7 +186,15 @@ Victor Frankenstein's question — *Whence did the principle of life
 proceed?* — is not a 19th-century question that science outgrew. It is a
 question that recurs, asked in new rooms, by new people, about new tools.
 This chapter follows it into a congressional hearing room and a conference
-stage, nearly two centuries later.
+stage, nearly two centuries later. The novel's answer to what an unchecked
+creation does next was already a familiar image on screen by 1910 — a
+creature its maker cannot control, cannot take back, and does not stay
+to answer for
+([IA: *Frankenstein*, 1910 film, dir. J. Searle Dawley](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103)).
+
+![A tinted frame from Edison Studios' 1910 Frankenstein, showing the creature looming over a sleeping figure](../img/edison-1910-attack.jpg)
+*Edison Studios, the creature unattended, 1910. Public domain (never
+copyright-renewed), via [the Internet Archive](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103).*
 
 ## Jennifer Doudna, testifying on heritable edits
 
