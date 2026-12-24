@@ -199,7 +199,7 @@ Franklin's case and only after decades of being dismissed in McClintock's.
 
 ---
 
-# Chapter 3: The Question Doesn't Age
+# Chapter 3: The Question Remains
 
 > "It was on a dreary night of November that I beheld the accomplishment
 > of my toils... that I might infuse a spark of being into the lifeless
@@ -244,7 +244,7 @@ Shelley's novel asked and never answered.
 
 ---
 
-# Chapter 4: Unchecked Creation
+# Chapter 4: Making Without Checking: AI Without Oversight and Science Without Experiment
 
 > "Learn from me, if not by my precepts, at least by my example, how
 > dangerous is the acquirement of knowledge."
