@@ -19,6 +19,13 @@ several of these fields credits only the men in the room: the record this
 project draws on is often the only place a woman's own contribution is
 read in her own words, rather than a secondary summary of it.
 
+**On Wikipedia:** it was consulted throughout research — for dates,
+spellings, and a first orientation to each woman's life and work — but it
+is not cited as a source for any claim in the text, and does not appear in
+the [Sources](sources.html) roster of held citations. Where a fact traced
+back to Wikipedia mattered to the story, it was verified against a
+primary or archival source instead, and that source is what is cited.
+
 ## Where it comes from
 
 This explorer grew out of a question raised while researching a sibling

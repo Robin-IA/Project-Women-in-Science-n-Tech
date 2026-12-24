@@ -81,14 +81,12 @@ shift
 ![An 1844 portrait of Mary Somerville](../img/mary-somerville.jpg)
 *James Rannie Swinton, portrait of Mary Somerville, 1844. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mary_Somerville_1844_portrait.jpg).*
 
-## What this chapter does not claim
-
 No formal statute barred women from Britain's learned societies in this
 period — but access to the buildings themselves was resisted in practice,
 and British women had no access to higher education at all until Bedford
-College opened in 1848. Marcet, Herschel and Somerville are not evidence that
-the door was open. They are evidence of what three women did anyway, in the
-narrow places it was left ajar.
+College opened in 1848. Marcet, Herschel and Somerville don't prove the door
+was open. They prove what three women did anyway, in the narrow places it
+was left ajar.
 
 ---
 
@@ -160,17 +158,12 @@ If Franklin found the structure, McClintock found that the structure is
 not fixed — that it rearranges itself, inside a single organism's own
 lifetime. Between them, they are the 20th century's literal answer to
 Victor's 19th-century question: not a philosophy of the principle of life,
-but its physical, moving, discoverable mechanics.
-
-## What this chapter does not claim
-
-Neither woman is on record referencing *Frankenstein*, and this chapter
-does not pretend otherwise. What it claims is narrower and, this project
-would argue, stronger: that the specific scientific question the novel
-poses and leaves open was answered, in fact, by two women working in
-conditions that echo Chapter 1's "present but marginal" pattern more than
-a century later — credited late in Franklin's case, and only after
-decades of being dismissed in McClintock's.
+but its physical, moving, discoverable mechanics. Neither woman is on
+record invoking *Frankenstein* by name — the discovery stands on its own,
+and this project's only claim is narrower: that the question the novel asks
+and refuses to answer was answered anyway, by two women working in labs as
+reluctant to have them as Chapter 1's learned societies, credited late in
+Franklin's case and only after decades of being dismissed in McClintock's.
 
 ---
 
@@ -186,15 +179,8 @@ decades of being dismissed in McClintock's.
 Victor Frankenstein's question — *Whence did the principle of life
 proceed?* — is not a 19th-century question that science outgrew. It is a
 question that recurs, asked in new rooms, by new people, about new tools.
-This chapter follows it into a congressional hearing room and a conference
-stage, nearly two centuries later. The same 1910 film turns, near its close,
-on a mirror: the creature confronting its own reflection — the first scene
-in which the created thing, not its maker, has to look at what was made
-([IA: *Frankenstein*, 1910 film, dir. J. Searle Dawley](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103)).
-
-![A frame from Edison Studios' 1910 Frankenstein, showing the creature recoiling from its own reflection in a mirror](../img/edison-1910-monster.jpg)
-*Edison Studios, the creature confronts its reflection, 1910. Public domain
-(never copyright-renewed), via [the Internet Archive](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103).*
+This chapter follows it into a congressional hearing room, a century and a
+half later, where the tool in question edits the human genome itself.
 
 ## Jennifer Doudna, testifying on heritable edits
 
@@ -215,7 +201,34 @@ her saying it.
 This is the clearest version of Victor's own question that this project has
 found: not "can this be done," but "should it," asked by one of the people
 who made it possible, in a room built to decide what the public is told
-about that choice.
+about that choice. Doudna is not on record invoking *Frankenstein* by
+name — the hearing stands on its own, and this project's only claim is
+that the question it put to Congress is the same one Victor asked and
+never answered.
+
+---
+
+# Chapter 4: Unchecked Creation
+
+> "Learn from me, if not by my precepts, at least by my example, how
+> dangerous is the acquirement of knowledge."
+>
+> — Victor Frankenstein, Ch. 4
+> ([OL: Shelley, *Frankenstein; or, The Modern Prometheus*, 1818 Text](https://openlibrary.org/works/OL25595002W))
+
+If Chapter 3 asked whether a new tool should be built at all, this one asks
+what happens once it already has been, and nobody has agreed on who
+answers for it. Artificial intelligence is the clearest version of that
+question this project has found: not one laboratory's discovery, but
+systems built and deployed faster than anyone has worked out how to govern
+them. The same 1910 film turns, near its close, on a mirror: the creature
+confronting its own reflection — the first scene in which the created
+thing, not its maker, has to look at what was made
+([IA: *Frankenstein*, 1910 film, dir. J. Searle Dawley](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103)).
+
+![A frame from Edison Studios' 1910 Frankenstein, showing the creature recoiling from its own reflection in a mirror](../img/edison-1910-monster.jpg)
+*Edison Studios, the creature confronts its reflection, 1910. Public domain
+(never copyright-renewed), via [the Internet Archive](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103).*
 
 ## Joy Buolamwini, naming who the tool fails
 
@@ -229,6 +242,17 @@ on the same question, and publish a 2023 memoir, *Unmasking AI*, arguing for
 rethinking how these systems get built in the first place, not only how they
 get corrected afterward.
 
+She said as much directly to Congress. Testifying on May 22, 2019 before the
+U.S. House Committee on Oversight and Government Reform, on facial
+recognition's impact on civil rights and liberties, she put the unchecked
+part of the question in her own words: "We cannot afford to allow law
+enforcement agencies to adopt these tools and begin making decisions based
+on their outputs today, and figure out later how to rein in misuses and
+abuses." She recommended Congress halt law enforcement adoption of the
+technology until real oversight existed — her own written testimony, not a
+summary of it
+([EXT: Buolamwini, written testimony, "Facial Recognition Technology (Part 1)," U.S. House Committee on Oversight and Government Reform, May 22, 2019](https://docs.house.gov/meetings/GO/GO00/20190522/109521/HHRG-116-GO00-Wstate-BuolamwiniJ-20190522.pdf)).
+
 ![Joy Buolamwini speaking at Wikimania 2018](../img/joy-buolamwini.jpg)
 *Joy Buolamwini at Wikimania 2018. Niccolò Caranti, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joy_Buolamwini_-_Wikimania_2018_01.jpg).*
 
@@ -237,18 +261,16 @@ get corrected afterward.
 Timnit Gebru co-led Google's Ethical AI team and co-authored "On the Dangers
 of Stochastic Parrots," a 2021 paper warning that large language models can
 encode and amplify bias at a scale their own creators may not be able to see
-or correct. Google asked her and her co-authors to retract it; when she
-refused, she was fired
+or correct — that scaling the tool up had outrun anyone's ability to audit
+what it had learned. Google asked her and her co-authors to retract it;
+when she refused, she was fired
 ([IA: Bender, Gebru, et al., "On the Dangers of Stochastic Parrots"](https://archive.org/details/stochastic-parrots-3442188.3445922)).
 
 ![Timnit Gebru speaking at TechCrunch Disrupt San Francisco, 2018](../img/timnit-gebru.jpg)
 *Timnit Gebru at TechCrunch Disrupt San Francisco, 2018. TechCrunch, CC BY 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Timnit_Gebru_crop.jpg).*
 
-## What this chapter does not claim
-
-None of these three women has, as far as this project has checked, invoked
-*Frankenstein* by name. The parallel drawn here — that the novel's question
-about who answers for an unchecked creation keeps recurring — is this
-project's own framing, not a connection any of them have made themselves.
-The chapter should say so plainly, the same way Chapter 1 says plainly what
-three women's individual successes do not prove about their era.
+Neither Buolamwini nor Gebru is on record invoking *Frankenstein* by name.
+The parallel is this project's own framing: both found the same shape of
+problem Victor's story warned about two centuries earlier — a creation
+deployed before its maker had reckoned with what it would do — and both
+said so, in testimony and in print, in time for someone to act on it.
