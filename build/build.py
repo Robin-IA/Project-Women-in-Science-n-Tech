@@ -240,11 +240,11 @@ the <a href="about.html">About page</a> for how it was used.</p>
 PORTRAIT_GRID = [
     ("img/jane-marcet.jpg", "An 1832 printing of Jane Marcet's engraved portrait", "Jane Marcet", ""),
     ("img/caroline-herschel.jpg", "An 1829 oil portrait of Caroline Herschel", "Caroline Herschel", "crop-herschel"),
-    ("img/mary-somerville.jpg", "An 1844 portrait of Mary Somerville", "Mary Somerville", "crop-somerville"),
+    ("img/mary-somerville.jpg", "An 1844 portrait of Mary Somerville", "Mary Somerville", ""),
     ("img/rosalind-franklin.jpg", "A photograph of Rosalind Franklin", "Rosalind Franklin", ""),
     ("img/barbara-mcclintock.jpg", "A 1947 photograph of Barbara McClintock in her laboratory", "Barbara McClintock", ""),
-    ("img/charpentier-doudna.jpg", "Emmanuelle Charpentier, co-discoverer of CRISPR-Cas9 gene editing", "Emmanuelle Charpentier", "crop-left"),
-    ("img/charpentier-doudna.jpg", "Jennifer Doudna, co-discoverer of CRISPR-Cas9 gene editing", "Jennifer Doudna", "crop-right"),
+    ("img/charpentier.jpg", "Emmanuelle Charpentier, co-discoverer of CRISPR-Cas9 gene editing", "Emmanuelle Charpentier", "crop-face-high"),
+    ("img/doudna.jpg", "Jennifer Doudna, co-discoverer of CRISPR-Cas9 gene editing", "Jennifer Doudna", "crop-face-high"),
     ("img/joy-buolamwini.jpg", "Joy Buolamwini speaking at Wikimania 2018", "Joy Buolamwini", "crop-buolamwini"),
     ("img/timnit-gebru.jpg", "Timnit Gebru speaking at TechCrunch Disrupt San Francisco, 2018", "Timnit Gebru", "crop-gebru"),
 ]
@@ -260,7 +260,8 @@ CHAPTER_SLIDE_IMAGES = {
 SLIDESHOW_CREDITS = [
     ("Barbara McClintock", "Smithsonian Institution/Science Service, restored by Adam Cuerden, public domain", "https://commons.wikimedia.org/wiki/File:Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg"),
     ("Edison creation scene, 1910", "public domain (never copyright-renewed)", "https://archive.org/details/frankestein-1910-j.-searle-dawley_202103"),
-    ("Charpentier &amp; Doudna", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Emmanuelle_Charpentier_and_Jennifer_Doudna.jpg"),
+    ("Emmanuelle Charpentier", "Bianca Fioretti, Hallbauer &amp; Fioretti, CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Emmanuelle_Charpentier.jpg"),
+    ("Jennifer Doudna", "Duncan Hull / The Royal Society, CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Professor_Jennifer_Doudna_ForMemRS_(cropped).jpg"),
     ("Joy Buolamwini", "Niccol\u00f2 Caranti, CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Joy_Buolamwini_-_Wikimania_2018_01.jpg"),
     ("Jane Marcet", "Edgar Fahs Smith Collection, University of Pennsylvania, public domain", "https://commons.wikimedia.org/wiki/File:Marcet_Jane.jpg"),
     ("Caroline Herschel", "public domain", "https://commons.wikimedia.org/wiki/File:1829_Melchior_Gommar_Tieleman,_%C3%96lgem%C3%A4lde_Caroline_Herschel_Hannover.tif"),

@@ -352,28 +352,20 @@ fieldset.legend legend {
   display: block;
 }
 
-.portrait-grid figure.crop-left img {
-  object-position: 0% 20%;
-}
-
-.portrait-grid figure.crop-right img {
-  object-position: 100% 20%;
-}
-
 .portrait-grid figure.crop-herschel img {
-  object-position: center 8%;
+  object-position: center 15%;
 }
 
-.portrait-grid figure.crop-somerville img {
-  object-position: 32% 15%;
+.portrait-grid figure.crop-face-high img {
+  object-position: center 10%;
 }
 
 .portrait-grid figure.crop-buolamwini img {
-  object-position: center 12%;
+  object-position: center 22%;
 }
 
 .portrait-grid figure.crop-gebru img {
-  object-position: center 38%;
+  object-position: center 26%;
 }
 
 .portrait-grid figcaption {
