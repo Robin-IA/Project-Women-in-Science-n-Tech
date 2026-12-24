@@ -47,9 +47,15 @@ header {
   margin: 0 0 1rem;
 }
 
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 0.4rem;
+}
+
 nav a {
   font-family: -apple-system, system-ui, sans-serif;
-  margin-right: 1.25rem;
+  margin-right: 1.1rem;
   color: var(--accent);
   text-decoration: none;
   font-weight: 600;
@@ -57,6 +63,12 @@ nav a {
 
 nav a:hover {
   text-decoration: underline;
+}
+
+nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
 }
 
 main {
@@ -106,6 +118,28 @@ img + em {
 
 .chapter-nav a {
   color: var(--accent);
+}
+
+.read-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.read-btn {
+  font-family: -apple-system, system-ui, sans-serif;
+  font-weight: 700;
+  text-decoration: none;
+  background: var(--accent);
+  color: #fff;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.25rem;
+  display: inline-block;
+}
+
+.read-btn:hover {
+  text-decoration: underline;
 }
 
 a {
