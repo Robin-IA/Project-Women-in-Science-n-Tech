@@ -28,7 +28,7 @@ body {
   max-width: var(--max-width);
   margin: 0 auto;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 0.5rem 1rem;
@@ -105,6 +105,49 @@ body {
 .tabs a[aria-current="page"] {
   color: var(--accent);
   border-bottom-color: var(--accent);
+}
+
+.chapter-rail {
+  display: none;
+}
+
+@media (min-width: 1140px) {
+  .chapter-rail {
+    display: block;
+    position: fixed;
+    top: 9.5rem;
+    left: calc(50% - 564px);
+    width: 160px;
+    font-family: -apple-system, system-ui, sans-serif;
+    font-size: 0.85rem;
+  }
+
+  .chapter-rail p {
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-size: 0.7rem;
+    color: #555;
+    margin: 0 0 0.5rem;
+  }
+
+  .chapter-rail a {
+    display: block;
+    color: var(--ink);
+    text-decoration: none;
+    padding: 0.35rem 0 0.35rem 0.6rem;
+    border-left: 2px solid transparent;
+  }
+
+  .chapter-rail a:hover {
+    color: var(--accent);
+  }
+
+  .chapter-rail a[aria-current="page"] {
+    color: var(--accent);
+    border-left-color: var(--accent);
+    font-weight: 700;
+  }
 }
 
 main {
