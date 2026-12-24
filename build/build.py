@@ -59,7 +59,7 @@ DESCRIPTION = (
 
 LAST_UPDATED = ""  # set once per build, in main()
 
-FOOTER = f"""
+FOOTER = """
 <footer>
 <p class="logos">
   <a class="logo-ia" href="https://archive.org/"><span class="logo-ia-badge"><img src="img/internet-archive.png" alt="Internet Archive" width="40" height="40" /></span></a>
@@ -73,7 +73,7 @@ part of <a href="https://archive.org/details/democracys-library">Democracy's
 Library</a>. Developed by Robin Fay, Democracy's Library, with
 <a href="https://claude.com/claude-code">Claude Code</a>.</p>
 <p>Feedback? <a href="mailto:info@archive.org?subject=Democracy%27s%20Library%20Explorer">Email us</a></p>
-<p>{{LAST_UPDATED}}</p>
+<p>{LAST_UPDATED}</p>
 </footer>
 """
 
