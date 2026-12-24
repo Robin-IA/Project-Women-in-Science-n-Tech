@@ -49,16 +49,18 @@ BRAND_ICON = """<svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true" f
 def banner(nav):
     return f"""
 <header class="topbar">
-  <p class="topbar-title">{BRAND_ICON}{TITLE}: {SUBTITLE}</p>
+  <div class="topbar-row">
+    <p class="topbar-title">{BRAND_ICON}{TITLE}: {SUBTITLE}</p>
+    <p class="topbar-logos">
+      <a class="logo-ia" href="https://archive.org/"><span class="logo-ia-badge"><img src="img/internet-archive.png" alt="Internet Archive" width="32" height="32" /></span></a>
+      <a class="logo-dl" href="https://archive.org/details/democracys-library"><img src="img/democracys-library.png" alt="Democracy's Library" width="32" height="32" /></a>
+    </p>
+  </div>
 </header>
 <div class="tabstrip">
   {nav}
 </div>
 <div class="hero">
-  <p class="hero-logos">
-    <a class="logo-ia" href="https://archive.org/"><span class="logo-ia-badge"><img src="img/internet-archive.png" alt="Internet Archive" width="40" height="40" /></span></a>
-    <a class="logo-dl" href="https://archive.org/details/democracys-library"><img src="img/democracys-library.png" alt="Democracy's Library" width="40" height="40" /></a>
-  </p>
   <p class="hero-tagline">{ORG_TAGLINE}</p>
 </div>
 """
@@ -77,19 +79,18 @@ FOOTER = """
 <footer>
 <p>An experiment of Democracy's Library at the Internet Archive — not an
 official publication of any government, university or institution whose
-material it discusses.</p>
-<p>Sourced from the <a href="https://archive.org/">Internet Archive</a>,
+material it discusses. Sourced from the <a href="https://archive.org/">Internet Archive</a>,
 part of <a href="https://archive.org/details/democracys-library">Democracy's
 Library</a>.</p>
 <p>Feedback? <a href="mailto:info@archive.org?subject=Democracy%27s%20Library%20Explorer">Email us</a></p>
 <p><a href="about.html">About</a> &middot; <a href="sources.html">Sources</a></p>
-<p>{LAST_UPDATED}</p>
 <!-- explorer-checks:note -->
-<p class="explorer-checks-note" style="font-size:clamp(0.8333rem, 0.875em, 1rem);margin:1em 0 0">
+<p class="explorer-checks-note" style="font-size:clamp(0.8333rem, 0.875em, 1rem);margin:0.4rem 0 0">
   Meets WCAG 2.2 Level AA accessibility (and WCAG 2.1 AA and 2.0 AA), checked
   <time datetime="2026-12-24">December 24, 2026</time> by automated tests and manual review.
 </p>
 <!-- /explorer-checks:note -->
+<p>{LAST_UPDATED}</p>
 </footer>
 """
 
@@ -382,9 +383,9 @@ species would bless me as its creator and source.&rdquo;</p>
 <p>&mdash; Victor Frankenstein, Ch. 4, in Mary Shelley's <em>Frankenstein; or, The Modern Prometheus</em></p>
 </blockquote>
 <p class="lede">Women in science and technology: an exploration of two centuries
-of experimentation and discovery, against the one question Mary Shelley's
-<em>Frankenstein</em> asks throughout — who answers for unchecked
-creation?</p>
+of experimentation and discovery, against one of the questions that Mary
+Shelley's <em>Frankenstein</em> asks throughout — who answers for
+unchecked creation?</p>
 {slideshow}
 <ol class="chapter-list">
 {items}
