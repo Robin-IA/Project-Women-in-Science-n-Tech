@@ -280,10 +280,12 @@ close, on a mirror: the creature confronting its own reflection — the
 first scene in which the created thing, not its maker, has to look at what
 was made
 ([IA: *Frankenstein*, 1910 film, dir. J. Searle Dawley](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103)).
-The creature's own verdict on itself, once it sees that reflection, is a
-grim one. What a sufficiently advanced AI system would make of its own
-reflection — five years from now, or fifty — is a question nobody yet has
-the standing to answer.
+The novel gives the creature its own words for that moment, seeing itself
+for the first time in a woodland pool: "I was filled with the bitterest
+sensations of despondence and mortification"
+([OL: Shelley, *Frankenstein; or, The Modern Prometheus*, 1818 Text, Ch. 12](https://openlibrary.org/works/OL25595002W)).
+What a sufficiently advanced AI system might make of its own reflection,
+in the near future, is a question this project only asks, not answers.
 
 ![A frame from Edison Studios' 1910 Frankenstein, showing the creature recoiling from its own reflection in a mirror](../img/edison-1910-monster.jpg)
 *Edison Studios, the creature confronts its reflection, 1910. Public domain
