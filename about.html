@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Women in science and technology, from Mary Shelley's own era through the fields Frankenstein is still invoked about today, told from sources held in Democracy's Library, the Internet Archive and Open Library." />
 <title>About — A Torrent of Light</title>
 <link rel="stylesheet" href="style.css" />
 </head>
@@ -32,36 +33,62 @@ technology, from Mary Shelley's own era through the fields <em>Frankenstein</em>
 is still invoked about today, told from sources held in Democracy's
 Library, the Internet Archive and Open Library, with every source labeled
 by where it is held.</p>
+<p>An experiment of Democracy's Library at the Internet Archive — not an
+official publication of any government, university or institution whose
+material it discusses.</p>
+<p><strong>Dates covered:</strong> 1787 (Caroline Herschel's comet paper) through 2024,
+the most recent scholarship cited. <strong>Topics covered:</strong> women's own
+scientific and technical work in the fields <em>Frankenstein</em> represents —
+chemistry, astronomy, DNA structure, genetics, gene editing, and AI
+fairness — not a general history of women in STEM.</p>
+<p>Primary and near-primary sources matter here because the usual account of
+several of these fields credits only the men in the room: the record this
+project draws on is often the only place a woman's own contribution is
+read in her own words, rather than a secondary summary of it.</p>
 <h2>Where it comes from</h2>
-<p>This explorer grew out of a question about
-<a href="https://github.com/georgiawebgurl/frankenstein-explorer-dev"><code>frankenstein-explorer-dev</code></a>:
-whether the women present in Mary Shelley's own scientific moment, and the
-women working today in the fields the novel is invoked about, belonged in
-that project's three chapters or earned an explorer of their own. See
-<a href="https://github.com/georgiawebgurl/frankenstein-explorer-dev/issues/9">frankenstein-explorer-dev#9</a>
-for that decision.</p>
+<p>This explorer grew out of a question raised while researching a sibling
+project, <em>frankenstein-explorer-dev</em>: whether the women present in Mary
+Shelley's own scientific moment, and the women working today in the
+fields the novel is invoked about, belonged in that project's three
+chapters or earned an explorer of their own. The decision was to give
+them their own.</p>
 <h2>How it is built</h2>
 <ul>
 <li><code>content/story.md</code> is the source of truth for the chapters; <code>content/roster.md</code>
   records which women were included, which were dropped, and why.</li>
-<li><code>build/build.py</code> reads <code>content/</code> and writes <code>index.html</code>, <code>chapter-N.html</code>
-  and <code>about.html</code>. It needs Python 3 and the <code>markdown</code> package
-  (<code>pip install -r requirements.txt</code>).</li>
+<li><code>build/build.py</code>, written in Python 3 with the <code>markdown</code> package, reads
+  <code>content/</code> and writes <code>index.html</code>, <code>chapter-N.html</code>, <code>sources.html</code> and
+  <code>about.html</code> (<code>pip install -r requirements.txt</code>).</li>
 <li>Images are public-domain or Creative-Commons-licensed photographs and
   portraits from Wikimedia Commons, credited in their own captions.</li>
-<li>Not yet built: a timeline, a glossary, a sources page, search, and ebook
-  downloads — all present in the
-  <a href="https://github.com/Robin-IA/savannah-river-plant-explorer-dev">Savannah River explorer</a>
-  this one is modeled on.</li>
+<li><strong>What is left out, so far:</strong> a timeline, a glossary, search, and ebook
+  downloads — all present in the Savannah River explorer this one is
+  modeled on. A fourth chapter, and further theses and dissertations, are
+  still being worked through.</li>
 </ul>
 <h2>Credits</h2>
 <p>Developed by Robin Fay, Democracy's Library, Internet Archive, with
 <a href="https://claude.com/claude-code">Claude Code</a>.</p>
-<p>Feedback? Email info@archive.org with the subject <em>Democracy's Library
-Explorer</em>.</p>
+<p>Sourced from the <a href="https://archive.org/">Internet Archive</a> and
+<a href="https://archive.org/details/democracys-library">Democracy's Library</a>.</p>
+<p>Feedback? <a href="mailto:info@archive.org?subject=Democracy%27s%20Library%20Explorer">Email us</a>.</p>
 </main>
+
 <footer>
-<p>A Democracy's Library story from the Internet Archive. Developed by Robin Fay, Democracy's Library, with <a href="https://claude.com/claude-code">Claude Code</a>.</p>
+<p class="logos">
+  <a class="logo-ia" href="https://archive.org/"><span class="logo-ia-badge"><img src="img/internet-archive.png" alt="Internet Archive" width="40" height="40" /></span></a>
+  <a class="logo-dl" href="https://archive.org/details/democracys-library"><img src="img/democracys-library.png" alt="Democracy's Library" width="56" height="56" /></a>
+</p>
+<p>An experiment of Democracy's Library at the Internet Archive — not an
+official publication of any government, university or institution whose
+material it discusses.</p>
+<p>Sourced from the <a href="https://archive.org/">Internet Archive</a>,
+part of <a href="https://archive.org/details/democracys-library">Democracy's
+Library</a>. Developed by Robin Fay, Democracy's Library, with
+<a href="https://claude.com/claude-code">Claude Code</a>.</p>
+<p>Feedback? <a href="mailto:info@archive.org?subject=Democracy%27s%20Library%20Explorer">Email us</a></p>
+<p>Last updated <time datetime="2026-12-24T04:08-08:00">December 24, 2026, 4:08 AM PST</time></p>
 </footer>
+
 </body>
 </html>
