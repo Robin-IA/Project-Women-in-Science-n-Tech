@@ -29,8 +29,7 @@ TOPBAR_NAV = [
 def nav_html(active):
     def link(href, label, key):
         current = ' aria-current="page"' if key == active else ""
-        cta = ' class="nav-cta"' if key == "read" else ""
-        return f'<a href="{href}"{cta}{current}>{label}</a>'
+        return f'<a href="{href}"{current}>{label}</a>'
 
     links = [link(href, label, key) for href, label, key in TOPBAR_NAV]
     return "<nav>\n  " + "\n  ".join(links) + "\n</nav>"
@@ -44,10 +43,13 @@ TAG_NAMES = {
     "EXT": "Held elsewhere",
 }
 
+BRAND_ICON = """<svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 L4 14 H11 L10 22 L20 9 H13 L13 2 Z" fill="currentColor"/></svg>"""
+
+
 def banner(nav):
     return f"""
 <header class="topbar">
-  <p class="topbar-title">{TITLE}: {SUBTITLE}</p>
+  <p class="topbar-title">{BRAND_ICON}{TITLE}: {SUBTITLE}</p>
   {nav}
 </header>
 <div class="hero">
@@ -71,10 +73,6 @@ LAST_UPDATED = ""  # set once per build, in main()
 
 FOOTER = """
 <footer>
-<p class="logos">
-  <a class="logo-ia" href="https://archive.org/"><span class="logo-ia-badge"><img src="img/internet-archive.png" alt="Internet Archive" width="40" height="40" /></span></a>
-  <a class="logo-dl" href="https://archive.org/details/democracys-library"><img src="img/democracys-library.png" alt="Democracy's Library" width="56" height="56" /></a>
-</p>
 <p>An experiment of Democracy's Library at the Internet Archive — not an
 official publication of any government, university or institution whose
 material it discusses.</p>
@@ -241,22 +239,22 @@ the <a href="about.html">About page</a> for how it was used.</p>
 
 PORTRAIT_GRID = [
     ("img/jane-marcet.jpg", "An 1832 printing of Jane Marcet's engraved portrait", "Jane Marcet", ""),
-    ("img/caroline-herschel.jpg", "An 1829 oil portrait of Caroline Herschel", "Caroline Herschel", ""),
-    ("img/mary-somerville.jpg", "An 1844 portrait of Mary Somerville", "Mary Somerville", ""),
+    ("img/caroline-herschel.jpg", "An 1829 oil portrait of Caroline Herschel", "Caroline Herschel", "crop-herschel"),
+    ("img/mary-somerville.jpg", "An 1844 portrait of Mary Somerville", "Mary Somerville", "crop-somerville"),
     ("img/rosalind-franklin.jpg", "A photograph of Rosalind Franklin", "Rosalind Franklin", ""),
     ("img/barbara-mcclintock.jpg", "A 1947 photograph of Barbara McClintock in her laboratory", "Barbara McClintock", ""),
     ("img/charpentier-doudna.jpg", "Emmanuelle Charpentier, co-discoverer of CRISPR-Cas9 gene editing", "Emmanuelle Charpentier", "crop-left"),
     ("img/charpentier-doudna.jpg", "Jennifer Doudna, co-discoverer of CRISPR-Cas9 gene editing", "Jennifer Doudna", "crop-right"),
-    ("img/joy-buolamwini.jpg", "Joy Buolamwini speaking at Wikimania 2018", "Joy Buolamwini", ""),
-    ("img/timnit-gebru.jpg", "Timnit Gebru speaking at TechCrunch Disrupt San Francisco, 2018", "Timnit Gebru", ""),
+    ("img/joy-buolamwini.jpg", "Joy Buolamwini speaking at Wikimania 2018", "Joy Buolamwini", "crop-buolamwini"),
+    ("img/timnit-gebru.jpg", "Timnit Gebru speaking at TechCrunch Disrupt San Francisco, 2018", "Timnit Gebru", "crop-gebru"),
 ]
 
 # One slide per chapter; chapter 3 embeds the portrait grid itself rather
 # than a single image.
 CHAPTER_SLIDE_IMAGES = {
-    1: ("img/barbara-mcclintock.jpg", "A 1947 photograph of Barbara McClintock in her laboratory", "A scientist at her bench"),
-    2: ("img/edison-1910-creation.jpg", "A tinted frame from Edison Studios' 1910 Frankenstein, showing the creature taking shape in flame and smoke", "The principle of life, on screen in 1910"),
-    4: ("img/joy-buolamwini.jpg", "Joy Buolamwini speaking at Wikimania 2018", "Joy Buolamwini, researcher on algorithmic bias in AI"),
+    1: ("img/barbara-mcclintock.jpg", "A 1947 photograph of Barbara McClintock in her laboratory", "A scientist at her bench, doing the work the history books made marginal"),
+    2: ("img/edison-1910-creation.jpg", "A tinted frame from Edison Studios' 1910 Frankenstein, showing the creature taking shape in flame and smoke", "The moment of creation, as the first screen Frankenstein imagined it in 1910"),
+    4: ("img/joy-buolamwini.jpg", "Joy Buolamwini speaking at Wikimania 2018", "Joy Buolamwini, whose research exposed what unchecked AI gets wrong"),
 }
 
 SLIDESHOW_CREDITS = [

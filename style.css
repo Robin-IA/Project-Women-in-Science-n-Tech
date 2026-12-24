@@ -21,7 +21,7 @@ body {
 .topbar {
   background: var(--ink);
   color: #fff;
-  padding: 1rem 1rem 0.75rem;
+  padding: 1rem 1rem 0;
 }
 
 .topbar-title {
@@ -29,7 +29,17 @@ body {
   font-weight: 700;
   font-size: 1rem;
   max-width: var(--max-width);
-  margin: 0 auto 0.75rem;
+  margin: 0 auto 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.brand-icon {
+  width: 1.3rem;
+  height: 1.3rem;
+  flex: 0 0 auto;
+  color: #ffd84d;
 }
 
 .hero {
@@ -61,31 +71,30 @@ nav {
   margin: 0 auto;
   display: flex;
   flex-wrap: wrap;
-  row-gap: 0.4rem;
+  gap: 0.3rem 0.3rem;
 }
 
 nav a {
   font-family: -apple-system, system-ui, sans-serif;
-  margin-right: 1.1rem;
   color: #fff;
   text-decoration: none;
   font-weight: 600;
+  display: inline-block;
+  padding: 0.55rem 1rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-bottom: none;
+  border-radius: 6px 6px 0 0;
 }
 
 nav a:hover {
-  text-decoration: underline;
+  background: rgba(255, 255, 255, 0.18);
 }
 
 nav a[aria-current="page"] {
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 3px;
-}
-
-nav a.nav-cta {
-  border: 1px solid #fff;
-  border-radius: 4px;
-  padding: 0.15rem 0.6rem;
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--accent);
 }
 
 main {
@@ -351,6 +360,22 @@ fieldset.legend legend {
   object-position: 100% 20%;
 }
 
+.portrait-grid figure.crop-herschel img {
+  object-position: center 8%;
+}
+
+.portrait-grid figure.crop-somerville img {
+  object-position: 32% 15%;
+}
+
+.portrait-grid figure.crop-buolamwini img {
+  object-position: center 12%;
+}
+
+.portrait-grid figure.crop-gebru img {
+  object-position: center 38%;
+}
+
 .portrait-grid figcaption {
   position: absolute;
   left: 0;
@@ -387,13 +412,6 @@ footer {
   font-size: 0.8rem;
   color: #555;
   border-top: 1px solid var(--rule);
-}
-
-footer .logos {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin-bottom: 1rem;
 }
 
 .logo-ia-badge {
