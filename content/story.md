@@ -10,9 +10,9 @@ in which chemistry, electricity and anatomy convinced educated Europe that
 nature's workings could be discovered by observation and experiment rather
 than taken on faith. Mary Shelley absorbed that confidence directly from the
 science around her and gave it, whole, to a character of her own invention.
-The women in this chapter and the three that follow are not outside that
-Enlightenment current; they are inside it, continuing the same experimental
-tradition the novel grew out of, in the places it let them stand.
+The women scientists are not outside that Enlightenment current; they are
+inside it, continuing the same experimental tradition the novel grew out of,
+in the places it let them stand.
 
 In 1818, when Mary Shelley published *Frankenstein*, she wrote a book soaked
 in the real science of her own circle. She read Humphry Davy's *Elements of
@@ -24,23 +24,18 @@ packed with hundreds of listeners, many of them women, drawn by a new,
 much-expanded public audience for chemistry that the era's electrochemical
 discoveries had helped create
 ([EXT: Fairclough, "Frankenstein and Chemistry"](https://eprints.whiterose.ac.uk/136465/1/Frankenstein_and_Chemistry_accepted_draft.pdf)).
-The novel had no illustrations in 1818; its first ones appeared in the 1831
-third edition, with a frontispiece by Theodor von Holst — the first image
-anyone drew of the creature
-([IA: Shelley, *Frankenstein*, 3rd edition, 1831, frontispiece](https://archive.org/details/shelleyfrankenstein3ed)).
 
 ![Theodor von Holst's 1831 frontispiece to Frankenstein, showing the creature's awakening watched by Victor fleeing through a doorway](../img/frontispiece-1831.jpg)
 *T. Holst, del.; W. Chevalier, sculp. Frontispiece, Colburn and Bentley's
 1831 edition. Public Domain Mark, digitized from Emory University's copy,
 from [the Internet Archive](https://archive.org/details/shelleyfrankenstein3ed).*
 
-![A satirical 1802 print of Humphry Davy lecturing at the Royal Institution, with a packed and visibly amused audience](../img/davy-lecture.jpg)
-*James Gillray, "Scientific Researches! New Discoveries in Pneumatics," 1802. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Royal_Institution_-_Humphry_Davy.jpg).*
-
-Davy's lecture hall is this chapter's hinge: it is where the story's women
-were allowed to stand, even while the laboratories, universities and learned
-societies stayed closed to them. Three women did real, publishable science in
-Shelley's own years regardless.
+Davy's lecture hall is an example, within Mary Shelley's own lifetime, of a
+scientific space where women were allowed to stand even while the
+laboratories, universities and learned societies stayed closed to them —
+women made up roughly half of his audience, among them Jane Marcet, who
+built her own book from what she heard there. Women did do real, publishable
+science in Shelley's years regardless.
 
 ## Jane Marcet, explaining the same chemistry
 
@@ -62,18 +57,20 @@ drew him to chemistry.
 ![An 1832 printing of Jane Marcet's engraved portrait](../img/jane-marcet.jpg)
 *Jane Marcet, engraving, 19th century. Public domain (Edgar Fahs Smith Collection, University of Pennsylvania), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marcet_Jane.jpg).*
 
-Marcet's book was popularization, not original research, and the chapter
-should say so plainly rather than overstate her place in it
+Marcet's book was not original research, but it contributed to a broader
+public's understanding of chemistry
 ([IA: *Conversations on Chemistry*, vol. 1](https://archive.org/details/conversationson01marcgoog)).
 
-## Caroline Herschel, publishing under her own name
+## Caroline Herschel, scientific research published under her own name
 
-Caroline Herschel did original work, and published it under her own name, in
-exactly these years. Her account of a newly discovered comet was read at the
-Royal Society on November 9, 1786, and printed the following year — a
-primary source in her own hand, predating the novel by three decades but
-squarely inside the same scientific culture Shelley wrote into Frankenstein's
-world
+Caroline Herschel did original work, and published it under her own name.
+That attribution mattered: unlike many women whose scientific observations
+were folded uncredited into a husband's or brother's published work, this
+discovery was publicly and permanently Caroline Herschel's own. Her account
+of a newly discovered comet was read at the Royal Society on November 9,
+1786, and printed the following year — her own original research published,
+predating the novel by three decades. This research fits squarely inside the
+same scientific culture that Mary Shelley wrote into Frankenstein's world
 ([IA: Herschel, "An account of a new comet," 1787](https://archive.org/details/bim_eighteenth-century_an-account-of-a-new-come_herschel-caroline-lucre_1787)).
 In her own words, writing to the Society in her brother's absence: "I found
 an object very much resembling in colour and brightness the 27th nebula of
@@ -84,14 +81,13 @@ across a long working life.
 ![An 1829 oil portrait of Caroline Herschel](../img/caroline-herschel.jpg)
 *Melchior Gommar Tieleman, oil portrait of Caroline Herschel, 1829. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1829_Melchior_Gommar_Tieleman,_%C3%96lgem%C3%A4lde_Caroline_Herschel_Hannover.tif).*
 
-## Mary Somerville, arriving just after
+## Mary Somerville, scientific research in the decade after Frankenstein
 
 Mary Somerville's first experimental paper, on the magnetizing power of solar
 rays, was read to the Royal Society in 1826 — the first paper by a woman
 read there and published in its *Philosophical Transactions*, apart from
-Herschel's astronomy. It came eight years after *Frankenstein*, at almost
-exactly the moment this chapter's "present but marginal" pattern begins to
-shift
+Herschel's astronomy. It came eight years after *Frankenstein*, just as this
+chapter's "present but marginal" pattern was beginning to loosen
 ([IA: Somerville, *Personal Recollections*, 1874](https://archive.org/details/personalrecollec00someiala)).
 She reached that point the hard way: taught herself geometry from a
 confiscated textbook, reading by candlelight until, as she recalled it,
@@ -107,8 +103,22 @@ No formal statute barred women from Britain's learned societies in this
 period — but access to the buildings themselves was resisted in practice,
 and British women had no access to higher education at all until Bedford
 College opened in 1848. Marcet, Herschel and Somerville don't prove the door
-was open. They prove what three women did anyway, in the narrow places it
-was left ajar.
+was open. They are examples of what women did anyway, in the narrow places
+it was left ajar.
+
+It is worth asking what Shelley did not do: she never made her scientist a
+woman. Her own mother, Mary Wollstonecraft, had published *A Vindication of
+the Rights of Woman* in 1792, five years before Mary Shelley's birth and her
+mother's death. Yet *Frankenstein* is built almost entirely on male
+narrators and male ambition — Walton, Victor, the creature — while its
+women (Elizabeth, Justine, Caroline, Safie) stay largely in the margins its
+male scientists create. Critics read that structure differently: some see it
+as the novel's own critique of a science built by excluding women from its
+domestic counterweight; others read it simply as a woman's nightmare about
+male ambition, not a feminist argument. Either way, the question this
+chapter's women answer with their own publications — who gets to do this
+kind of work — is a question Shelley left her own fiction without an answer
+to.
 
 ---
 
