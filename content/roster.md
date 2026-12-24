@@ -11,10 +11,11 @@ That is a real gap, not a judgment that none exists; it is tracked as a
 `source-gap` issue, same as the sibling `women-in-nuclear-tech-story`
 explorer's open item. A source counts as **DL** (Democracy's Library) only
 if its archive.org identifier's metadata collection matches Democracy's
-Library's `search_collection` scope expression; none of the sources below
-is tagged DL yet — none has been checked against that expression this pass.
+Library's `search_collection` scope expression. The Chapter 1 sources below
+are not tagged DL. The Chapter 2 congressional hearing is: its collection
+includes `USGovernmentDocuments`, which is in that expression directly.
 
-## Included
+## Chapter 1 roster
 
 | Name | QID | Why she is sourceable |
 |---|---|---|
@@ -35,13 +36,50 @@ Victor's own education. Marcet is the closest living thread to that claim
 (same lectures, same circle); Herschel and Somerville establish that
 "present but marginal" was a real pattern, not one woman's exception.
 
-## Dropped (this pass)
+## Chapter 1 dropped (this pass)
 
 | Name | Why dropped |
 |---|---|
 | Ada Lovelace | Born 1815, three years old when *Frankenstein* was published; her mathematical and computing work (1830s–40s) postdates the novel by decades. Belongs to a different chapter of this explorer, or a different explorer, not this one. |
 | Mary Anning | Fossil-hunter, active and publishing finds in this exact period (1810s–20s) and a strong fit on dates. Not yet checked against archive.org/Open Library this pass — carried forward as a candidate for the next pass. |
 | Any contemporary woman chemist specifically | Searched this pass for a woman publishing original (not popularizing) chemistry in Britain in Shelley's own years; found none with a sourceable trail. Marcet's book is popularization, not original research — the chapter should say this rather than imply otherwise. |
+
+## Chapter 2 roster
+
+Checked live against the same four platforms on December 23, 2026, plus a
+direct Democracy's Library scope search (`advancedsearch.php` restricted
+to DL's `search_collection` expression) for primary sources, which is how
+the Doudna hearing below was found.
+
+| Name | QID | Why she is sourceable |
+|---|---|---|
+| Jennifer Doudna | [Q56068](https://www.wikidata.org/wiki/Q56068) | **Testified in person** before the House Science, Space, and Technology Committee, 2015-06-16, on "The Science and Ethics of Genetically Engineered Human DNA" — a primary source already in Democracy's Library: [`gov.gpo.fdsys.CHRG-114hhrg97564`](https://archive.org/details/gov.gpo.fdsys.CHRG-114hhrg97564) (`USGovernmentDocuments`, open access). This replaces the news coverage the resources doc behind [frankenstein-explorer-dev#9](https://github.com/georgiawebgurl/frankenstein-explorer-dev/issues/9) cited. [OL7396886A](https://openlibrary.org/authors/OL7396886A), 14 works. |
+| Emmanuelle Charpentier | [Q17280087](https://www.wikidata.org/wiki/Q17280087) | Co-discoverer of CRISPR-Cas9 with Doudna, 2020 Nobel in Chemistry. Not a witness at the hearing above (Doudna testified alone for this side of the science) — no DL primary source found for Charpentier specifically this pass. |
+| Elizabeth McNally | [Q90465686](https://www.wikidata.org/wiki/Q90465686) | New this pass: co-witness at the same 2015 hearing, Professor of Genetic Medicine at Northwestern — a second voice in the same primary source, not yet in the resources doc. |
+| Joy Buolamwini | [Q31359093](https://www.wikidata.org/wiki/Q31359093) | "Gender Shades" (2018) on facial-recognition bias; Algorithmic Justice League. Several C-SPAN recordings of her talking about *Unmasking AI* are on archive.org in full view (e.g. [`CSPAN2_20231218_051000_Joy_Buolamwini_Unmasking_AI`](https://archive.org/details/CSPAN2_20231218_051000_Joy_Buolamwini_Unmasking_AI)) — her own words, on the record, rather than a news summary of them. Not yet checked against DL's own scope. [OL12926754A](https://openlibrary.org/authors/OL12926754A). |
+| Timnit Gebru | [Q59753117](https://www.wikidata.org/wiki/Q59753117) | Co-led Google's Ethical AI team; co-author of "On the Dangers of Stochastic Parrots" (2021), on archive.org at [`stochastic-parrots-3442188.3445922`](https://archive.org/details/stochastic-parrots-3442188.3445922) and [`2021-bender-parrots_202610`](https://archive.org/details/2021-bender-parrots_202610) — her own paper, not a secondary account of it. Not yet checked against DL's own scope. [OL14997397A](https://openlibrary.org/authors/OL14997397A). |
+
+### Why this changes the chapter's honest framing
+
+The resources doc flagged that none of these five have, as far as checked,
+invoked *Frankenstein* by name, so any connection drawn is editorial. That
+still holds — but the Doudna hearing changes what the chapter can claim
+*about her*: not "she might say this evokes Frankenstein" but "she sat
+before Congress and argued, on the record, over whether a specific
+heritable-genome edit should be allowed." That is Victor's own question,
+asked in a government hearing room, by one of the people who made the
+tool possible — a stronger anchor than the editorial framing alone.
+
+### Chapter 2 not yet done
+
+- Charpentier has no DL or archive.org primary source found this pass —
+  carried forward, not dropped; a Nobel co-discoverer earns another look.
+- The Senate's 2002 "Women in Science and Technology" hearing
+  ([`gov.gpo.fdsys.CHRG-107shrg91728`](https://archive.org/details/gov.gpo.fdsys.CHRG-107shrg91728))
+  surfaced in the same DL search but fits an institutional-access angle
+  closer to Chapter 1's theme than to this chapter's gene-editing/AI-ethics
+  one — left out of this roster pending a decision on whether it is a third
+  chapter or belongs with Chapter 1.
 
 ## Chapter structure this roster builds toward
 
@@ -62,5 +100,23 @@ Victor's own education. Marcet is the closest living thread to that claim
    had no British higher education until 1848 — state this plainly rather
    than letting the three successes imply otherwise.
 
-Scaffolded this pass: the roster and chapter outline only. No prose
-written yet; no bio pages built. Chapter 2 (issue #2) is untouched.
+**Chapter 2 — The Question Doesn't Age** (fits [issue #2](https://github.com/Robin-IA/Project-Women-in-Science-n-Tech/issues/2)):
+
+1. **The hearing room:** the 2015 House hearing itself — Doudna, McNally
+   and Kahn testifying together on whether heritable human-genome editing
+   should proceed, and how. The chapter's primary-source spine.
+2. **Jennifer Doudna:** CRISPR, the Nobel, and her own public call for a
+   pause on heritable edits — drawn from the hearing record, not news
+   coverage of her.
+3. **Joy Buolamwini & Timnit Gebru:** the same Victor-Frankenstein
+   question — who answers for an unchecked creation — asked of facial
+   recognition and large language models instead of a genome. Flag plainly
+   that neither has invoked the novel by name; the parallel is this
+   chapter's own framing.
+4. **Close:** state the throughline without overclaiming it — a chapter
+   that pairs a congressional hearing with a facial-recognition audit and
+   a paper on language-model risk is arguing that Frankenstein's question
+   recurs, not that any of these five said so themselves.
+
+Scaffolded this pass: both chapters' rosters and outlines. No prose
+written yet; no bio pages built for either chapter.
