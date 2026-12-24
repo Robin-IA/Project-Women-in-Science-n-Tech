@@ -62,13 +62,6 @@ body {
   border-bottom: 1px solid var(--rule);
 }
 
-.brand-icon {
-  width: 1.3rem;
-  height: 1.3rem;
-  flex: 0 0 auto;
-  color: #ffd84d;
-}
-
 .hero {
   background: var(--paper);
   padding: 1.25rem 1rem 0;
@@ -179,6 +172,7 @@ main {
 h2 {
   border-bottom: 1px solid var(--rule);
   padding-bottom: 0.4rem;
+  clear: both;
 }
 
 img {
@@ -194,6 +188,35 @@ img + em {
   font-size: 0.8rem;
   color: #555;
   margin-bottom: 1.5rem;
+}
+
+.story-portrait {
+  margin: 0.25rem 0 1rem 1.5rem;
+  max-width: 200px;
+}
+
+.story-portrait img {
+  margin: 0;
+}
+
+.story-portrait figcaption {
+  font-family: -apple-system, system-ui, sans-serif;
+  font-size: 0.8rem;
+  color: #555;
+}
+
+.story-portrait p {
+  margin: 0;
+}
+
+@media (min-width: 600px) {
+  .story-portrait {
+    float: right;
+  }
+}
+
+.epigraph-cover {
+  max-width: 90px;
 }
 
 .lede {

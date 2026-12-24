@@ -15,7 +15,7 @@ CONTENT = ROOT / "content"
 OUT = ROOT
 
 TITLE = "A Torrent of Light"
-SUBTITLE = "Women in Science and the Question Frankenstein Asks"
+SUBTITLE = "Women Who Shaped Science"
 ORG_TAGLINE = "A Democracy's Library story from the Internet Archive"
 
 TOPBAR_NAV = [
@@ -66,14 +66,11 @@ TAG_NAMES = {
     "EXT": "Held elsewhere",
 }
 
-BRAND_ICON = """<svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 L4 14 H11 L10 22 L20 9 H13 L13 2 Z" fill="currentColor"/></svg>"""
-
-
 def banner(nav, rail):
     return f"""
 <header class="topbar">
   <div class="topbar-row">
-    <p class="topbar-title">{BRAND_ICON}{TITLE}: {SUBTITLE}</p>
+    <p class="topbar-title">{TITLE}: {SUBTITLE}</p>
     <p class="topbar-logos">
       <a class="logo-ia" href="https://archive.org/"><span class="logo-ia-badge"><img src="img/internet-archive.png" alt="Internet Archive" width="32" height="32" /></span></a>
       <a class="logo-dl" href="https://archive.org/details/democracys-library"><img src="img/democracys-library.png" alt="Democracy's Library" width="32" height="32" /></a>
@@ -173,14 +170,22 @@ def extract_citations(chapters):
 IMAGE_CAPTION_RE = re.compile(
     r"!\[(.*?)\]\(\.\./img/[^)]+\)\n\*(.*?)\*", re.S
 )
-COMMONS_LINK_RE = re.compile(r"\[Wikimedia Commons\]\(([^)]+)\)")
+FIGURE_CAPTION_RE = re.compile(
+    r'<figure class="story-portrait"[^>]*>\s*<img src="\.\./img/[^"]+" alt="(.*?)">'
+    r".*?<figcaption[^>]*>(.*?)</figcaption>",
+    re.S,
+)
+COMMONS_LINK_RE = re.compile(r"\[Wikimedia Commons\]\(((?:[^()]|\([^()]*\))*)\)")
 
 
 def extract_image_credits(chapters):
-    """Pull every image caption crediting Wikimedia Commons out of each chapter."""
+    """Pull every image caption crediting Wikimedia Commons out of each chapter,
+    whether written as inline markdown or as a <figure>/<figcaption> block."""
     credits = []
     for ch in chapters:
-        for alt, caption in IMAGE_CAPTION_RE.findall(ch["md"]):
+        matches = [(m.start(), m.group(1), m.group(2)) for m in IMAGE_CAPTION_RE.finditer(ch["md"])]
+        matches += [(m.start(), m.group(1), m.group(2)) for m in FIGURE_CAPTION_RE.finditer(ch["md"])]
+        for _, alt, caption in sorted(matches, key=lambda m: m[0]):
             commons_match = COMMONS_LINK_RE.search(caption)
             if commons_match:
                 credits.append({"chapter": ch["num"], "alt": alt, "url": commons_match.group(1)})
@@ -404,6 +409,10 @@ def main():
     )
     slideshow = build_home_slideshow(chapters)
     home_body = f"""
+<figure class="story-portrait epigraph-cover">
+<img src="img/frankenstein-1818-titlepage.jpg" alt="Title page of the 1818 first edition of Frankenstein">
+<figcaption>Title page, 1818 first edition. Public domain, via <a href="https://commons.wikimedia.org/wiki/File:Frankenstein_1818_edition_title_page.jpg">Wikimedia Commons</a>.</figcaption>
+</figure>
 <blockquote class="epigraph">
 <p>&ldquo;Life and death appeared to me ideal bounds, which I should first
 break through, and pour a torrent of light into our dark world. A new

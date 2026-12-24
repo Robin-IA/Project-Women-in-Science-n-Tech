@@ -54,8 +54,15 @@ proximate principles of organised bodies"
 Her best-known reader, Michael Faraday, called her book the thing that first
 drew him to chemistry.
 
-![An 1832 printing of Jane Marcet's engraved portrait](../img/jane-marcet.jpg)
-*Jane Marcet, engraving, 19th century. Public domain (Edgar Fahs Smith Collection, University of Pennsylvania), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marcet_Jane.jpg).*
+<figure class="story-portrait" markdown="1">
+<img src="../img/jane-marcet.jpg" alt="An 1832 printing of Jane Marcet's engraved portrait">
+
+<figcaption markdown="1">
+
+Jane Marcet, engraving, 19th century. Public domain (Edgar Fahs Smith Collection, University of Pennsylvania), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marcet_Jane.jpg).
+
+</figcaption>
+</figure>
 
 Marcet's book was not original research, but it contributed to a broader
 public's understanding of chemistry
@@ -78,8 +85,15 @@ the Connoissance des Temps... I suspected it to be a comet." She went on to
 discover eight comets in total and to catalog nebulae and star clusters
 across a long working life.
 
-![An 1829 oil portrait of Caroline Herschel](../img/caroline-herschel.jpg)
-*Melchior Gommar Tieleman, oil portrait of Caroline Herschel, 1829. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1829_Melchior_Gommar_Tieleman,_%C3%96lgem%C3%A4lde_Caroline_Herschel_Hannover.tif).*
+<figure class="story-portrait" markdown="1">
+<img src="../img/caroline-herschel.jpg" alt="An 1829 oil portrait of Caroline Herschel">
+
+<figcaption markdown="1">
+
+Melchior Gommar Tieleman, oil portrait of Caroline Herschel, 1829. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1829_Melchior_Gommar_Tieleman,_%C3%96lgem%C3%A4lde_Caroline_Herschel_Hannover.tif).
+
+</figcaption>
+</figure>
 
 ## Mary Somerville, scientific research in the decade after Frankenstein
 
@@ -96,8 +110,15 @@ had, however, already gone through the first six books of Euclid, and now
 I was thrown on my memory" — and kept going anyway, working out
 propositions in her head in the dark.
 
-![An 1844 portrait of Mary Somerville](../img/mary-somerville.jpg)
-*James Rannie Swinton, portrait of Mary Somerville, 1844. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mary_Somerville_1844_portrait.jpg).*
+<figure class="story-portrait" markdown="1">
+<img src="../img/mary-somerville.jpg" alt="An 1844 portrait of Mary Somerville">
+
+<figcaption markdown="1">
+
+James Rannie Swinton, portrait of Mary Somerville, 1844. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mary_Somerville_1844_portrait.jpg).
+
+</figcaption>
+</figure>
 
 No formal statute barred women from Britain's learned societies in this
 period — but access to the buildings themselves was resisted in practice,
@@ -169,8 +190,15 @@ Franklin's own sense of her work, in her own words from a 1940 letter to her
 father: "Science and everyday life cannot and should not be separated"
 ([EXT: National Library of Medicine, "Profiles in Science: The Rosalind Franklin Papers"](https://profiles.nlm.nih.gov/spotlight/kr/feature/biographical)).
 
-![A photograph of Rosalind Franklin](../img/rosalind-franklin.jpg)
-*Rosalind Franklin, undated photograph. CSHL, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rosalind-franklin-in-paris.jpg).*
+<figure class="story-portrait" markdown="1">
+<img src="../img/rosalind-franklin.jpg" alt="A photograph of Rosalind Franklin">
+
+<figcaption markdown="1">
+
+Rosalind Franklin, undated photograph. CSHL, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rosalind-franklin-in-paris.jpg).
+
+</figcaption>
+</figure>
 
 Her own measurements are, factually, an answer to one of the novel's
 central questions — what carries and animates "the principle of life"
@@ -196,8 +224,15 @@ such restructuring. We know nothing, however, about how the cell senses
 danger and instigates responses to it that often are truly remarkable"
 ([EXT: McClintock, "The Significance of Responses of the Genome to Challenge," Nobel lecture, 1983](https://www.nobelprize.org/prizes/medicine/1983/mcclintock/lecture/)).
 
-![A 1947 photograph of Barbara McClintock in her laboratory](../img/barbara-mcclintock.jpg)
-*Barbara McClintock in her laboratory, 1947. Smithsonian Institution/Science Service; restored by Adam Cuerden. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg).*
+<figure class="story-portrait" markdown="1">
+<img src="../img/barbara-mcclintock.jpg" alt="A 1947 photograph of Barbara McClintock in her laboratory">
+
+<figcaption markdown="1">
+
+Barbara McClintock in her laboratory, 1947. Smithsonian Institution/Science Service; restored by Adam Cuerden. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg).
+
+</figcaption>
+</figure>
 
 If Franklin found the structure, McClintock found that the structure is
 not fixed — that it rearranges itself, inside a single organism's own
@@ -241,8 +276,15 @@ Perspective that I co-authored advocated a halt to any clinical
 applications of human germ line editing until the safety, efficacy and
 ethical considerations of such use have been assessed."
 
-![Jennifer Doudna, co-discoverer of CRISPR-Cas9 gene editing](../img/doudna.jpg)
-*Jennifer Doudna. [User:Duncan.Hull](https://commons.wikimedia.org/wiki/User:Duncan.Hull) and The Royal Society. CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Professor_Jennifer_Doudna_ForMemRS_(cropped).jpg).*
+<figure class="story-portrait" markdown="1">
+<img src="../img/doudna.jpg" alt="Jennifer Doudna, co-discoverer of CRISPR-Cas9 gene editing">
+
+<figcaption markdown="1">
+
+Jennifer Doudna. [User:Duncan.Hull](https://commons.wikimedia.org/wiki/User:Duncan.Hull) and The Royal Society. CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Professor_Jennifer_Doudna_ForMemRS_(cropped).jpg).
+
+</figcaption>
+</figure>
 
 This is the clearest version of Mary Shelley's own question that this
 story has found: not "can this be done," but "should it," asked by one
@@ -310,8 +352,15 @@ technology until real oversight existed — her own written testimony, not a
 summary of it
 ([EXT: Buolamwini, written testimony, "Facial Recognition Technology (Part 1)," U.S. House Committee on Oversight and Government Reform, May 22, 2019](https://docs.house.gov/meetings/GO/GO00/20190522/109521/HHRG-116-GO00-Wstate-BuolamwiniJ-20190522.pdf)).
 
-![Joy Buolamwini speaking at Wikimania 2018](../img/joy-buolamwini.jpg)
-*Joy Buolamwini at Wikimania 2018. Niccolò Caranti, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joy_Buolamwini_-_Wikimania_2018_01.jpg).*
+<figure class="story-portrait" markdown="1">
+<img src="../img/joy-buolamwini.jpg" alt="Joy Buolamwini speaking at Wikimania 2018">
+
+<figcaption markdown="1">
+
+Joy Buolamwini at Wikimania 2018. Niccolò Caranti, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joy_Buolamwini_-_Wikimania_2018_01.jpg).
+
+</figcaption>
+</figure>
 
 ## Timnit Gebru, On Risk in Technology
 
@@ -326,8 +375,15 @@ The paper poses its own warning as a question: "How big is too big? What
 are the possible risks associated with this technology and what paths are
 available for mitigating those risks?"
 
-![Timnit Gebru speaking at TechCrunch Disrupt San Francisco, 2018](../img/timnit-gebru.jpg)
-*Timnit Gebru at TechCrunch Disrupt San Francisco, 2018. TechCrunch, CC BY 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Timnit_Gebru_crop.jpg).*
+<figure class="story-portrait" markdown="1">
+<img src="../img/timnit-gebru.jpg" alt="Timnit Gebru speaking at TechCrunch Disrupt San Francisco, 2018">
+
+<figcaption markdown="1">
+
+Timnit Gebru at TechCrunch Disrupt San Francisco, 2018. TechCrunch, CC BY 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Timnit_Gebru_crop.jpg).
+
+</figcaption>
+</figure>
 
 Buolamwini and Gebru both found the same type of problem Victor's story
 warned about two centuries earlier — a creation deployed before its maker
