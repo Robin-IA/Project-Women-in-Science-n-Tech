@@ -112,6 +112,85 @@ a {
   color: var(--accent);
 }
 
+blockquote {
+  margin: 0 0 1.5rem;
+  padding: 0.25rem 0 0.25rem 1rem;
+  border-left: 3px solid var(--accent);
+  font-style: italic;
+  color: #333;
+}
+
+blockquote p {
+  margin: 0.4rem 0;
+}
+
+blockquote.epigraph {
+  font-size: 1.1rem;
+}
+
+.tag {
+  display: inline-block;
+  font-family: -apple-system, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 0.75rem;
+  font-style: normal;
+  padding: 0.1rem 0.4rem;
+  border-radius: 3px;
+  color: #fff;
+  background: #888;
+}
+
+.tag-dl { background: #1F334F; }
+.tag-wb { background: #6b2d5c; }
+.tag-ia { background: #2f6b3a; }
+.tag-ol { background: #8a5a00; }
+.tag-etd { background: #0a5c66; }
+.tag-ext { background: #555; }
+.tag-wp { background: #777; }
+
+fieldset.legend {
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  margin: 1rem 0 2rem;
+  padding: 0.75rem 1rem;
+}
+
+fieldset.legend legend {
+  font-family: -apple-system, system-ui, sans-serif;
+  font-weight: 700;
+  padding: 0 0.4rem;
+}
+
+.legend-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, system-ui, sans-serif;
+  font-size: 0.9rem;
+}
+
+.legend-list li {
+  margin-bottom: 0.4rem;
+}
+
+.legend-list .n {
+  color: #777;
+}
+
+.sources-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: -apple-system, system-ui, sans-serif;
+  font-size: 0.85rem;
+}
+
+.sources-table th, .sources-table td {
+  text-align: left;
+  padding: 0.5rem;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+}
+
 footer {
   max-width: var(--max-width);
   margin: 0 auto;
