@@ -1,5 +1,10 @@
 # Chapter 1: Present but Marginal
 
+> "The world was to me a secret which I desired to divine."
+>
+> — Victor Frankenstein, Ch. 2
+> ([OL: Shelley, *Frankenstein; or, The Modern Prometheus*, 1818 Text](https://openlibrary.org/works/OL25595002W))
+
 In 1818, when Mary Shelley published *Frankenstein*, she wrote a book soaked
 in the real science of her own circle. She read Humphry Davy's *Elements of
 Chemical Philosophy* while writing it, and Victor Frankenstein's mentor
@@ -80,9 +85,15 @@ narrow places it was left ajar.
 
 # Chapter 2: The Principle of Life Itself
 
+> "Whence, I often asked myself, did the principle of life proceed? It was
+> a bold question, and one which has ever been considered as a mystery."
+>
+> — Victor Frankenstein, Ch. 4
+> ([OL: Shelley, *Frankenstein; or, The Modern Prometheus*, 1818 Text](https://openlibrary.org/works/OL25595002W))
+
 Victor Frankenstein never explains his method. He explains only his
-question: *"Whence did the principle of life proceed?"* The novel asks it
-and refuses to answer it. A little over a century later, two women
+question, quoted above — the novel asks it and refuses to answer it. A
+little over a century later, two women
 answered it anyway, in laboratories that were as reluctant to have them as
 Davy's Royal Institution had been reluctant to seat women in its front
 rows — not by writing about the question, but by finding out, physically,
@@ -148,6 +159,13 @@ decades of being dismissed in McClintock's.
 
 # Chapter 3: The Question Doesn't Age
 
+> "It was on a dreary night of November that I beheld the accomplishment
+> of my toils... that I might infuse a spark of being into the lifeless
+> thing that lay at my feet."
+>
+> — Victor Frankenstein, Ch. 5
+> ([OL: Shelley, *Frankenstein; or, The Modern Prometheus*, 1818 Text](https://openlibrary.org/works/OL25595002W))
+
 Victor Frankenstein's question — *Whence did the principle of life
 proceed?* — is not a 19th-century question that science outgrew. It is a
 question that recurs, asked in new rooms, by new people, about new tools.
@@ -177,12 +195,15 @@ about that choice.
 
 ## Joy Buolamwini, naming who the tool fails
 
-Joy Buolamwini's 2018 research, "Gender Shades," found that commercial
-facial recognition systems performed far worse on darker-skinned and female
-faces than on the white male faces they had mostly been tested against. She
-went on to found the Algorithmic Justice League, and her 2023 memoir,
-*Unmasking AI*, argues for rethinking how these systems get built in the
-first place, not only how they get corrected afterward.
+Joy Buolamwini's 2017 MIT master's thesis, "Gender Shades," found that
+commercial facial recognition systems performed far worse on darker-skinned
+and female faces than on the white male faces they had mostly been tested
+against — her own research, not a news account of it
+([ETD: Buolamwini, "Gender Shades: Intersectional Phenotypic and Demographic Evaluation of Face Datasets and Gender Classifiers," MIT, 2017](http://hdl.handle.net/1721.1/114068)).
+She went on to found the Algorithmic Justice League, complete a 2022 MIT PhD
+on the same question, and publish a 2023 memoir, *Unmasking AI*, arguing for
+rethinking how these systems get built in the first place, not only how they
+get corrected afterward.
 
 ![Joy Buolamwini speaking at Wikimania 2018](../img/joy-buolamwini.jpg)
 *Joy Buolamwini at Wikimania 2018. Niccolò Caranti, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joy_Buolamwini_-_Wikimania_2018_01.jpg).*

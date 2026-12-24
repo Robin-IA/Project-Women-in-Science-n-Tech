@@ -18,9 +18,20 @@ SUBTITLE = "Women in Science and the Question Frankenstein Still Asks"
 NAV = """
 <nav>
   <a href="index.html">Home</a>
+  <a href="sources.html">Sources</a>
   <a href="about.html">About</a>
 </nav>
 """
+
+TAG_NAMES = {
+    "DL": "Democracy's Library",
+    "WB": "Wayback Machine",
+    "IA": "Internet Archive",
+    "OL": "Open Library",
+    "ETD": "Theses & Dissertations (Internet Archive)",
+    "EXT": "Held elsewhere",
+    "WP": "Wikipedia (background only)",
+}
 
 BANNER = f"""
 <header>
@@ -78,6 +89,59 @@ def fix_image_paths(html, depth):
     return html.replace('src="../img/', 'src="img/')
 
 
+def extract_citations(chapters):
+    """Pull every tagged citation link, e.g. [IA: Title](url), out of each chapter."""
+    pattern = re.compile(r"\[(" + "|".join(TAG_NAMES) + r"):?\s*([^\]]*)\]\(([^)]+)\)")
+    citations = []
+    for ch in chapters:
+        for m in pattern.finditer(ch["md"]):
+            tag, label, url = m.group(1), m.group(2).strip(), m.group(3)
+            citations.append({"chapter": ch["num"], "tag": tag, "label": label or url, "url": url})
+    return citations
+
+
+def build_sources_page(chapters, md):
+    citations = extract_citations(chapters)
+    counts = {tag: 0 for tag in TAG_NAMES}
+    for c in citations:
+        counts[c["tag"]] += 1
+
+    legend_items = "\n".join(
+        f'<li><span class="tag tag-{tag.lower()}">{tag}</span> {name} '
+        f'<span class="n">({counts[tag]})</span></li>'
+        for tag, name in TAG_NAMES.items()
+    )
+    legend = f"""
+<fieldset class="legend">
+<legend>Held in</legend>
+<ul class="legend-list">
+{legend_items}
+</ul>
+</fieldset>
+"""
+
+    rows = "\n".join(
+        f'<tr><td>Chapter {c["chapter"]}</td>'
+        f'<td><span class="tag tag-{c["tag"].lower()}">{c["tag"]}</span></td>'
+        f'<td><a href="{c["url"]}">{md.convert(c["label"]).replace("<p>", "").replace("</p>", "")}</a></td></tr>'
+        for c in citations
+    )
+
+    body = f"""
+<p class="lede">Every source cited in this explorer, tagged by where it is
+held. See <code>content/roster.md</code> in the repository for the full
+verification notes behind each one.</p>
+{legend}
+<table class="sources-table">
+<thead><tr><th>Chapter</th><th>Held in</th><th>Source</th></tr></thead>
+<tbody>
+{rows}
+</tbody>
+</table>
+"""
+    return body
+
+
 def main():
     story_md = (CONTENT / "story.md").read_text(encoding="utf-8")
     chapters = split_chapters(story_md)
@@ -105,6 +169,13 @@ def main():
         for c in chapters
     )
     home_body = f"""
+<blockquote class="epigraph">
+<p>&ldquo;Life and death appeared to me ideal bounds, which I should first
+break through, and pour a torrent of light into our dark world. A new
+species would bless me as its creator and source.&rdquo;</p>
+<p>&mdash; Victor Frankenstein, Ch. 4
+(<a href="https://openlibrary.org/works/OL25595002W">OL: Shelley, <em>Frankenstein; or, The Modern Prometheus</em>, 1818 Text</a>)</p>
+</blockquote>
 <p class="lede">Women in science and technology, read against the two
 centuries of the one question Mary Shelley's <em>Frankenstein</em> keeps
 being used to ask: who answers for an unchecked creation?</p>
@@ -112,11 +183,17 @@ being used to ask: who answers for an unchecked creation?</p>
 {items}
 </ol>
 <p><a href="https://github.com/Robin-IA/Project-Women-in-Science-n-Tech/issues/8">The full story outline</a>
-is still being settled — this site currently builds the two chapters that
-are sourced and written.</p>
+is still being settled — this site currently builds the three chapters that
+are sourced and written. See <a href="sources.html">Sources</a> for every
+citation and what each tag means.</p>
 """
     (OUT / "index.html").write_text(page("Home", home_body), encoding="utf-8")
     print("wrote index.html")
+
+    # Sources page: legend + every tagged citation
+    sources_body = build_sources_page(chapters, md)
+    (OUT / "sources.html").write_text(page("Sources", sources_body), encoding="utf-8")
+    print("wrote sources.html")
 
     # About page (static for now)
     about_md = (CONTENT / "about.md").read_text(encoding="utf-8")
