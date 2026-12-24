@@ -34,6 +34,26 @@ def nav_html(active):
     links = [link(href, label, key) for href, label, key in TOPBAR_NAV]
     return '<nav class="tabs">\n  ' + "\n  ".join(links) + "\n</nav>"
 
+
+CHAPTER_NUMS = []  # set once in main()
+
+
+def chapter_rail_html(active):
+    """active: 0 for the Story/home page, a chapter number, or None elsewhere."""
+    def link(href, label, key):
+        current = ' aria-current="page"' if key == active else ""
+        return f'<a href="{href}"{current}>{label}</a>'
+
+    links = [link("index.html", "Story", 0)]
+    links += [
+        link(f"chapter-{n}.html", f"Chapter {n}", n) for n in CHAPTER_NUMS
+    ]
+    return (
+        '<nav class="chapter-rail" aria-label="Chapters">\n  <p>In this story</p>\n  '
+        + "\n  ".join(links)
+        + "\n</nav>"
+    )
+
 TAG_NAMES = {
     "DL": "Democracy's Library",
     "WB": "Wayback Machine",
@@ -46,7 +66,7 @@ TAG_NAMES = {
 BRAND_ICON = """<svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 L4 14 H11 L10 22 L20 9 H13 L13 2 Z" fill="currentColor"/></svg>"""
 
 
-def banner(nav):
+def banner(nav, rail):
     return f"""
 <header class="topbar">
   <div class="topbar-row">
@@ -60,6 +80,7 @@ def banner(nav):
 <div class="tabstrip">
   {nav}
 </div>
+{rail}
 <div class="hero">
   <p class="hero-tagline">{ORG_TAGLINE}</p>
 </div>
@@ -95,7 +116,7 @@ Library</a>.</p>
 """
 
 
-def page(title, body, nav):
+def page(title, body, nav, rail=None):
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -106,7 +127,7 @@ def page(title, body, nav):
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-{banner(nav)}
+{banner(nav, rail if rail is not None else chapter_rail_html(None))}
 <main>
 {body}
 </main>
@@ -339,7 +360,7 @@ def build_image_list():
 
 
 def main():
-    global LAST_UPDATED
+    global LAST_UPDATED, CHAPTER_NUMS
     now = datetime.now(ZoneInfo("America/Los_Angeles"))
     offset = now.strftime("%z")
     offset = offset[:3] + ":" + offset[3:]
@@ -350,6 +371,7 @@ def main():
 
     story_md = (CONTENT / "story.md").read_text(encoding="utf-8")
     chapters = split_chapters(story_md)
+    CHAPTER_NUMS = [c["num"] for c in chapters]
 
     md = markdown.Markdown(extensions=["extra"])
 
@@ -366,7 +388,10 @@ def main():
         body = f'<h2>Chapter {ch["num"]}: {ch["title"]}</h2>\n{html}\n<p class="chapter-nav">{" &middot; ".join(nav_links)}</p>'
         out_path = OUT / f"chapter-{ch['num']}.html"
         chapter_nav = nav_html(None)
-        out_path.write_text(page(f"Chapter {ch['num']}", body, chapter_nav), encoding="utf-8")
+        out_path.write_text(
+            page(f"Chapter {ch['num']}", body, chapter_nav, chapter_rail_html(ch["num"])),
+            encoding="utf-8",
+        )
         print(f"wrote {out_path.relative_to(ROOT)}")
 
     # Home page: chapter list
@@ -391,7 +416,9 @@ unchecked creation?</p>
 {items}
 </ol>
 """
-    (OUT / "index.html").write_text(page("Home", home_body, nav_html("story")), encoding="utf-8")
+    (OUT / "index.html").write_text(
+        page("Home", home_body, nav_html("story"), chapter_rail_html(0)), encoding="utf-8"
+    )
     print("wrote index.html")
 
     # Sources page: legend + every tagged citation
