@@ -390,12 +390,19 @@ warned about two centuries earlier — a creation deployed before its maker
 had reckoned with what it would do — and both said so, in testimony and in
 print, in time for someone to act on it.
 
-Where this leaves AI is unsettled: the technology keeps outrunning the
-governance built to answer for it, and that gap is the whole of this
-chapter's argument, not a side note to it. Buolamwini and Gebru are only
-two names among many — the engineers, researchers and whistleblowers,
-named and unnamed, who have done the same work of testing a system against
-what it actually does rather than what it was supposed to do. Each one did
-the thing the novel's scientists never did: stayed with what they had
-built long enough to see what it cost, and said so before it was too late
-for anyone to listen.
+Where this leaves AI is still being worked out: the technology keeps
+outrunning the governance built to answer for it, and that gap is the
+whole of this chapter's argument, not a side note to it. But the gap is
+not standing still. Within weeks of the research Buolamwini and others had
+built feeding into a wider public reckoning in 2020, IBM announced it was
+leaving the general-purpose facial recognition business entirely, and
+Amazon and Microsoft each paused selling the technology to police
+([EXT: NPR, "Amazon Halts Police Use Of Its Facial Recognition Technology," 2020](https://www.npr.org/2020/06/10/874418013/amazon-halts-police-use-of-its-facial-recognition-technology)) —
+a concrete, traceable instance of a maker being made to answer for what it
+built, which is the thing Victor Frankenstein never did. Buolamwini and
+Gebru are only two names among many — the engineers, researchers and
+whistleblowers, named and unnamed, who have done the same work of testing
+a system against what it actually does rather than what it was supposed to
+do. Each one stayed with what they had built long enough to see what it
+cost, said so, and in at least some cases, watched something change
+because of it.

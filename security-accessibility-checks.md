@@ -1,13 +1,13 @@
 # Security and accessibility checks
 
-**Status: passing.** All three checks passed on 2026-12-24 at commit `0fd79ab04e`. Nothing is open. Advisory items below are optional.
+**Status: passing.** All three checks passed on 2026-12-24 at commit `d4233f5925`. Nothing is open. Advisory items below are optional.
 
 > The checkout had uncommitted changes when this ran, so it describes a working tree, not a commit.
 
 | | |
 |---|---|
 | Explorer | https://github.com/Robin-IA/explorer-science-and-frankenstein |
-| Commit | `0fd79ab04e` on `issue-5-etd-buolamwini` |
+| Commit | `d4233f5925` on `chapter4-balanced-ending` |
 | Date | 2026-12-24 |
 | Pages checked | `index.html`, `chapter-1.html`, `chapter-2.html`, `chapter-3.html`, `chapter-4.html`, `about.html`, `sources.html`, `timeline.html`, `media.html`, `read.html`, `story-print.html` |
 | Served from | http://127.0.0.1:8951/ |
@@ -28,7 +28,7 @@
 
 ## Standards met
 
-Checked December 24, 2026 at commit `0fd79ab04e`, on the pages listed above:
+Checked December 24, 2026 at commit `d4233f5925`, on the pages listed above:
 
 - **WCAG 2.2 Level AA**: every Level A and AA success criterion, by automated tests and a manual review of each criterion (checklists under each check below).
 - **WCAG 2.1 Level AA** and **WCAG 2.0 Level AA**, which WCAG 2.2 includes. 4.1.1 Parsing, dropped from 2.2 but still in 2.0 and 2.1, is covered by the code validity check (no HTML parse errors, no duplicate ids).
@@ -170,4 +170,4 @@ Optional. These items never block a pass.
 | `A-824aa7` | accessibility | Document should have one main landmark | `/story-print.html landmark-one-main` |  | Ensure the document has a main landmark See https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI |
 | `A-b56c68` | accessibility | All page content should be contained by landmarks | `/story-print.html region` |  | Ensure all page content is contained by landmarks See https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI |
 
-<!-- explorer-checks:state {"passing": true, "date": "2026-12-24", "commit": "0fd79ab04edc6d4d6845cb5861ccfd37e47a2e3a", "open": [], "titles": {}} -->
+<!-- explorer-checks:state {"passing": true, "date": "2026-12-24", "commit": "d4233f5925044324aeef6a53c16e92190019415b", "open": [], "titles": {}} -->
